@@ -12,6 +12,8 @@
 
 [[📝 Basic Editing | Basic Editing ]]
 
+[[🧱 Components | Components]]
+
 [[⚙️ Customization | Customization ]]
 
 [[❓ Support | Support]]
