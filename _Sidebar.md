@@ -6,10 +6,12 @@
 
 [[🖼️ Gallery | Gallery]]
 
-[[▶️ Get started | Get Started]]
+[[▶️ Get Started | Get Started]]
 
-[[🧠 Background knowledge | Background Knowledge]]
+[[🧠 Background Knowledge | Background Knowledge]]
 
-[[📝 Editing your site | Editing Your Site ]]
+[[📝 Basic Editing | Basic Editing ]]
+
+[[⚙️ Customization | Customization ]]
 
 [[❓ Support | Support]]
