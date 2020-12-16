@@ -16,7 +16,7 @@ The HTML templates that all pages are built upon.
 
 ## 📁 Collection Folders
 
-Any other sub-folder prefixed with a `_` will become a [collection](https://jekyllrb.com/docs/collections/), which takes a group of files and generates a unique page for each.
+Any sub-folder prefixed with a `_` (other than the ones already mentioned) will become a [collection](https://jekyllrb.com/docs/collections/), which takes a group of files and generates a unique page for each.
 You only need to make your own if you need a collection other than the ones already included in the template (`/_members`, `/_posts`).
 
 ## 💬 Blog post comments
