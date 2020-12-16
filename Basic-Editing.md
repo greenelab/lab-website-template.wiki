@@ -1,4 +1,4 @@
-## 📁 Generic Folder
+## 📁 Generic Folders
 
 Any sub-folder you create in your repo will create a sub-folder in the resulting site.
 
