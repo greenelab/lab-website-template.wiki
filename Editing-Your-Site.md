@@ -1,11 +1,11 @@
-## Basic
-
 #### 📁 Generic Folder
 
 Any sub-folder you create in your repo will create a sub-folder in the resulting site.
 
 For example, if you create a folder named `/awards` and put a file named [`index.md` file](#indexmd) in it, you'll have a page at `yoursite.com/awards`.
 The pages built into this template (`/blog`, `/contact`, `/research`, `/resources`, `/team`) are just a side effect of this; they can be freely renamed.
+
+---
 
 #### 📝 Index Files
 
@@ -14,6 +14,8 @@ The `index.md` file in the root of the repo is the landing/home page for your si
 
 Likewise, an `index.md` file in a sub-folder is the main page for that sub-folder.
 Navigating to `yoursite.com/awards`, for example, would actually take you to `yoursite.com/awards/index.html`, generated from `/awards/index.md`.
+
+---
 
 #### 📜 Input Papers
 
@@ -26,7 +28,9 @@ Instead of typing out your citation manually, you just provide an identifier lik
 ```yml
 ```
 
-#### 📜 Generate Citations
+---
+
+#### 🤖 Generate Citations
 
 To generate citations automatically, we need to run a special Python script [`/_data/build-research.py`](https://github.com/greenelab/lab-website-template/blob/main/_data/build-research.py) just for the citations.
 The script uses [Manubot](https://manubot.org/) to generate a citation for each of your papers and exports the result.
@@ -59,9 +63,13 @@ Here's how to run the script manually so you can preview and test changes to you
 6. Citations will be automatically generated and output to `/_data/research-output.yml`
 7. The _research list_ component will now show the updated list of papers
 
+---
+
 #### 📜 Display Papers
 
 Anywhere you want your list of papers to show up, put a [[research list component | Components#research-list]]
+
+---
 
 #### 🧰 Input Resources
 
@@ -71,6 +79,8 @@ Where you input your resources for the [[resource list component | Resource List
 
 ```yaml
 ```
+
+---
 
 #### 👥 Team Members
 
@@ -82,6 +92,8 @@ A file with the name `alex-lee.md` will generate a page at `yoursite.com/memeber
 
 ```markdown
 ```
+
+---
 
 #### 🖊️ Blog Posts
 
@@ -95,6 +107,8 @@ A file with the name `2020-04-26-intro-to-deep-learning` will generate a page at
 
 ```markdown
 ```
+
+---
 
 #### 🎭 Icons
 
@@ -110,6 +124,7 @@ What's included in this template is a simplified subset that should work fine on
 
 **Note:** [`/_includes/icons.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/icons.html) and [`/icons/site.webmanifest`](https://github.com/greenelab/lab-website-template/blob/main/icons/site.webmanifest) assume this folder is called `/icons`.
 
+---
 
 #### 🖼️ Images
 
@@ -118,6 +133,8 @@ What's included in this template is a simplified subset that should work fine on
 A default folder to hold all your site's images.
 You can organize and place your images however you want though.
 For example, you could put photos of your team in `/team/photos/` and just refer to them like `team/photos/anna-sun.jpg`.
+
+---
 
 #### ⚙️ Config File
 
@@ -129,6 +146,8 @@ Contains important site-wide things like the site title, the site url, the defau
 ```markdown
 ```
 
+---
+
 #### 💻 Start Script
 
 [`start.sh`](https://github.com/greenelab/lab-website-template/blob/main/_config.yml)
@@ -136,62 +155,11 @@ Contains important site-wide things like the site title, the site url, the defau
 A convenient script to start and open the site on your computer.
 From the folder where you cloned your website repo, run `./start.sh`.
 
+---
+
 #### 💻 Build Script
 
 [`build.sh`](https://github.com/greenelab/lab-website-template/blob/main/_config.yml)
 
 A convenient script to generate [[automatic citations | Automatic Citations]] on your computer.
 From the folder where you cloned your website repo, run `./build.sh`.
-
-## Customization
-
-Make sure you know what you're doing if you touch these files!
-
-**Note:** Liquid has [special syntax to trim whitespace](https://shopify.github.io/liquid/basics/whitespace/) on either side of Liquid tags.
-Sometimes this matters, like when you have expressions on separate lines that might evaluate to blank, leading markdown to insert blank paragraphs, messing up layout.
-We recommend only adding the trim syntax when you observe unwanted whitespace/paragraphs in your resulting site.
-
-#### 📁 /_includes
-
-Reusable, small snippets of HTML that can take parameters, aka [[components | Components]].
-See the [[components | Components]] page for which ones you are meant to use or edit.
-
-#### 📁 /_layouts
-
-The HTML templates that all pages are built upon.
-
-
-
-#### 📁 /_folder
-
-Any other sub-folder prefixed with a `_` will become a [collection](https://jekyllrb.com/docs/collections/), which takes a group of files and generates a unique page for each.
-You only need to make your own if you need a collection other than the ones already included in the template (`/_members`, `/_posts`).
-
-
-#### Blog post comments
-
-Having comments on blog posts (or elsewhere) isn't a trivial feature to implement.
-There needs to be 1) a plugin on the page that lets users log in, read comments, and post new ones, and 2) a server running to receive, permanently store, and retrieve comments.
-
-It's beyond the purview of this template to build in solution for this, but luckily there are many third party ones that can be easily integrated:
-
-- [Disqus](https://disqus.com/)
-- [Facebook Comments](https://developers.facebook.com/docs/plugins/comments/)
-- [Hyvor Talk](https://talk.hyvor.com/)
-- [Staticman](https://staticman.net/docs/)
-- [Schnack](https://github.com/schn4ck/schnack)
-- [Remark42](https://github.com/umputun/remark42)
-- [Isso](https://github.com/posativ/isso)
-
-...[to name a few](https://www.google.com/search?q=jekyll+comments).
-Research the options [carefully](https://replyable.com/2017/03/disqus-is-your-data-worth-trading-for-convenience).
-
-Some are full services that take care of the plugin and server for you.
-Usually for these, you just create an account the paste the code snippet they give you anywhere you want a comment section to appear, eg at the bottom of `/_layouts/post.html`.
-
-Others just give you a plugin and the tools you need to run your own server, giving you greater privacy and security, but requiring more work to set up.
-
-
-
-## Under-the-hood
-
