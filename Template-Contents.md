@@ -4,6 +4,9 @@ A full and detailed listing of what each file and folder in the template is for.
 
 Files and folders you're likely to use.
 
+<details>
+<summary>Expand</summary>
+
 #### 📁 /folder
 
 Any sub-folder you create in your repo will create a sub-folder in the resulting site.
@@ -89,6 +92,8 @@ From the folder where you cloned your website repo, run `./start.sh`.
 
 A convenient script to generate [[automatic citations | Automatic Citations]] on your computer.
 From the folder where you cloned your website repo, run `./build.sh`.
+
+</details>
 
 ## Advanced
 
