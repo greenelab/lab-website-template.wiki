@@ -41,16 +41,18 @@ With these, when you open or update a PR, Netlify will post a comment with a lin
 
 ### Publish your site
 
-1. [Turn on GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) in the settings of your repo
-2. Your site should be live within a minute or two
-3. Go where GitHub shows you that your site is published.
+1. In `_config.yml`, set `baseurl` to a `/` and whatever you named your site repo, eg `/your-lab-website`
+2. [Turn on GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) in the settings of your repo
+3. Your site should be live within a minute or two
+4. Go where GitHub shows you that your site is published.
    If you haven't set up a custom domain, it should be at `https://your-lab.github.io/your-lab-website/` by default.
 
 ### Hook up a custom domain
 
-Follow the instructions [here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
+Having a custom domain, like `greenelab.com`, is good for your brand and a professional look, and is easy and cheap to set up.
 
-Summarized:
+To set up a custom domain, follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
+A summary of the instructions:
 
 1. Purchase a domain name from a reputable service, such as Google Domains, Namecheap, etc.
 2. Point your domain name provider to GitHub Pages using an `A` record.
@@ -59,4 +61,4 @@ Summarized:
 
 Then:
 
-1. Set `baseurl` in `_config.yml` to `""` to make all the links on your site operate under the assumption that the root of the site is at `your-new-domain.com/` instead of, for example, `your-lab.github.io/your-lab-website`.
+1. In `_config.yml`, set `baseurl` to `""` to make the template assume that the root of your site is at `your-new-domain.com/` instead of, for example, `your-lab.github.io/your-lab-website`.
