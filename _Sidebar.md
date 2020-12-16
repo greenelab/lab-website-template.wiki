@@ -6,9 +6,9 @@
 
 [[🖼️ Gallery | Gallery]]
 
-[[▶️ Get Started | Get Started]]
-
 [[🧠 Background Knowledge | Background Knowledge]]
+
+[[▶️ Get Started | Get Started]]
 
 [[📝 Basic Editing | Basic Editing ]]
 
