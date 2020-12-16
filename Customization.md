@@ -1,24 +1,25 @@
-#### 📁 /_includes
+More advanced tasks/files that you might be doing/using if you want to customize the template.
+Make sure you know what you're doing!
+
+## 📁 Includes
+
+[`/_includes`](https://github.com/greenelab/lab-website-template/tree/main/_includes)
 
 Reusable, small snippets of HTML that can take parameters, aka [[components | Components]].
 See the [[components | Components]] page for which ones you are meant to use or edit.
 
----
+## 📁 Layouts
 
-#### 📁 /_layouts
+[`/_layouts`](https://github.com/greenelab/lab-website-template/tree/main/_layouts)
 
 The HTML templates that all pages are built upon.
 
----
-
-#### 📁 Collection Folders
+## 📁 Collection Folders
 
 Any other sub-folder prefixed with a `_` will become a [collection](https://jekyllrb.com/docs/collections/), which takes a group of files and generates a unique page for each.
 You only need to make your own if you need a collection other than the ones already included in the template (`/_members`, `/_posts`).
 
----
-
-#### 💬 Blog post comments
+## 💬 Blog post comments
 
 Having comments on blog posts (or elsewhere) isn't a trivial feature to implement.
 There needs to be 1) a plugin on the page that lets users log in, read comments, and post new ones, and 2) a server running to receive, permanently store, and retrieve comments.
@@ -41,9 +42,7 @@ Usually for these, you just create an account the paste the code snippet they gi
 
 Others just give you a plugin and the tools you need to run your own server, giving you greater privacy and security, but requiring more work to set up.
 
----
-
-#### ⌨️ Liquid Whitespace
+## ⌨️ Liquid Whitespace
 
 If you're customizing this template, you might run into whitespace quirks with Liquid and Markdown.
 
