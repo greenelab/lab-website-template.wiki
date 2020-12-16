@@ -2,7 +2,7 @@
 
 1. [Make a GitHub account](https://github.com/join)
 2. [Create a new repo under your account from this template](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template).
-   We recommend naming your repository `yourlabname-website`.
+   We recommend naming your repository something like `your-lab-website` to avoid confusion with the template itself.
    Leave `Include all branches` unchecked.
 
 ### Edit your site with GitHub
@@ -34,7 +34,7 @@ With these, when you open or update a PR, Netlify will post a comment with a lin
 2. [Install RubyGems](https://rubygems.org/pages/download)
 3. Open your command line
 4. [Install Jekyll](https://jekyllrb.com/) by running `gem install bundler jekyll`
-5. Go to the folder where you cloned your site, eg `cd lab-website-template`
+5. Go to the folder where you cloned your site, eg `cd your-lab-website`
 6. Start the site by running `./start.sh`
 7. The site should automatically open in a browser.
    Any changes you make should automatically rebuild the site and refresh the page, except for changes to `_config.yml` which require re-running the start script.
@@ -44,4 +44,19 @@ With these, when you open or update a PR, Netlify will post a comment with a lin
 1. [Turn on GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) in the settings of your repo
 2. Your site should be live within a minute or two
 3. Go where GitHub shows you that your site is published.
-   If you haven't set up a custom domain, it should be at `https://your-lab.github.io/lab-website/` by default.
+   If you haven't set up a custom domain, it should be at `https://your-lab.github.io/your-lab-website/` by default.
+
+### Hook up a custom domain
+
+Follow the instructions [here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
+
+Summarized:
+
+1. Purchase a domain name from a reputable service, such as Google Domains, Namecheap, etc.
+2. Point your domain name provider to GitHub Pages using an `A` record.
+   It's slightly different for each company, so they should have their own instructions on how to do this.
+3. Set the custom domain field in the settings of the repo.
+
+Then:
+
+1. Set `baseurl` in `_config.yml` to `""` to make all the links on your site operate under the assumption that the root of the site is at `your-new-domain.com/` instead of, for example, `your-lab.github.io/your-lab-website`.
