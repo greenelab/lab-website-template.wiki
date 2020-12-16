@@ -9,3 +9,5 @@ If you still need help, please post an issue or a discussion:
 [Discussions](https://github.com/greenelab/lab-website-template/discussions) - For general discussions, help, and sharing
 
 As a last resort, you may email [casey@greenelab.com](mailto:casey@greenelab.com).
+
+<img height="200" src="https://user-images.githubusercontent.com/8326331/96628877-d1658e00-12e0-11eb-894c-7bb0d7f07632.png" alt="Lab Website Template">
