@@ -1,13 +1,11 @@
-#### 📁 Generic Folder
+## 📁 Generic Folder
 
 Any sub-folder you create in your repo will create a sub-folder in the resulting site.
 
 For example, if you create a folder named `/awards` and put a file named [`index.md` file](#indexmd) in it, you'll have a page at `yoursite.com/awards`.
 The pages built into this template (`/blog`, `/contact`, `/research`, `/resources`, `/team`) are just a side effect of this; they can be freely renamed.
 
----
-
-#### 📝 Index Files
+## 📝 Index Files
 
 "Index" is a web naming convention for referring to the "main" page of a particular folder.
 The `index.md` file in the root of the repo is the landing/home page for your site.
@@ -15,9 +13,7 @@ The `index.md` file in the root of the repo is the landing/home page for your si
 Likewise, an `index.md` file in a sub-folder is the main page for that sub-folder.
 Navigating to `yoursite.com/awards`, for example, would actually take you to `yoursite.com/awards/index.html`, generated from `/awards/index.md`.
 
----
-
-#### 📜 Input Papers
+## 📜 Input Papers
 
 [`/_data/research-input.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-input.yml)
 
@@ -28,14 +24,12 @@ Instead of typing out your citation manually, you just provide an identifier lik
 ```yml
 ```
 
----
-
-#### 🤖 Generate Citations
+## 🤖 Generate Citations
 
 To generate citations automatically, we need to run a special Python script [`/_data/build-research.py`](https://github.com/greenelab/lab-website-template/blob/main/_data/build-research.py) just for the citations.
 The script uses [Manubot](https://manubot.org/) to generate a citation for each of your papers and exports the result.
 
-##### On GitHub
+### On GitHub
 
 Here's how to have GitHub run the script for you so you can conveniently preview and test changes to your papers on the GitHub website.
 
@@ -51,7 +45,7 @@ Here's how to have GitHub run the script for you so you can conveniently preview
 † When possible, make pull requests from branches on your main website repo rather than from forks of it.
 GitHub Actions still has certain [quirks](https://github.com/stefanzweifel/git-auto-commit-action/issues/117) and [limitations](https://github.com/stefanzweifel/git-auto-commit-action#using-the-action-in-forks-from-public-repositories) with forks, so theses processes will be more reliable with branches.
 
-##### On your computer
+### On your computer
 
 Here's how to run the script manually so you can preview and test changes to your papers on your computer.
 
@@ -63,15 +57,11 @@ Here's how to run the script manually so you can preview and test changes to you
 6. Citations will be automatically generated and output to `/_data/research-output.yml`
 7. The _research list_ component will now show the updated list of papers
 
----
-
-#### 📜 Display Papers
+## 📜 Display Papers
 
 Anywhere you want your list of papers to show up, put a [[research list component | Components#research-list]]
 
----
-
-#### 🧰 Input Resources
+## 🧰 Input Resources
 
 [`/_data/resources.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/resources.yml)
 
@@ -80,9 +70,7 @@ Where you input your resources for the [[resource list component | Resource List
 ```yaml
 ```
 
----
-
-#### 👥 Team Members
+## 👥 Team Members
 
 [`/_members`](https://github.com/greenelab/lab-website-template/blob/main/_members)
 
@@ -93,9 +81,7 @@ A file with the name `alex-lee.md` will generate a page at `yoursite.com/memeber
 ```markdown
 ```
 
----
-
-#### 🖊️ Blog Posts
+## 🖊️ Blog Posts
 
 [`/_posts`](https://github.com/greenelab/lab-website-template/blob/main/_posts)
 
@@ -108,9 +94,7 @@ A file with the name `2020-04-26-intro-to-deep-learning` will generate a page at
 ```markdown
 ```
 
----
-
-#### 🎭 Icons
+## 🎭 Icons
 
 [`/icons`](https://github.com/greenelab/lab-website-template/blob/main/icons)
 
@@ -124,9 +108,7 @@ What's included in this template is a simplified subset that should work fine on
 
 **Note:** [`/_includes/icons.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/icons.html) and [`/icons/site.webmanifest`](https://github.com/greenelab/lab-website-template/blob/main/icons/site.webmanifest) assume this folder is called `/icons`.
 
----
-
-#### 🖼️ Images
+## 🖼️ Images
 
 [`/images`](https://github.com/greenelab/lab-website-template/blob/main/images)
 
@@ -134,9 +116,7 @@ A default folder to hold all your site's images.
 You can organize and place your images however you want though.
 For example, you could put photos of your team in `/team/photos/` and just refer to them like `team/photos/anna-sun.jpg`.
 
----
-
-#### ⚙️ Config File
+## ⚙️ Config File
 
 [`_config.yml`](https://github.com/greenelab/lab-website-template/blob/main/_config.yml)
 
@@ -146,18 +126,14 @@ Contains important site-wide things like the site title, the site url, the defau
 ```markdown
 ```
 
----
-
-#### 💻 Start Script
+## 💻 Start Script
 
 [`start.sh`](https://github.com/greenelab/lab-website-template/blob/main/_config.yml)
 
 A convenient script to start and open the site on your computer.
 From the folder where you cloned your website repo, run `./start.sh`.
 
----
-
-#### 💻 Build Script
+## 💻 Build Script
 
 [`build.sh`](https://github.com/greenelab/lab-website-template/blob/main/_config.yml)
 
