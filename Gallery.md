@@ -1,5 +1,6 @@
-Here are some sites made with _Lab Website Template_.
-See how the flexibility of the template can accommodate a wide variety of designs.
+_Lab Website Template_ is flexible and can accommodate a wide variety of designs.
+
+Here are our some of our favorite sites made with the template.
 
 <table>
   <tr>
