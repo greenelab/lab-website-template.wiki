@@ -6,6 +6,8 @@
 
 [[🖼️ Gallery | Gallery]]
 
+[[▶️ Get started | Get Started]]
+
 [[🧠 Background knowledge | Background Knowledge]]
 
 [[📝 Template contents | Template Contents]]
