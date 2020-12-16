@@ -1,5 +1,3 @@
-# Features
-
 - **Automatically generated citations** (using [Manubot](https://manubot.org)) from **just an identifier** (DOI, PubMed ID, and many more)
 - Automatically pull in and display tags from GitHub repositories
 - Works and looks good on all major desktop and mobile browsers
