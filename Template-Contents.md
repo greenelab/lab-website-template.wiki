@@ -4,9 +4,6 @@ A full and detailed listing of what each file and folder in the template is for.
 
 Files and folders you're likely to use.
 
-<details>
-<summary>Expand</summary>
-
 #### 📁 /folder
 
 Any sub-folder you create in your repo will create a sub-folder in the resulting site.
@@ -93,9 +90,14 @@ From the folder where you cloned your website repo, run `./start.sh`.
 A convenient script to generate [[automatic citations | Automatic Citations]] on your computer.
 From the folder where you cloned your website repo, run `./build.sh`.
 
-</details>
-
 ## Advanced
+
+Files and folders used by the template.
+You might want to touch these if you want more customization, but make sure you know what you're doing.
+
+**Note:** Liquid has [special syntax to trim whitespace](https://shopify.github.io/liquid/basics/whitespace/) on either side of Liquid tags.
+Sometimes this matters, like when you have expressions on separate lines that might evaluate to blank, leading markdown to insert blank paragraphs, messing up layout.
+We recommend only adding the trim syntax when you observe unwanted whitespace/paragraphs in your resulting site.
 
 #### 📁 /_some-folder
 
