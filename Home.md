@@ -7,11 +7,12 @@ Spend less time reinventing the wheel, and more time running your lab.
 
 [⭐ See the demo](https://greenelab.github.io/lab-website-template/)
 
-[🖼️ Sites using the template]()
+[[🚀 Features | Features]]
 
-[🚀 Features]()
+[[🖼️ Gallery | Gallery]]
 
-[🧠 Background knowledge]()
+[[🧠 Background knowledge | Background Knowledge]]
+
 
 
 
