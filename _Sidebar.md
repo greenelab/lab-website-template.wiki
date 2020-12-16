@@ -10,7 +10,4 @@
 
 [[📝 Template contents | Template Contents]]
 
-
-
-
-
+[[❓ Support | Support]]
