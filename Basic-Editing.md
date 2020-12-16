@@ -1,4 +1,4 @@
-The tasks and files you'll most commonly be doing and using.
+The tasks/files you'll most commonly be doing/using.
 
 ## 📁 Generic Folders
 
