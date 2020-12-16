@@ -1,0 +1,11 @@
+There are a lot of different technologies involved in this template; it's okay if you don't have a deep understanding of them all.
+
+If you need help, first make sure to search through this documentation for the answer to your question.
+Also check the [issues](https://github.com/greenelab/lab-website-template/issues) and [discussions](https://github.com/greenelab/lab-website-template/discussions) to see if anyone has already had a similar problem.
+
+If you still need help, please post an issue or a discussion:
+
+[Issues](https://github.com/greenelab/lab-website-template/issues) - For feature suggestions, clarification of documentation, or bug reports  
+[Discussions](https://github.com/greenelab/lab-website-template/discussions) - For general discussions, help, and sharing
+
+As a last resort, you may email [casey@greenelab.com](mailto:casey@greenelab.com).
