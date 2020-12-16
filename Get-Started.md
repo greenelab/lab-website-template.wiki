@@ -1,16 +1,16 @@
-### Start a copy of this template
+## Start a copy of this template
 
 1. [Make a GitHub account](https://github.com/join)
 2. [Create a new repo under your account from this template](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template).
    We recommend naming your repository something like `your-lab-website` to avoid confusion with the template itself.
    Leave `Include all branches` unchecked.
 
-### Edit your site with GitHub
+## Edit your site with GitHub
 
 1. [[Find the item you want to edit | Template Contents]]
 2. [Edit the item through the GitHub website interface](https://docs.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository)
 
-### Edit your site on your computer
+## Edit your site on your computer
 
 1. [[Find the item you want to edit | Template Contents]]
 2. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
@@ -18,7 +18,7 @@
 4. Edit the item on your computer with your favorite [text editor](https://code.visualstudio.com/)
 5. [Commit the changes with Git](https://docs.github.com/en/github/managing-files-in-a-repository/managing-files-using-the-command-line)
 
-### Preview and test changes on GitHub
+## Preview and test changes on GitHub
 
 1. [Make a Netlify account](https://app.netlify.com/signup) for your organization
 2. [Hook up Netlify to your repo](https://docs.netlify.com/configure-builds/get-started/#basic-build-settings)
@@ -28,7 +28,7 @@ We recommend deleting them all, then adding just `GitHub commit status → Deplo
 With these, when you open or update a PR, Netlify will post a comment with a link to the preview and its status, and also add a [check](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/about-required-status-checks)/[status](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-status-checks) for the preview.
 4. [Make a pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) to your repo, and a live preview website of the changes will be automatically built and shown in the pull request according to your notifications.
 
-### Preview and test changes on your computer
+## Preview and test changes on your computer
 
 1. [Install Ruby](https://www.ruby-lang.org/en/documentation/installation/)
 2. [Install RubyGems](https://rubygems.org/pages/download)
@@ -39,7 +39,7 @@ With these, when you open or update a PR, Netlify will post a comment with a lin
 7. The site should automatically open in a browser.
    Any changes you make should automatically rebuild the site and refresh the page, except for changes to `_config.yml` which require re-running the start script.
 
-### Publish your site
+## Publish your site
 
 1. In `_config.yml`, set `baseurl` to a `/` and whatever you named your site repo, eg `/your-lab-website`
 2. [Turn on GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) in the settings of your repo
@@ -47,7 +47,7 @@ With these, when you open or update a PR, Netlify will post a comment with a lin
 4. Go where GitHub shows you that your site is published.
    If you haven't set up a custom domain, it should be at `https://your-lab.github.io/your-lab-website/` by default.
 
-### Hook up a custom domain
+## Hook up a custom domain
 
 Having a custom domain, like `greenelab.com`, is good for your brand and a professional look, and is easy and cheap to set up.
 
@@ -63,6 +63,6 @@ Then:
 
 1. In `_config.yml`, set `baseurl` to `""` to make the template assume that the root of your site is at `your-new-domain.com/` instead of, for example, `your-lab.github.io/your-lab-website`.
 
-### Update your site when this template gets updated
+## Update your site when this template gets updated
 
 See [this post](https://stackoverflow.com/questions/56577184/github-pull-changes-from-a-template-repository) about pulling upstream changes from a template repository.
