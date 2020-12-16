@@ -10,6 +10,8 @@
 
 [[🧠 Background knowledge | Background Knowledge]]
 
+[[🤖 Automatic citations | Automatic Citations]]
+
 [[📝 Template contents | Template Contents]]
 
 [[❓ Support | Support]]
