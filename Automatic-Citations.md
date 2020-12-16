@@ -4,10 +4,11 @@ And instead of Jekyll automatically building them, we need to run a special scri
 
 This page walks you through the process of getting automatic citations working.
 
-### Input your papers
+## Input your papers
 
+Input the papers you want to be available on your site in [`/_data/research-input.yml`](https://github.com/greenelab/lab-website-template/wiki/Template-Contents#-_data--research-inputyml).
 
-### Generate citations
+## Generate citations
 
 To generate citations automatically, we need to run a special Python script in `/_data/build-research.py`.
 The script uses [Manubot](https://manubot.org/) to generate a citation for each of your papers and exports the result.
@@ -40,6 +41,6 @@ Here's how to run the script manually so you can preview and test changes to you
 6. Citations will be automatically generated and output to `/_data/research-output.yml`
 7. The _research list_ component will now show the updated list of papers
 
-### Display your papers
+## Display your papers
 
 Any page or section where you want your list of papers to show up, put a [[research list component | Components#research-list]]
