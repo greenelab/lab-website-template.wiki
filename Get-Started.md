@@ -62,3 +62,7 @@ A summary of the instructions:
 Then:
 
 1. In `_config.yml`, set `baseurl` to `""` to make the template assume that the root of your site is at `your-new-domain.com/` instead of, for example, `your-lab.github.io/your-lab-website`.
+
+### Update your site when this template gets updated
+
+See [this post](https://stackoverflow.com/questions/56577184/github-pull-changes-from-a-template-repository) about pulling upstream changes from a template repository.
