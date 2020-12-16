@@ -1,5 +1,3 @@
-# Gallery
-
 Here are some sites made with _Lab Website Template_.
 See how the flexibility of the template can accommodate a wide variety of designs.
 
