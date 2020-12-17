@@ -246,7 +246,7 @@ You can link to an external image, or provide a relative url to an image in your
 
 A role (eg "programmer", "undergrad", "phd", etc) to assign to the team member.
 The role shows up as an icon and text on their bio page, and as an icon over their picture in the [[team list component | Components#team-list]].
-See the [[role component | Components#role]] for what unique roles can be specified or to add your own.
+Look in the [[role component | Components#role]] to see what unique roles can be specified or to add your own.
 
 **`group`**
 
@@ -260,7 +260,7 @@ This field is a list of variations of the team member's name to search for that 
 **`website` / `twitter` / etc**
 
 Social media links/handles for the team member.
-See the [[social link component | Components#social-link]] and [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html) for what social media sites can be specified or to add your own.
+Look at [[social link component | Components#social-link]] and [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html) to see what social media sites can be specified or to add your own.
 
 ## Blog Posts
 
