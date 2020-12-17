@@ -9,7 +9,7 @@
 [[▶️ Get Started | Get Started]]
 
 <details>
-<summary>[[📝 Basic Editing | Basic Editing ]]</summary>
+<summary>📝 Basic Editing</summary>
 
 - [[📁 Generic Folders | Basic Editing#generic-folders]]
 - [[📝 Index Files | Basic Editing#index-files]]
