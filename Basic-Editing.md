@@ -142,7 +142,7 @@ Where you input your resources to be displayed by the [[resource list component 
 ```yaml
 # a resource
 - title: Some tool
-  type: featured
+  group: featured
   image: images/some-image.jpg
   link: https://some-link.org/
   description: A description of the tool.
@@ -156,9 +156,9 @@ Where you input your resources to be displayed by the [[resource list component 
 
 A heading to show for the resource.
 
-**`type`**
+**`group`**
 
-An arbitrary type (eg "new", "featured", "legacy", etc) that the [[resource list component | Components#resource-list]] can filter by.
+An arbitrary group (eg "new", "featured", "legacy", etc) that the [[resource list component | Components#resource-list]] can filter by.
 
 **`image`**
 
@@ -185,10 +185,57 @@ A GitHub repo for the resource that the [[resource list component | Components#r
 
 Where your team member bios go.
 Each file will automatically generate its own page according to its filename.
-A file with the name `alex-lee.md` will generate a page at `yoursite.com/memebers/alex-lee`.
+For example, a file with the name `tim-member.md` will generate a page at `yoursite.com/members/tim-member`.
+
+The meta-data in each member file also determines what gets displayed in the [[team list component | Components#team-list]].
 
 ```markdown
+---
+title: Tim Member
+image: images/team/some-image.jpg
+role: programmer
+group: current
+search:
+  - T Member
+  - T. Member
+  - Timothy Member
+website: https://tims-website.com/
+twitter: tims_twitter
+
+---
+
+A bio for Tim, written in Markdown.
+A descriptions of his academic studies, his recent accomplishments, his goals for the future, his likes/dislikes, etc.
 ```
+
+**`title`**
+
+The name to show on the team member's page.
+
+**`image`**
+
+A url to a profile image for the team member's page.
+You can link to an external image, or provide a relative url to an image in your repo.
+
+**`role`**
+
+A role (eg "programmer", "undergrad", "phd", etc) to assign to the team member.
+The role shows up as an icon and text on their bio page, and as an icon over their picture in the [[team list component | Components#team-list]].
+See the [[role component | Components#role]] for what unique roles can be specified or to add your own.
+
+**`group`**
+
+An arbitrary group (eg "new", "alumni", etc) that the [[team list component | Components#team-list]] can filter by.
+
+**`search`**
+
+Team member pages have a link at the bottom that goes to the "research" page and pre-populates any [[card search component | Components#card-search]] with the team member's name.
+This field is a list of variations of the team member's name to search for that might be cited in papers.
+
+**`website` / `twitter` / etc**
+
+Social media links/handles for the team member.
+See the [[social link component | Components#social-link]] and [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/edit/main/_layouts/member.html) for what social media sites can be specified or to add your own.
 
 ## 🖊️ Blog Posts
 
