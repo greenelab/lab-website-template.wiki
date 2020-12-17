@@ -350,14 +350,14 @@ instagram: fakeinstagramhandle # without the @
 youtube: fakeyoutubechannel # without the @
 
 # base directory where site is hosted
-baseurl: /lab-website-template
+baseurl: /your-lab-website
 
 # default front matter parameters for markdown files
 defaults:
   - scope:
       path: ""
     values:
-      description: An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.
+      description: A description of your site.
       background: images/test-tube.jpg
       layout: default
 
@@ -376,6 +376,22 @@ Appears in various spots in the template, but most notably, in the name of the t
 **`email` / `google` / `github` / etc**
 
 Default social media links for the [[social link component | Components#social-link]], notably used in the [[footer component | Components#footer]].
+
+**`baseurl`**
+
+Tells Jekyll what directory your site is being hosted from, eg `some-domain.com/` vs `some-domain.com/some-folder`.
+This affects how links between different pages on your site work and how testing the site on your computer works.
+
+To start, you should set this to whatever you named your repo, because by default your site [[will be published | Get Started#publish-your-site]] at a url like `https://your-lab.github.io/your-lab-website/`.
+If you're [[hooking up a custom domain | Get Started#hook-up-a-custom-domain]] or otherwise hosting your site from the root directory, set this to `""`".
+
+**`defaults` → `description`**
+
+The default description that will show under search engine results for any page.
+
+**`defaults` → `background`**
+
+The default background image for each page, used in the header and footer.
 
 ## 💻 Start Script
 
