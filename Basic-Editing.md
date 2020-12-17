@@ -22,8 +22,7 @@ Navigating to `yoursite.com/awards`, for example, would actually take you to `yo
 Where you input your papers.
 
 ```yml
-...
-
+# a paper
 - id: doi:10.12345
   image: https://image-database.com/some-image
   repo: your-lab/some-repo
@@ -37,6 +36,7 @@ Where you input your papers.
       text: My Personal Website
       link: http://some-website.com/
 
+# another paper
 ...
 ```
 
@@ -50,6 +50,7 @@ An identifier string that [Manubot](https://manubot.org/) can understand and cit
 A url to a striking image for the paper.
 Use a figure from the paper, or if there are none, a journal logo or issue cover.
 You can link to an external image, or provide a relative url to an image in your repo.
+If not specified, or if the image url is broken, a default thumbnail will be shown.
 
 **`repo`**
 
