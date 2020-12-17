@@ -11,7 +11,7 @@
 <details>
 <summary>📝 Basic Editing</summary>
 
-- [[📁 Generic Folders | Basic Editing#generic-folders]]
+- [[📁 Generic Folders | Basic-Editing#generic-folders]]
 - [[📝 Index Files | Basic Editing#index-files]]
 - [[📜 Input Papers | Basic Editing#input-papers]]
 - [[🤖 Generate Citations | Basic Editing#generate-citations]]
