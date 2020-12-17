@@ -1,13 +1,13 @@
 The tasks/files you'll most commonly be doing/using.
 
-## 📁 Generic Folders
+## Generic Folders
 
 Any sub-folder you create in your repo will create a sub-folder in the resulting site.
 
 For example, if you create a folder named `/awards` and put a file named [`index.md` file](#-index-files) in it, you'll have a page at `yoursite.com/awards`.
 The pages built into this template (`/blog`, `/contact`, `/research`, `/resources`, `/team`) are just a side effect of this; they can be freely renamed.
 
-## 📝 Index Files
+## Index Files
 
 "Index" is a web naming convention for referring to the "main" page of a particular folder.
 The `index.md` file in the root of the repo is the landing/home page for your site.
@@ -39,7 +39,7 @@ Overrides the site-wide default description in the [config file](#-config-file).
 A background image for the page, used in the header and footer.
 Overrides the site-wide default background in the [config file](#-config-file).
 
-## 📜 Input Papers
+## Input Papers
 
 [`/_data/research-input.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-input.yml)
 
@@ -111,7 +111,7 @@ In rare cases, you may want to override information that Manubot returns for the
 Any property you manually put in the input will be passed through untouched to the output.
 If you do this, use the output file as a reference for what format the template expects certain properties to be in (eg dates should be `YYYY-MM-DD`).
 
-## 🤖 Generate Citations
+## Generate Citations
 
 To generate citations automatically, we need to run a special Python script [`/_data/build-research.py`](https://github.com/greenelab/lab-website-template/blob/main/_data/build-research.py).
 The script uses [Manubot](https://manubot.org/) to generate a citation for each paper, then exports the results.
@@ -151,14 +151,14 @@ To save time, when going through the list of papers, the script skips ones that 
 To clear this "cache", simply delete the output file.
 Or if you want to re-generate the citation for a particular paper, find its entry in the output file and delete it.
 
-## 📜 Display Papers
+## Display Papers
 
 [`/_data/research-output.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml)
 
 Where your fully cited papers get exported after generating citations.
 The [[research list component | Components#research-list]] will read from this file and display your papers wherever you put the component on your site.
 
-## 🧰 Input Resources
+## Input Resources
 
 [`/_data/resources.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/resources.yml)
 
@@ -204,7 +204,7 @@ A description of the resource.
 
 A GitHub repo for the resource that the [[resource list component | Components#resource-list]] will automatically fetch tags (aka "topics") from and display.
 
-## 👥 Team Members
+## Team Members
 
 [`/_members`](https://github.com/greenelab/lab-website-template/blob/main/_members)
 
@@ -262,7 +262,7 @@ This field is a list of variations of the team member's name to search for that 
 Social media links/handles for the team member.
 See the [[social link component | Components#social-link]] and [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html) for what social media sites can be specified or to add your own.
 
-## 🖊️ Blog Posts
+## Blog Posts
 
 [`/_posts`](https://github.com/greenelab/lab-website-template/blob/main/_posts)
 
@@ -310,7 +310,7 @@ The author's team member page filename.
 A list of topics/themes for the blog post.
 Shows up on the post page and in the [[blog list component | Components#blog-list]].
 
-## 🎭 Icons
+## Icons
 
 [`/icons`](https://github.com/greenelab/lab-website-template/blob/main/icons)
 
@@ -324,7 +324,7 @@ What's included in this template is a simplified subset that should work fine on
 
 **Note:** [`/_includes/icons.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/icons.html) and [`/icons/site.webmanifest`](https://github.com/greenelab/lab-website-template/blob/main/icons/site.webmanifest) assume this folder is called `/icons`.
 
-## 🖼️ Images
+## Images
 
 [`/images`](https://github.com/greenelab/lab-website-template/blob/main/images)
 
@@ -332,7 +332,7 @@ A default folder to hold all your site's images.
 You can organize and place your images however you want though.
 For example, you could put photos of your team in `/team/photos/` and just refer to them like `team/photos/anna-sun.jpg`.
 
-## ⚙️ Config File
+## Config File
 
 [`_config.yml`](https://github.com/greenelab/lab-website-template/blob/main/_config.yml)
 
@@ -393,14 +393,14 @@ The default description that will show under search engine results for any page.
 
 The default background image for each page, used in the header and footer.
 
-## 💻 Start Script
+## Start Script
 
 [`start.sh`](https://github.com/greenelab/lab-website-template/blob/main/_config.yml)
 
 A convenient script to start and open the site on your computer.
 From the folder where you cloned your website repo, run `./start.sh`.
 
-## 💻 Build Script
+## Build Script
 
 [`build.sh`](https://github.com/greenelab/lab-website-template/blob/main/_config.yml)
 
