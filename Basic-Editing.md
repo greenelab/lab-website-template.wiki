@@ -20,15 +20,13 @@ Navigating to `yoursite.com/awards`, for example, would actually take you to `yo
 [`/_data/research-input.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-input.yml)
 
 Where you input your papers for citation generation and for the [[research list component | Research List Component]].
-Papers work a little bit different than the rest of the template.
-Instead of typing out your citation manually, you just provide an identifier like a doi.
 
 ```yml
 ```
 
 ## 🤖 Generate Citations
 
-To generate citations automatically, we need to run a special Python script [`/_data/build-research.py`](https://github.com/greenelab/lab-website-template/blob/main/_data/build-research.py) just for the citations.
+To generate citations automatically, we need to run a special Python script [`/_data/build-research.py`](https://github.com/greenelab/lab-website-template/blob/main/_data/build-research.py).
 The script uses [Manubot](https://manubot.org/) to generate a citation for each of your papers and exports the result.
 
 ### On GitHub
@@ -139,5 +137,5 @@ From the folder where you cloned your website repo, run `./start.sh`.
 
 [`build.sh`](https://github.com/greenelab/lab-website-template/blob/main/_config.yml)
 
-A convenient script to generate [[automatic citations | Automatic Citations]] on your computer.
+A script to run if you are [generating automatic citations on your computer](#on-your-computer).
 From the folder where you cloned your website repo, run `./build.sh`.
