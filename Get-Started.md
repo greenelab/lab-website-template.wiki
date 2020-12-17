@@ -41,7 +41,7 @@ With these, when you open or update a PR, Netlify will post a comment with a lin
 
 ## Publish your site
 
-1. In the [[config file | Basic Editing#-config-file]], set `baseurl` to a `/` and whatever you named your site repo, eg `/your-lab-website`
+1. In the [[config file | Basic Editing#config-file]], set `baseurl` to a `/` and whatever you named your site repo, eg `/your-lab-website`
 2. [Turn on GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) in the settings of your repo
 3. Your site should be live within a minute or two
 4. Go where GitHub shows you that your site is published.
@@ -61,7 +61,7 @@ A summary of the instructions:
 
 Then:
 
-1. In the [[config file | Basic Editing#-config-file]], set `baseurl` to `""` to make the template assume that the root of your site is at `your-new-domain.com/` instead of, for example, `your-lab.github.io/your-lab-website`.
+1. In the [[config file | Basic Editing#config-file]], set `baseurl` to `""` to make the template assume that the root of your site is at `your-new-domain.com/` instead of, for example, `your-lab.github.io/your-lab-website`.
 
 ## Update your site when this template gets updated
 
