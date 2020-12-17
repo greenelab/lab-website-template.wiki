@@ -158,7 +158,7 @@ Or if you want to re-generate the citation for a particular paper, find its entr
 Where your fully cited papers get exported after generating citations.
 The [[research list component | Components#research-list]] will read from this file and display your papers wherever you put the component on your site.
 
-## Input Resources
+## Resources
 
 [`/_data/resources.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/resources.yml)
 
