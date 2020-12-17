@@ -1,7 +1,7 @@
 More advanced tasks/files that you might be doing/using if you want to customize the template.
 Make sure you [[know what you're doing | Background Knowledge]]!
 
-## Blog post comments
+## Blog Post Comments
 
 Having comments on blog posts (or elsewhere) isn't a trivial feature to implement.
 There needs to be 1) a plugin on the page that lets users log in, read comments, and post new ones, and 2) a server running to receive, permanently store, and retrieve comments.
