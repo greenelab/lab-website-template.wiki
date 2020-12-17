@@ -32,7 +32,7 @@ The title of the page to be shown in the tab name after the [site title](#-confi
 **`description`**
 
 A description of the page that will show under search engine results.
-Overrides the site-wide default description in the [config file](#-config-file)..
+Overrides the site-wide default description in the [config file](#-config-file).
 
 **`background`**
 
