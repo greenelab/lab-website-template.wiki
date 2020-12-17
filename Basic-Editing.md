@@ -41,47 +41,47 @@ Where you input your papers.
 ...
 ```
 
-**`id`** (required)
+**`id`**
 
 An identifier string that [Manubot](https://manubot.org/) can understand and cite: an identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc), then a `:`, then the id of the paper.
 [See here](https://github.com/manubot/manubot/blob/main/manubot/cite/handlers.py#L126) for a full list of identifier types that Manubot supports.
 
-**`image`** (strongly recommended)
+**`image`**
 
 A url to a striking image for the paper.
 Use a figure from the paper, or if there are none, a journal logo or issue cover.
 You can link to an external image, or provide a relative url to an image in your repo.
 If not specified, or if the image url is broken, a default thumbnail will be shown.
 
-**`repo`**
+**`repo`** (optional)
 
 A GitHub repo for the paper that the [[research list component | Components#research-list]] will automatically fetch tags (aka "topics") from and display.
 
-**`tags`**
+**`tags`** (optional)
 
 A list of tags for the paper that the [[research list component | Components#research-list]] will display, along with any tags fetched from `repo`.
 Tags should generally be key topics/themes representing the paper.
 
-**`extra-links`**
+**`extra-links`** (optional)
 
 A list of additional links for the paper, aside from the one Manubot returns for the citation, that the [[research list component | Components#research-list]] will display.
 
-**`type`**
+**`type`** (optional)
 
 Determines the icon and default text to show in the link.
 Look in [`/_includes/paper-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/paper-link.html) to see what unique types can be specified.
 
-**`text`**
+**`text`** (optional)
 
 The text to show next to the icon in the link.
 If not specified, it defaults to some generic text that matches the `type`.
 
-**`link`**
+**`link`** (optional)
 
 The url to link to.
 If not specified, defaults to the url that Manubot returns for the citation.
 
-**`date` / `authors` / `publisher` / other**
+**`date` / `authors` / `publisher` / other** (optional)
 
 In rare cases, you may want to override information that Manubot returns for the citation.
 Any property you manually put in the input will be passed through untouched to the output.
@@ -157,7 +157,7 @@ Where you input your resources to be displayed by the [[resource list component 
 
 A heading to show for the resource.
 
-**`group`**
+**`group`** (optional)
 
 An arbitrary group (eg "new", "featured", "legacy", etc) that the [[resource list component | Components#resource-list]] can filter by.
 
@@ -176,7 +176,7 @@ The image and title become clickable links to this url.
 
 A description of the resource.
 
-**`repo`**
+**`repo`** (optional)
 
 A GitHub repo for the resource that the [[resource list component | Components#resource-list]] will automatically fetch tags (aka "topics") from and display.
 
