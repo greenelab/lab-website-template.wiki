@@ -73,7 +73,7 @@ Look in [`/_includes/paper-link.html`](https://github.com/greenelab/lab-website-
 **`text`**
 
 The text to show next to the icon in the link.
-If not specified, it defaults to some generic text that matches the `type` (see [`/_includes/paper-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/paper-link.html)).
+If not specified, it defaults to some generic text that matches the `type`.
 
 **`link`**
 
