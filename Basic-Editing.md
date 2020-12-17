@@ -29,6 +29,7 @@ Where you input your papers.
   tags:
     - biology
     - big data
+    - medicine
   extra-links:
     - type: source
       link: https://github.com/your-lab/some-repo
@@ -235,7 +236,7 @@ This field is a list of variations of the team member's name to search for that 
 **`website` / `twitter` / etc**
 
 Social media links/handles for the team member.
-See the [[social link component | Components#social-link]] and [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/edit/main/_layouts/member.html) for what social media sites can be specified or to add your own.
+See the [[social link component | Components#social-link]] and [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html) for what social media sites can be specified or to add your own.
 
 ## 🖊️ Blog Posts
 
@@ -245,10 +246,45 @@ Where your blog posts go.
 Each file will automatically generate its own page according to its filename.
 
 Name your post files in the format `YYYY-MM-DD-your-post-title.md`.
-A file with the name `2020-04-26-intro-to-deep-learning` will generate a page at `yoursite.com/2020/04/26/intro-to-deep-learning`.
+For example, a file with the name `2020-04-26-intro-to-deep-learning` will generate a page at `yoursite.com/2020/04/26/intro-to-deep-learning`.
+
+The meta-data in each post file also determines what gets displayed in the [[blog list component | Components#blog-list]].
 
 ```markdown
+---
+title: An ordinary day in the life of me
+author: Tim Member
+member-page: tim-member
+tags:
+  - biology
+  - big data
+  - medicine
+---
+
+A blog post written in Markdown.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 ```
+
+**`title`**
+
+The title for the blog post.
+
+**`author`**
+
+The author for the blog post.
+
+**`member-page`**
+
+The author's team member page filename.
+
+**`tags`**
+
+A list of topics/themes for the blog post.
+Shows up on the post page and in the [[blog list component | Components#blog-list]].
 
 ## 🎭 Icons
 
