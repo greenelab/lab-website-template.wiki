@@ -1,5 +1,5 @@
 More advanced tasks/files that you might be doing/using if you want to customize the template.
-Make sure you know what you're doing!
+Make sure you [[know what you're doing | Background Knowledge]]!
 
 ## 📁 Includes
 
