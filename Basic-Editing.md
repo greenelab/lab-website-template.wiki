@@ -383,7 +383,7 @@ Tells Jekyll what directory your site is being hosted from, eg `some-domain.com/
 This affects how links between different pages on your site work and how testing the site on your computer works.
 
 To start, you should set this to whatever you named your repo, because by default your site [[will be published | Get Started#publish-your-site]] at a url like `https://your-lab.github.io/your-lab-website/`.
-If you're [[hooking up a custom domain | Get Started#hook-up-a-custom-domain]] or otherwise hosting your site from the root directory, set this to `""`".
+If you're [[hooking up a custom domain | Get Started#hook-up-a-custom-domain]] or otherwise hosting your site from the root directory, set this to `""`.
 
 **`defaults` → `description`**
 
