@@ -1,10 +1,8 @@
 [[🏠 Docs Home | Home]]
 
-[⭐ Demo](https://greenelab.github.io/lab-website-template/)
+[⭐ Demos](https://greenelab.github.io/lab-website-template/)
 
 [[🚀 Features | Features]]
-
-[[🖼️ Gallery | Gallery]]
 
 [[🧠 Background Knowledge | Background Knowledge]]
 
