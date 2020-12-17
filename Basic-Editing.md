@@ -15,6 +15,30 @@ The `index.md` file in the root of the repo is the landing/home page for your si
 Likewise, an `index.md` file in a sub-folder is the main page for that sub-folder.
 Navigating to `yoursite.com/awards`, for example, would actually take you to `yoursite.com/awards/index.html`, generated from `/awards/index.md`.
 
+```markdown
+---
+title: Awards
+description: Description unique to this page
+background: images/different-bg-for-this-page.jpg
+---
+
+Some text written in Markdown for the Awards page.
+```
+
+**`title`**
+
+The title of the page to be shown in the tab name after the [site title](#-config-file), like `Your Lab Website - Awards`.
+
+**`description`**
+
+A description of the page that will show under search engine results.
+Overrides the site-wide default description in the [config file](#-config-file)..
+
+**`background`**
+
+A background image for the page, used in the header and footer.
+Overrides the site-wide default background in the [config file](#-config-file).
+
 ## 📜 Input Papers
 
 [`/_data/research-input.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-input.yml)
@@ -313,10 +337,45 @@ For example, you could put photos of your team in `/team/photos/` and just refer
 [`_config.yml`](https://github.com/greenelab/lab-website-template/blob/main/_config.yml)
 
 The main Jekyll configuration for your site.
-Contains important site-wide things like the site title, the site url, the default email/twitter/etc, the default background image, and more.
+Contains important site-wide settings and variables.
 
 ```markdown
+# site-wide variables
+title: Lab Website Template
+email: jane.smith@gmail.com
+google: Jane Smith # Google Scholar
+github: fakelab
+twitter: faketwitterhandle # without the @
+instagram: fakeinstagramhandle # without the @
+youtube: fakeyoutubechannel # without the @
+
+# base directory where site is hosted
+baseurl: /lab-website-template
+
+# default front matter parameters for markdown files
+defaults:
+  - scope:
+      path: ""
+    values:
+      description: An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.
+      background: images/test-tube.jpg
+      layout: default
+
+# other stuff to ignore
+...
 ```
+
+Much of what is in this file is more appropriately documented on [https://jekyllrb.com/docs/configuration/](https://jekyllrb.com/docs/configuration/).
+We'll just talk about the the more common fields you might want to edit.
+
+**`title`**
+
+The title of your site.
+Appears in various spots in the template, but most notably, in the name of the tab and the [[header component | Components#header]].
+
+**`email` / `google` / `github` / etc**
+
+Default social media links for the [[social link component | Components#social-link]], notably used in the [[footer component | Components#footer]].
 
 ## 💻 Start Script
 
