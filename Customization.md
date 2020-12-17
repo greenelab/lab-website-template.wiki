@@ -73,13 +73,14 @@ We recommend only adding the trim syntax when you observe unwanted whitespace/pa
 ## Under the Hood
 
 Files and folders used internally by Jekyll or other tools in the setup.
-You probably shouldn't ever need to edit these.
+You probably won't ever need to edit these.
 
+- `404.md` - A fallback page for when a user goes to a page that doesn't exist on your site.
+- `.gitignore` - Files to not be tracked/included in your site's repo.
 - `/_site` - The "compiled" output of the entire Jekyll site.
   Changes to it will get overwritten every time the site is rebuilt.
   This folder is also what GitHub reads to make the GitHub Pages site.
 - `/.jekyll-cache` - Cache so that Jekyll can build and re-build the site quickly.
-- `.gitignore` - Files to not be tracked/included in your site's repo.
 - `debug.log` - Jekyll outputs this log when something goes wrong compiling the site.
 - `Gemfile` and `Gemfile.lock` - Files that specify the package dependencies of the project.
   Similar to `package.json` and `package-lock.json` in `npm`.
