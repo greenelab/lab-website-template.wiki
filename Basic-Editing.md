@@ -4,7 +4,7 @@ The tasks/files you'll most commonly be doing/using.
 
 Any sub-folder you create in your repo will create a sub-folder in the resulting site.
 
-For example, if you create a folder named `/awards` and put a file named [`index.md` file](#-index-files) in it, you'll have a page at `yoursite.com/awards`.
+For example, if you create a folder named `/awards` and put a file named [`index.md` file](#index-files) in it, you'll have a page at `yoursite.com/awards`.
 The pages built into this template (`/blog`, `/contact`, `/research`, `/resources`, `/team`) are just a side effect of this; they can be freely renamed.
 
 ## Index Files
@@ -27,17 +27,17 @@ Some text written in Markdown for the Awards page.
 
 **`title`**
 
-The title of the page to be shown in the tab name after the [site title](#-config-file), like `Your Lab Website - Awards`.
+The title of the page to be shown in the tab name after the [site title](#config-file), like `Your Lab Website - Awards`.
 
 **`description`**
 
 A description of the page that will show under search engine results.
-Overrides the site-wide default description in the [config file](#-config-file).
+Overrides the site-wide default description in the [config file](#config-file).
 
 **`background`**
 
 A background image for the page, used in the header and footer.
-Overrides the site-wide default background in the [config file](#-config-file).
+Overrides the site-wide default background in the [config file](#config-file).
 
 ## Input Papers
 
