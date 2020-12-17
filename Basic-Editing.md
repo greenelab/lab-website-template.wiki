@@ -22,7 +22,68 @@ Navigating to `yoursite.com/awards`, for example, would actually take you to `yo
 Where you input your papers.
 
 ```yml
+...
+
+- id: doi:10.12345
+  image: https://image-database.com/some-image
+  repo: your-lab/some-repo
+  tags:
+    - biology
+    - big data
+  extra-links:
+    - type: source
+      link: https://github.com/your-lab/some-repo
+    - type: website
+      text: My Personal Website
+      link: http://some-website.com/
+
+...
 ```
+
+**`id`** (required)
+
+An identifier string that [Manubot](https://manubot.org/) can understand and cite: an identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc), then a `:`, then the id of the paper.
+[See here](https://github.com/manubot/manubot/blob/main/manubot/cite/handlers.py#L126) for a full list of identifier types that Manubot supports.
+
+**`image`**
+
+A url to a striking image for the paper.
+Use a figure from the paper, or if there are none, a journal logo or issue cover.
+You can link to an external image, or provide a relative url to an image in your repo.
+
+**`repo`**
+
+A GitHub repo for the paper that the [[research list component | Components#research-list]] will automatically fetch tags (aka "topics") from and display.
+
+**`tags`**
+
+A list of tags for the paper that the [[research list component | Components#research-list]] will display, along with any tags fetched from `repo`.
+Tags should generally be key topics/themes representing the paper.
+
+**`extra-links`**
+
+A list of additional links for the paper, aside from the one Manubot returns for the citation, that the [[research list component | Components#research-list]] will display.
+
+**`type`**
+
+Determines the icon and default text to show in the link.
+Look in [`/_includes/paper-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/paper-link.html) to see what unique types can be specified.
+
+**`text`**
+
+The text to show next to the icon in the link.
+If not specified, it defaults to some generic text that matches the `type` (see [`/_includes/paper-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/paper-link.html)).
+
+**`link`**
+
+The url to link to.
+If not specified, defaults to the url that Manubot returns for the citation.
+
+**`date` / `authors` / `publisher` / other**
+
+In rare cases, you may want to override information that Manubot returns for the citation.
+Any property you manually put in the input will be passed through untouched to the output.
+If you do this, use the output file as a reference for what format the template expects certain properties to be in (eg dates should be YYYY-MM-DD).
 
 ## 🤖 Generate Citations
 
@@ -38,7 +99,7 @@ Here's how to have GitHub run the script for you so you can conveniently preview
 3. Add or change the desired papers in `/_data/research-input.yml`
 4. [Make a pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)† with the changes 
 5. GitHub should automatically run the Python script
-6. Citations will be automatically generated and output to `/_data/research-output.yml`
+6. Citations should be automatically generated and exported to `/_data/research-output.yml`
 7. GitHub should automatically commit the output file onto your pull request
 8. The _research list_ component will now (in [pull request previews](#previewing-and-testing-changes-on-the-github-website) and when you merge the pull request) show the updated list of papers
 
@@ -54,7 +115,7 @@ Here's how to run the script manually so you can preview and test changes to you
 3. [Install Manubot](https://github.com/manubot/manubot#installation)
 4. Add or change the desired papers in `/_data/research-input.yml`
 5. Run `./build.sh`, which will run the Python script
-6. Citations will be automatically generated and output to `/_data/research-output.yml`
+6. Citations should be automatically generated and output to `/_data/research-output.yml`
 7. The _research list_ component will now show the updated list of papers
 
 ## 📜 Display Papers
