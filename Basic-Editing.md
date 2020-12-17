@@ -84,7 +84,7 @@ If not specified, defaults to the url that Manubot returns for the citation.
 
 In rare cases, you may want to override information that Manubot returns for the citation.
 Any property you manually put in the input will be passed through untouched to the output.
-If you do this, use the output file as a reference for what format the template expects certain properties to be in (eg dates should be YYYY-MM-DD).
+If you do this, use the output file as a reference for what format the template expects certain properties to be in (eg dates should be `YYYY-MM-DD`).
 
 ## 🤖 Generate Citations
 
@@ -137,10 +137,47 @@ The [[research list component | Components#research-list]] will read from this f
 
 [`/_data/resources.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/resources.yml)
 
-Where you input your resources for the [[resource list component | Components#resource-list]].
+Where you input your resources to be displayed by the [[resource list component | Components#resource-list]].
 
 ```yaml
+# a resource
+- title: Some tool
+  type: featured
+  image: images/some-image.jpg
+  link: https://some-link.org/
+  description: A description of the tool.
+  repo: your-lab/some-repo
+
+# another resource
+...
 ```
+
+**`title`**
+
+A heading to show for the resource.
+
+**`type`**
+
+An arbitrary type (eg "new", "featured", "legacy", etc) that the [[resource list component | Components#resource-list]] can filter by.
+
+**`image`**
+
+A url to a striking image for the resource.
+You can link to an external image, or provide a relative url to an image in your repo.
+If not specified, or if the image url is broken, a default thumbnail will be shown.
+
+**`link`**
+
+A url to link to for the resource.
+The image and title become clickable links to this url.
+
+**`description`**
+
+A description of the resource.
+
+**`repo`**
+
+A GitHub repo for the resource that the [[resource list component | Components#resource-list]] will automatically fetch tags (aka "topics") from and display.
 
 ## 👥 Team Members
 
