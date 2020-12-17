@@ -61,7 +61,7 @@ A summary of the instructions:
 
 Then:
 
-1. In `_config.yml`, set `baseurl` to `""` to make the template assume that the root of your site is at `your-new-domain.com/` instead of, for example, `your-lab.github.io/your-lab-website`.
+1. In [[`_config.yml` | Basic Editing#-config-file]], set `baseurl` to `""` to make the template assume that the root of your site is at `your-new-domain.com/` instead of, for example, `your-lab.github.io/your-lab-website`.
 
 ## Update your site when this template gets updated
 
