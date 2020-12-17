@@ -45,7 +45,7 @@ Where you input your papers.
 An identifier string that [Manubot](https://manubot.org/) can understand and cite: an identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc), then a `:`, then the id of the paper.
 [See here](https://github.com/manubot/manubot/blob/main/manubot/cite/handlers.py#L126) for a full list of identifier types that Manubot supports.
 
-**`image`**
+**`image`** (strongly recommended)
 
 A url to a striking image for the paper.
 Use a figure from the paper, or if there are none, a journal logo or issue cover.
@@ -91,7 +91,7 @@ If you do this, use the output file as a reference for what format the template 
 To generate citations automatically, we need to run a special Python script [`/_data/build-research.py`](https://github.com/greenelab/lab-website-template/blob/main/_data/build-research.py).
 The script uses [Manubot](https://manubot.org/) to generate a citation for each paper, then exports the results.
 
-### On GitHub
+#### On GitHub
 
 Here's how to have GitHub run the script for you so you can conveniently preview and test changes to your papers on the GitHub website.
 
@@ -102,12 +102,12 @@ Here's how to have GitHub run the script for you so you can conveniently preview
 5. GitHub should automatically run the Python script
 6. Citations should be automatically generated and exported to `/_data/research-output.yml`
 7. GitHub should automatically commit the output file onto your pull request
-8. The _research list_ component will now (in [pull request previews](#previewing-and-testing-changes-on-the-github-website) and when you merge the pull request) show the updated list of papers
+8. The [[research list component | Components#research-list]] will now (in [pull request previews](#previewing-and-testing-changes-on-the-github-website) and when you merge the pull request) show the updated list of papers
 
 † When possible, make pull requests from branches on your main website repo rather than from forks of it.
 GitHub Actions still has certain [quirks](https://github.com/stefanzweifel/git-auto-commit-action/issues/117) and [limitations](https://github.com/stefanzweifel/git-auto-commit-action#using-the-action-in-forks-from-public-repositories) with forks, so theses processes will be more reliable with branches.
 
-### On your computer
+#### On your computer
 
 Here's how to run the script manually so you can preview and test changes to your papers on your computer.
 
@@ -117,17 +117,27 @@ Here's how to run the script manually so you can preview and test changes to you
 4. Add or change the desired papers in `/_data/research-input.yml`
 5. Run `./build.sh`, which will run the Python script
 6. Citations should be automatically generated and output to `/_data/research-output.yml`
-7. The _research list_ component will now show the updated list of papers
+7. The [[research list component | Components#research-list]] will now show the updated list of papers
+
+#### Citation Cache
+
+If you have [hundreds of papers](https://greenelab.com/research/), generating the citations for all of them can take a while.
+To save time, when going through the list of papers, the script skips ones that are already in the output (that have the same `id` field).
+To clear this "cache", simply delete the output file.
+Or if you want to re-generate the citation for a particular paper, find its entry in the output file and delete it.
 
 ## 📜 Display Papers
 
-Anywhere you want your list of papers to show up, put a [[research list component | Components#research-list]]
+[`/_data/research-output.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml)
+
+Where your fully cited papers get exported after generating citations.
+The [[research list component | Components#research-list]] will read from this file and display your papers wherever you put the component on your site.
 
 ## 🧰 Input Resources
 
 [`/_data/resources.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/resources.yml)
 
-Where you input your resources for the [[resource list component | Resource List Component]].
+Where you input your resources for the [[resource list component | Components#resource-list]].
 
 ```yaml
 ```
