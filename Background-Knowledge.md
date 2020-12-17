@@ -12,6 +12,8 @@ That said, the template tries to make things as simple as possible, and if you'r
   Any changes you make to the code will update on the site automatically.
 - **[GitHub Actions](https://github.com/features/actions)** (or _gh-actions_ for short) is a feature of GitHub that can (among other things) automatically run scripts and other actions when changes are made to a repo.
   Setting up GitHub Actions is only needed for certain specific tasks that aren't handled automatically by Jekyll or other parts of the template.
+- **[YAML](https://en.wikipedia.org/wiki/YAML)** is a format for writing large structured sets/lists of data.
+  The template uses this format as an easy way to input papers and resources for your site.
 - **[HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)** is how you write the main content of a web page.
   It tells the browser what to show, like paragraphs of text, tables of numbers, images with captions, etc.
 - **[Markdown](https://en.wikipedia.org/wiki/Markdown)** is a easier way to write certain [basic things from HTML](https://commonmark.org/help/).
