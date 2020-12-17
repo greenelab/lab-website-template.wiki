@@ -9,21 +9,21 @@
 [[▶️ Get Started | Get Started]]
 
 <details>
-<summary>📝 Basic Editing</summary>
+<summary>[[📝 Basic Editing | Basic Editing]]</summary>
 
-- [[📁 Generic Folders | Basic-Editing#generic-folders]]
-- [[📝 Index Files | Basic Editing#index-files]]
-- [[📜 Input Papers | Basic Editing#input-papers]]
-- [[🤖 Generate Citations | Basic Editing#generate-citations]]
-- [[📜 Display Papers | Basic Editing#display-papers]]
-- [[🧰 Resources | Basic Editing#resources]]
-- [[👥 Team Members | Basic Editing#team-members]]
-- [[🖊️ Blog Posts | Basic Editing#blog-posts]]
-- [[🎭 Icons | Basic Editing#icons]]
-- [[🖼️ Images | Basic Editing#images]]
-- [[⚙️ Config File | Basic Editing#config-file]]
-- [[💻 Start Script | Basic Editing#start-script]]
-- [[💻 Build Script | Basic Editing#build-script]]
+- [📁 Generic Folders](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#generic-folders)
+- [📝 Index Files](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#index-files)
+- [📜 Input Papers](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#input-papers)
+- [🤖 Generate Citations](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#generate-citations)
+- [📜 Display Papers](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#display-papers)
+- [🧰 Resources](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#resources)
+- [👥 Team Members](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#team-members)
+- [🖊️ Blog Posts](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#blog-posts)
+- [🎭 Icons](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#icons)
+- [🖼️ Images](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#images)
+- [⚙️ Config File](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#config-file)
+- [💻 Start Script](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#start-script)
+- [💻 Build Script](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#build-script)
 
 </details>
 
