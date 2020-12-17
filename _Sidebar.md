@@ -1,6 +1,6 @@
 [[🏠 Docs Home | Home]]
 
-[⭐ Demos](https://greenelab.github.io/lab-website-template/)
+[[⭐ Demos | Demos]]
 
 [[🚀 Features | Features]]
 
