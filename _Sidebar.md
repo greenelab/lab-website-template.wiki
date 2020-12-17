@@ -32,14 +32,14 @@
 <details>
 <summary>[[⚙️ Customization | Customization ]]</summary>
 
-- [💬 Blog Post Comments](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#blog-post-comments)
-- [🎞️ Layouts](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#layouts)
-- [🎨 Styles](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#styles)
-- [🧱 Includes](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#includes)
-- [🔌 Plugins](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#plugins)
-- [📁 Collection Folders](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#collection-folders)
-- [⬜ Whitespace Quirks](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#whitespace-quirks)
-- [⚙️ Under the Hood](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#under-the-hood)
+- [💬 Blog Post Comments](https://github.com/greenelab/lab-website-template/wiki/Customization#blog-post-comments)
+- [🎞️ Layouts](https://github.com/greenelab/lab-website-template/wiki/Customization#layouts)
+- [🎨 Styles](https://github.com/greenelab/lab-website-template/wiki/Customization#styles)
+- [🧱 Includes](https://github.com/greenelab/lab-website-template/wiki/Customization#includes)
+- [🔌 Plugins](https://github.com/greenelab/lab-website-template/wiki/Customization#plugins)
+- [📁 Collection Folders](https://github.com/greenelab/lab-website-template/wiki/Customization#collection-folders)
+- [⬜ Whitespace Quirks](https://github.com/greenelab/lab-website-template/wiki/Customization#whitespace-quirks)
+- [⚙️ Under the Hood](https://github.com/greenelab/lab-website-template/wiki/Customization#under-the-hood)
 
 </details>
 
