@@ -77,7 +77,7 @@ You probably won't ever need to edit these.
 
 - `404.md` - A fallback page for when a user goes to a page that doesn't exist on your site.
 - `.gitignore` - Files to not be tracked/included in your site's repo.
-- `.github` - Files related to GitHub Actions that help [[build the research page | Basic Editing#generate-citations]].
+- `/.github` - Files related to GitHub Actions that help [[build the research page | Basic Editing#generate-citations]].
 - `/_site` - The "compiled" output of the entire Jekyll site.
   Changes to it will get overwritten every time the site is rebuilt.
   This folder is also what GitHub reads to make the GitHub Pages site.
