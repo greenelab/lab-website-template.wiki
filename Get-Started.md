@@ -7,12 +7,12 @@
 
 ## Edit your site with GitHub
 
-1. [[Find the item you want to edit | Template Contents]]
+1. [[Find the item you want to edit | Basic Editing]]
 2. [Edit the item through the GitHub website interface](https://docs.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository)
 
 ## Edit your site on your computer
 
-1. [[Find the item you want to edit | Template Contents]]
+1. [[Find the item you want to edit | Basic Editing]]
 2. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 3. [Clone your repo to your computer](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository)
 4. Edit the item on your computer with your favorite [text editor](https://code.visualstudio.com/)
