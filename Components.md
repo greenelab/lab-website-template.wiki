@@ -298,7 +298,7 @@ Url to link to.
 
 ## Header
 
-[/_includes/header.html](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html)
+[`/_includes/header.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html)
 
 What displays at the top of every page.
 
@@ -318,6 +318,6 @@ Adjust the `$tablet` and `$phone cutoff` points in [`/css/variables.scss`](https
 
 ## Footer
 
-[/_includes/footer.html](https://github.com/greenelab/lab-website-template/blob/main/_includes/footer.html)
+[`/_includes/footer.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/footer.html)
 
 What displays at the bottom of every page.
