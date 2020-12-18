@@ -76,8 +76,6 @@ GitHub repo to automatically fetch tags (aka "topics") from and display.
 
 A social link icon.
 
-To add more options, look at [`/_includes/social-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/social-link.html) and make sure to also change [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html).
-
 ```markdown
 {% capture html %}
 {% include social-link.html type="email" link="specific-email@email.com" %}
@@ -92,9 +90,11 @@ To add more options, look at [`/_includes/social-link.html`](https://github.com/
 
 Type of the link.
 Determines the icon, tooltip text, and what is prepended to the link.
+See [`/_includes/social-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/social-link.html) for what social medias are built-in, and to add your own.
+If you add your own, make sure to also change [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html).
 
 **`link`**
 
 Url, email, or social media handle to link to.
-Automatically prepended with the appropriate url based on `type`, e.g. `link="some_twitter_handle"` links to `https://twitter.com/some_twitter_handle`
+Automatically prepended with the appropriate url based on `type`, e.g. `link="some_twitter_handle"` links to `https://twitter.com/some_twitter_handle`.
 Defaults to the [[site-wide variables | Basic Editing#config-file]].
