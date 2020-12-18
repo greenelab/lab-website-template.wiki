@@ -38,7 +38,7 @@ Team member pages and blog post pages have their own layouts in `member.html` an
 
 [`/css`](https://github.com/greenelab/lab-website-template/tree/main/css)
 
-Sass files that determine how the site looks.
+Sass files that determine how the site and [[components | Components]] look.
 Notably, see [`/css/variables.scss`](https://github.com/greenelab/lab-website-template/blob/main/css/variables.scss) to change things like site-wide colors and fonts.
 
 If you need to add your own custom styles, make a new `.scss` file here and add it to the list in [`/_includes/styles.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/styles.html).
@@ -47,7 +47,8 @@ If you need to add your own custom styles, make a new `.scss` file here and add 
 
 [`/_includes`](https://github.com/greenelab/lab-website-template/tree/main/_includes)
 
-Reusable, small snippets of HTML that can take parameters, aka [[components | Components]].
+Reusable, small snippets of HTML that can take parameters.
+This is where the code for [[components | Components]] are, if you need to edit them.
 See the [[components | Components]] page for which ones you are meant to use or edit.
 
 ## Plugins
