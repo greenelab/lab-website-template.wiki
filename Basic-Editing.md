@@ -222,6 +222,7 @@ search:
   - T. Member
   - Timothy Member
 website: https://tims-website.com/
+email: tim-member@email.com
 twitter: tims_twitter
 
 ---
@@ -253,7 +254,7 @@ Arbitrary group (e.g. "new", "alumni", etc.) that the [[team list component | Co
 Team member pages have a link at the bottom that goes to the "research" page and pre-populates any [[card search component | Components#card-search]] with the team member's name.
 This field is a list of variations of the team member's name to search for that might be cited in papers.
 
-**`website` / `twitter` / etc.**
+**`website` / `email` / `twitter` / etc.**
 
 Social media links/handles for the team member.
 Look at [[social link component | Extra Components#social-link]] to see what social medias are supported.
