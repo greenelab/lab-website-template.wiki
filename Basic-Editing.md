@@ -340,7 +340,7 @@ Contains important site-wide settings and variables.
 
 ```markdown
 # site-wide variables
-title: Lab Website Template
+title: Your Lab Website
 email: jane.smith@gmail.com
 google: Jane Smith # Google Scholar
 github: fakelab
