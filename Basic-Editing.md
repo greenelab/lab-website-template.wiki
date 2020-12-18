@@ -31,12 +31,12 @@ The title of the page to be shown in the tab name after the [site title](#config
 
 **`description`**
 
-A description of the page that will show under search engine results.
+Description of the page that will show under search engine results.
 Overrides the site-wide default description in the [config file](#config-file).
 
 **`background`**
 
-A background image for the page, used in the header and footer.
+Background image for the page, used in the header and footer.
 Overrides the site-wide default background in the [config file](#config-file).
 
 ## Input Papers
@@ -67,40 +67,40 @@ Where you input your papers.
 
 **`id`**
 
-An identifier string that [Manubot](https://manubot.org/) can understand and cite: an identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc.), then a `:`, then the id of the paper.
+Identifier string that [Manubot](https://manubot.org/) can understand and cite: an identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc.), then a `:`, then the id of the paper.
 [See here](https://github.com/manubot/manubot/blob/main/manubot/cite/handlers.py#L126) for a full list of identifier types that Manubot supports.
 
 **`image`**
 
-A url to a striking image for the paper.
+Url to a striking image for the paper.
 Use a figure from the paper, or if there are none, a journal logo or issue cover.
 
 **`repo`** (optional)
 
-A GitHub repo for the paper that the [[research list component | Components#research-list]] will automatically fetch tags (aka "topics") from and display.
+GitHub repo for the paper that the [[research list component | Components#research-list]] will automatically fetch tags (aka "topics") from and display.
 
 **`tags`** (optional)
 
-A list of tags for the paper that the [[research list component | Components#research-list]] will display, along with any tags fetched from `repo`.
+List of tags for the paper that the [[research list component | Components#research-list]] will display, along with any tags fetched from `repo`.
 Tags should generally be key topics/themes representing the paper.
 
 **`extra-links`** (optional)
 
-A list of additional links for the paper, aside from the one Manubot returns for the citation, that the [[research list component | Components#research-list]] will display.
+List of additional links for the paper, aside from the one Manubot returns for the citation, that the [[research list component | Components#research-list]] will display.
 
 **`type`** (optional)
 
-Determines the icon and default text to show in the link.
+Determines the icon and default text to show in the extra link.
 Look in [`/_includes/paper-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/paper-link.html) to see what unique types can be specified.
 
 **`text`** (optional)
 
-The text to show next to the icon in the link.
+Text to show next to the icon in the extra link.
 If not specified, it defaults to some generic text that matches the `type`.
 
 **`link`** (optional)
 
-The url to link to.
+Url to link to in the extra link.
 If not specified, defaults to the url that Manubot returns for the citation.
 
 **`date` / `authors` / `publisher` / other** (optional)
@@ -177,28 +177,28 @@ Where you input your resources to be displayed by the [[resource list component 
 
 **`title`**
 
-A heading to show for the resource.
+Heading to show for the resource.
 
 **`group`** (optional)
 
-An arbitrary group (e.g. "new", "featured", "legacy", etc.) that the [[resource list component | Components#resource-list]] can filter by.
+Arbitrary group (e.g. "new", "featured", "legacy", etc.) that the [[resource list component | Components#resource-list]] can filter by.
 
 **`image`**
 
-A url to a striking image for the resource.
+Url to a striking image for the resource.
 
 **`link`**
 
-A url to link to for the resource.
+Url to link to for the resource.
 The image and title become clickable links to this url.
 
 **`description`**
 
-A description of the resource.
+Description of the resource.
 
 **`repo`** (optional)
 
-A GitHub repo for the resource that the [[resource list component | Components#resource-list]] will automatically fetch tags (aka "topics") from and display.
+GitHub repo for the resource that the [[resource list component | Components#resource-list]] will automatically fetch tags (aka "topics") from and display.
 
 ## Team Members
 
@@ -231,22 +231,21 @@ A descriptions of his academic studies, his recent accomplishments, his goals fo
 
 **`title`**
 
-The name to show on the team member's page.
+Name to show on the team member's page.
 
 **`image`**
 
-A url to a profile image for the team member's page.
-You can link to an external image, or provide a relative url to an image in your repo.
+Url to a profile image for the team member's page.
 
 **`role`**
 
-A role (e.g. "programmer", "undergrad", "phd", etc.) to assign to the team member.
+Role (e.g. "programmer", "undergrad", "phd", etc.) to assign to the team member.
 The role shows up as an icon and text on their bio page, and as an icon over their picture in the [[team list component | Components#team-list]].
 Look in the [[role component | Components#role]] to see what unique roles can be specified or to add your own.
 
 **`group`**
 
-An arbitrary group (e.g. "new", "alumni", etc.) that the [[team list component | Components#team-list]] can filter by.
+Arbitrary group (e.g. "new", "alumni", etc.) that the [[team list component | Components#team-list]] can filter by.
 
 **`search`**
 
@@ -291,19 +290,19 @@ Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deseru
 
 **`title`**
 
-The title for the blog post.
+Title for the blog post.
 
 **`author`**
 
-The author for the blog post.
+Author for the blog post.
 
 **`member-page`**
 
-The author's team member page filename.
+Author's team member page filename.
 
 **`tags`**
 
-A list of topics/themes for the blog post.
+List of topics/themes for the blog post.
 Shows up on the post page and in the [[blog list component | Components#blog-list]].
 
 ## Icons
@@ -368,7 +367,7 @@ We'll just talk about the the more common fields you might want to edit.
 
 **`title`**
 
-The title of your site.
+Title of your site.
 Appears in various spots in the template, but most notably, in the name of the tab and the [[header component | Components#header]].
 
 **`email` / `google` / `github` / etc.**
@@ -385,11 +384,11 @@ If you're [[hooking up a custom domain | Get Started#hook-up-a-custom-domain]] o
 
 **`defaults` → `description`**
 
-The default description that will show under search engine results for any page.
+Default description that will show under search engine results for any page.
 
 **`defaults` → `background`**
 
-The default background image for each page, used in the header and footer.
+Default background image for each page, used in the header and footer.
 
 ## Start Script
 
