@@ -12,7 +12,7 @@ Unless noted otherwise, all of the component parameters are optional and have gr
 Most of this is just the formatting built into [Markdown](https://commonmark.org/help/).
 Lookup help for Markdown for more thorough documentation.
 
-Basic text styles:
+#### Basic text styles
 
 ```markdown
 _italic text_
@@ -26,7 +26,7 @@ _italic text_
 ~~strike-through text~~
 ```
 
-List:
+#### List
 
 ```markdown
 - list item 1
@@ -34,13 +34,13 @@ List:
 - list item 3
 ```
 
-Link:
+#### Link
 
 ```markdown
 [Link text](https://some-website.org/)
 ```
 
-Link to a page within the site:
+#### Link to a page within your site
 
 ```markdown
 [Meet our team!](team)
@@ -48,7 +48,7 @@ Link to a page within the site:
 
 Unless noted otherwise, all links in `.yml` files, `.md` files, and components can be absolute links (e.g. `https://google.com/`) or relative links to items within your repo (e.g. `images/group-photo.jpg`).
 
-Headings:
+#### Headings
 
 ```markdown
 # Top level heading
@@ -57,13 +57,15 @@ Headings:
 #### Even more specific heading
 ```
 
-Horizontal rule:
+#### Horizontal rule
 
 ```markdown
 ---
 ```
 
-Table, with left-aligned, centered, and right-aligned columns:
+#### Table
+
+With left-aligned, centered, and right-aligned columns.
 
 ```markdown
 | TABLE | Game 1 | Game 2 | Game 3 | Total |
@@ -73,7 +75,7 @@ Table, with left-aligned, centered, and right-aligned columns:
 | Cara  |  102   |  214   |  233   |  549  |
 ```
 
-Block quote:
+#### Block quote
 
 ```markdown
 > It was the best of times it was the worst of times.
@@ -81,7 +83,9 @@ Block quote:
 > It was the spring of hope, it was the winter of despair.
 ```
 
-Code block, with syntax highlighting:
+#### Code block
+
+With syntax highlighting.
 
 ````markdown
 ```javascript
@@ -92,13 +96,13 @@ popup.innerText = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed 
 ```
 ````
 
-In-line code:
+#### In-line code
 
 ```markdown
 This sentence has `inline code`, useful for making references to variables, packages, versions, etc. within a sentence.
 ```
 
-A centered element:
+#### Centered element
 
 ```markdown
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
@@ -108,7 +112,7 @@ Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deseru
 {:.center}
 ```
 
-Section break:
+#### Section break
 
 ```markdown
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
@@ -123,21 +127,20 @@ Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deseru
 Sections are the alternating white and light-gray backgrounds that span the entire width of the page.
 We recommend putting a section break before every `# Heading 1` and `## Heading 2`.
 
-## Icons
+#### Icons
 
-This template builds in [Font Awesome Free](https://fontawesome.com/), a large library of beautiful, clean, consistent, professionally-designed icons.
+This template includes [Font Awesome Free](https://fontawesome.com/), a large library of beautiful, clean, consistent, professionally-designed icons.
 [Find the icon you want](https://fontawesome.com/icons?d=gallery&q=icon&m=free), and paste its HTML code right into your markdown:
 
+```markdown
 <i class="fas fa-flask"></i>
 <i class="fas fa-microscope"></i>
-<i class="fas fa-glasses"></i>
-<i class="fas fa-vial"></i>
 <i class="fas fa-bacteria"></i>
 <i class="fas fa-virus"></i>
+```
 
 Use the same [style](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use) of icon across your site to maintain a consistent look.
 See the [styling section](https://fontawesome.com/how-to-use/on-the-web/styling/sizing-icons) of their docs to see some of the easy ways you can modify the look of the icons.
-
 
 ## Centerer
 
