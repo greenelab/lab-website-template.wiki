@@ -140,6 +140,41 @@ The string of HTML content to center, most conveniently obtained via [Liquid's c
 **`spaced`**
 
 Whether or not to add a bit of space between the items being centered.
+Defaults to `false`.
 
-Value: `true` or `false`  
-Default: `false`
+## Feature
+
+An image, a heading, some text, and a link.
+Useful for your home page, where you want to highlight key points about your lab.
+If you put multiple of these components in a row, the image and text sides alternate.
+
+```markdown
+{%
+  include feature.html
+  image="images/group-photo.jpg"
+  link="team"
+  heading="Meet our team"
+  text="Our team is made up of people all around the globe, dedicated to transparent and reproducible science."
+%}
+```
+
+**`image`**
+
+A url to an image for the feature.
+You can link to an external image, or provide a relative url to an image in your repo.
+If not specified, or if the image url is broken, a default thumbnail will be shown.
+
+**`link`**
+
+The url to link to when clicking on the image.
+
+**`heading`**
+
+Heading for the feature.
+A few words work best.
+
+**`text`**
+
+Text to show below the heading.
+Can contain Markdown or Markdown captured from [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
+
