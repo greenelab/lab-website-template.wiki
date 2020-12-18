@@ -27,7 +27,12 @@
 
 </details>
 
-[[🧱 Components | Components]]
+<details>
+<summary>[[🧱 Components | Components]]</summary>
+
+-
+
+</details>
 
 <details>
 <summary>[[⚙️ Customization | Customization ]]</summary>
