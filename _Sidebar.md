@@ -15,11 +15,11 @@
 - [📝 Index Files](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#index-files)
 - [📜 Input Papers](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#input-papers)
 - [🤖 Generate Citations](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#generate-citations)
-- [📜 Display Papers](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#display-papers)
+- [📜 Output Papers](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#display-papers)
 - [🧰 Resources](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#resources)
 - [👥 Team Members](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#team-members)
 - [🖊️ Blog Posts](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#blog-posts)
-- [🎭 Icons](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#icons)
+- [🎭 Favicons](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#icons)
 - [🖼️ Images](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#images)
 - [⚙️ Config File](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#config-file)
 - [💻 Start Script](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#start-script)
@@ -29,6 +29,13 @@
 
 <details>
 <summary>[[🧱 Components | Components]]</summary>
+
+-
+
+</details>
+
+<details>
+<summary>[[🧱 More Components | More Components]]</summary>
 
 -
 
