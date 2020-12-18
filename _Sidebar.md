@@ -35,7 +35,7 @@
 </details>
 
 <details>
-<summary>[[🧱 More Components | More Components]]</summary>
+<summary>[[🧱 Extra Components | Extra Components]]</summary>
 
 -
 
