@@ -75,36 +75,36 @@ Identifier string that [Manubot](https://manubot.org/) can understand and cite: 
 Url to a striking image for the paper.
 Use a figure from the paper, or if there are none, a journal logo or issue cover.
 
-**`repo`** (optional)
+**`repo`**
 
 GitHub repo for the paper that the [[research list component | Components#research-list]] will automatically fetch tags (aka "topics") from and display.
 
-**`tags`** (optional)
+**`tags`**
 
 List of tags for the paper that the [[research list component | Components#research-list]] will display, along with any tags fetched from `repo`.
 Can be a comma-separated string or an array.
 Tags should generally be key topics/themes representing the paper.
 
-**`extra-links`** (optional)
+**`extra-links`**
 
 List of additional links for the paper, aside from the one Manubot returns for the citation, that the [[research list component | Components#research-list]] will display.
 
-**`type`** (optional)
+**`type`**
 
 Determines the icon and default text to show in the extra link.
-Look in [`/_includes/paper-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/paper-link.html) to see what unique types can be specified.
+Look at the [[paper link component | Extra Components#paper-link]] to see what types are supported.
 
-**`text`** (optional)
+**`text`**
 
 Text to show next to the icon in the extra link.
 If not specified, it defaults to some generic text that matches the `type`.
 
-**`link`** (optional)
+**`link`**
 
 Url to link to in the extra link.
 If not specified, defaults to the url that Manubot returns for the citation.
 
-**`date` / `authors` / `publisher` / other** (optional)
+**`date` / `authors` / `publisher` / other**
 
 In rare cases, you may want to override information that Manubot returns for the citation.
 Any property you manually put in the input will be passed through untouched to the output.
@@ -180,7 +180,7 @@ Where you input your resources to be displayed by the [[resource list component 
 
 Heading to show for the resource.
 
-**`group`** (optional)
+**`group`**
 
 Arbitrary group (e.g. "new", "featured", "legacy", etc.) that the [[resource list component | Components#resource-list]] can filter by.
 
@@ -197,7 +197,7 @@ The image and title become clickable links to this url.
 
 Description of the resource.
 
-**`repo`** (optional)
+**`repo`**
 
 GitHub repo for the resource that the [[resource list component | Components#resource-list]] will automatically fetch tags (aka "topics") from and display.
 
@@ -243,7 +243,7 @@ Url to a profile image for the team member's page.
 
 Role (e.g. "programmer", "undergrad", "phd", etc.) to assign to the team member.
 The role shows up as an icon and text on their bio page, and as an icon over their picture in the [[team list component | Components#team-list]].
-Look in the [[role component | Extra Components#role]] to see what unique roles can be specified or to add your own.
+Look at the [[role component | Extra Components#role]] to see what roles are supported.
 
 **`group`**
 
@@ -257,7 +257,7 @@ This field is a list of variations of the team member's name to search for that 
 **`website` / `email` / `twitter` / etc.**
 
 Social media links/handles for the team member.
-Look at [[social link component | Extra Components#social-link]] to see what social medias are supported.
+Look at the [[social link component | Extra Components#social-link]] to see what social medias are supported.
 
 ## Blog Posts
 
@@ -375,7 +375,7 @@ Appears in various spots in the template, but most notably, in the name of the t
 
 **`email` / `google` / `github` / etc.**
 
-Default social media links for the [[social link component | Extra Components#social-link]], notably used in the [[footer component | Components#footer]].
+Default social media links, notably used in the [[social link component | Extra Components#social-link]] and the [[footer component | Components#footer]].
 
 **`baseurl`**
 
