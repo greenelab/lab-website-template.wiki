@@ -327,3 +327,24 @@ Text for the link, to the right of the icon.
 **`link`**
 
 Url to link to.
+
+## Tags
+
+A list of tags in "chips" (colored pill shapes).
+
+```markdown
+{%
+  include tags.html
+  tags="ovarian cancer, dataset, gene expression"
+  repo="greenelab/lab-website-template"
+%}
+```
+
+**`tags`**
+
+List of tags to display, along with any tags fetched from `repo`.
+Can be a comma-separated string or an array.
+
+**`repo`**
+
+GitHub repo to automatically fetch tags (aka "topics") from and display.
