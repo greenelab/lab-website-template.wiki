@@ -336,7 +336,7 @@ A list of tags in "chips" (colored pill shapes).
 {%
   include tags.html
   tags="ovarian cancer, dataset, gene expression"
-  repo="greenelab/lab-website-template"
+  repo="your-lab/some-repo"
 %}
 ```
 
