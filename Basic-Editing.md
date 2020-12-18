@@ -67,7 +67,7 @@ Where you input your papers.
 
 **`id`**
 
-An identifier string that [Manubot](https://manubot.org/) can understand and cite: an identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc), then a `:`, then the id of the paper.
+An identifier string that [Manubot](https://manubot.org/) can understand and cite: an identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc.), then a `:`, then the id of the paper.
 [See here](https://github.com/manubot/manubot/blob/main/manubot/cite/handlers.py#L126) for a full list of identifier types that Manubot supports.
 
 **`image`**
@@ -107,7 +107,7 @@ If not specified, defaults to the url that Manubot returns for the citation.
 
 In rare cases, you may want to override information that Manubot returns for the citation.
 Any property you manually put in the input will be passed through untouched to the output.
-If you do this, use the output file as a reference for what format the template expects certain properties to be in (eg dates should be `YYYY-MM-DD`).
+If you do this, use the output file as a reference for what format the template expects certain properties to be in (e.g. dates should be `YYYY-MM-DD`).
 
 ## Generate Citations
 
@@ -181,7 +181,7 @@ A heading to show for the resource.
 
 **`group`** (optional)
 
-An arbitrary group (eg "new", "featured", "legacy", etc) that the [[resource list component | Components#resource-list]] can filter by.
+An arbitrary group (e.g. "new", "featured", "legacy", etc.) that the [[resource list component | Components#resource-list]] can filter by.
 
 **`image`**
 
@@ -240,20 +240,20 @@ You can link to an external image, or provide a relative url to an image in your
 
 **`role`**
 
-A role (eg "programmer", "undergrad", "phd", etc) to assign to the team member.
+A role (e.g. "programmer", "undergrad", "phd", etc.) to assign to the team member.
 The role shows up as an icon and text on their bio page, and as an icon over their picture in the [[team list component | Components#team-list]].
 Look in the [[role component | Components#role]] to see what unique roles can be specified or to add your own.
 
 **`group`**
 
-An arbitrary group (eg "new", "alumni", etc) that the [[team list component | Components#team-list]] can filter by.
+An arbitrary group (e.g. "new", "alumni", etc.) that the [[team list component | Components#team-list]] can filter by.
 
 **`search`**
 
 Team member pages have a link at the bottom that goes to the "research" page and pre-populates any [[card search component | Components#card-search]] with the team member's name.
 This field is a list of variations of the team member's name to search for that might be cited in papers.
 
-**`website` / `twitter` / etc**
+**`website` / `twitter` / etc.**
 
 Social media links/handles for the team member.
 Look at [[social link component | Components#social-link]] and [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html) to see what social media sites can be specified or to add your own.
@@ -371,13 +371,13 @@ We'll just talk about the the more common fields you might want to edit.
 The title of your site.
 Appears in various spots in the template, but most notably, in the name of the tab and the [[header component | Components#header]].
 
-**`email` / `google` / `github` / etc**
+**`email` / `google` / `github` / etc.**
 
 Default social media links for the [[social link component | Components#social-link]], notably used in the [[footer component | Components#footer]].
 
 **`baseurl`**
 
-Tells Jekyll what directory your site is being hosted from, eg `some-domain.com/` vs `some-domain.com/some-folder`.
+Tells Jekyll what directory your site is being hosted from, e.g. `some-domain.com/` vs `some-domain.com/some-folder`.
 This affects how links between different pages on your site work and how testing the site on your computer works.
 
 To start, you should set this to whatever you named your repo, because by default your site [[will be published | Get Started#publish-your-site]] at a url like `https://your-lab.github.io/your-lab-website/`.
