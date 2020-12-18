@@ -299,12 +299,7 @@ Shows up on the post page and in the [[blog list component | Components#blog-lis
 
 ## Logo
 
-[`/_includes/logo.svg`](https://github.com/greenelab/lab-website-template/blob/main/_includes/logo.svg) or [`/_includes/header.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html)
-
-If your logo is an SVG (highly recommended), replace `logo.svg` with it.
-If your logo is a PNG or JPG, look in `header.html`, comment out the line referencing `logo.svg`, un-comment [the line referencing `logo.png`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L11), and change the path to where you are storing your logo.
-
-A version of your logo with tight cropping (small or no margins) will tend to look the best.
+See the [[header component | Components#header]].
 
 ## Favicons
 
