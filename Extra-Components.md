@@ -3,6 +3,7 @@ You probably wont need to use these components, as they're automatically used in
 ## Card
 
 A multi-size, flexible card with an image, a title link, markdown text, and extra rows for special items such as tags.
+Notably used in the [[research list component | Components#research-list]] and the [[resource list component | Components#resource-list]].
 
 ```markdown
 {% capture other_component %}
@@ -54,6 +55,7 @@ Can be text, markdown, or another component obtained via [Liquid's capture funct
 ## Tags
 
 A list of tags in "chips" (colored pill shapes).
+Notably used in the [[research list component | Components#research-list]], the [[resource list component | Components#resource-list]], the [[blog list component | Components#blog-list]], and the [[blog post layout | Customization#layouts]].
 
 ```markdown
 {%
@@ -124,3 +126,7 @@ Defaults to some generic text that matches `type`.
 
 Url to link to.
 Defaults to the url that [[Manubot | Basic Editing#generate-citations]] returns for the citation.
+
+## Role
+
+The role shows up as an icon and text on their bio page, and as an icon over their picture in the [[team list component | Components#team-list]].
