@@ -118,3 +118,28 @@ Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deseru
 
 Sections are the alternating white and light-gray backgrounds that span the entire width of the page.
 We recommend putting a section break before every `# Heading 1` and `## Heading 2`.
+
+## Centerer
+
+An alternative method for centering arbitrary items that can't be centered with `{:.center}`, such as groups of other components or manually-written HTML elements:
+
+```markdown
+{% capture html %}
+<div>item 1</div>
+<div>item 2</div>
+<div>item 3</div>
+{% endcapture %}
+
+{% include centerer.html html=html spaced=true %}
+```
+
+**`html`**
+
+The string of HTML content to center, most conveniently obtained via [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
+
+**`spaced`**
+
+Whether or not to add a bit of space between the items being centered.
+
+Value: `true` or `false`  
+Default: `false`
