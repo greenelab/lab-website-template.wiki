@@ -75,15 +75,12 @@ GitHub repo to automatically fetch tags (aka "topics") from and display.
 ## Social Link
 
 A social link icon.
+Notably used in the [[header and footer components| Components#header]].
 
 ```markdown
-{% capture html %}
 {% include social-link.html type="email" link="specific-email@email.com" %}
 {% include social-link.html type="twitter" link="specific_twitter_handle" %}
 {% include social-link.html type="instagram" %}
-{% endcapture %}
-
-{% include centerer.html html=html %}
 ```
 
 **`type`**
@@ -98,3 +95,32 @@ If you add your own, make sure to also change [`/_layouts/member.html`](https://
 Url, email, or social media handle to link to.
 Automatically prepended with the appropriate url based on `type`, e.g. `link="some_twitter_handle"` links to `https://twitter.com/some_twitter_handle`.
 Defaults to the [[site-wide variables | Basic Editing#config-file]].
+
+## Paper Link
+
+A supplementary link to show for a paper, with icon and text.
+Notably used in the [[research list component | Components#research-list]].
+
+```markdown
+{%
+  include paper-link.html
+  type="preprint"
+  text="Preprint Version"
+  link="https://greenelab.com/"
+%}
+```
+
+**`type`**
+
+Determines the icon and default text to show for the link.
+Look in
+
+**`text`**
+
+Text to show next to the icon.
+Defaults to some generic text that matches `type`.
+
+**`link`**
+
+Url to link to.
+Defaults to the url that [[Manubot | Basic Editing#generate-citations]] returns for the citation.
