@@ -30,12 +30,14 @@
 <details>
 <summary>[[🧱 Components | Components]]</summary>
 
-- [[ 🗚 Basic Formatting| Extra Components#basic-formatting]]
-- [[ 📃 Centerer | Extra Components#centerer]]
-- [[ 📰 Feature | Extra Components#feature]]
-- [[ 🖼️ Figure | Extra Components#figure]]
-- [[ 📷 Gallery | Extra Components#gallery]]
-- [[ 🔗 Big Link | Extra Components#big-link]]
+- [[ 🗚 Basic Formatting| Components#basic-formatting]]
+- [[ 💠 Centerer | Components#centerer]]
+- [[ 📰 Feature | Components#feature]]
+- [[ 🖼️ Figure | Components#figure]]
+- [[ 📷 Gallery | Components#gallery]]
+- [[ 🔗 Big Link | Components#big-link]]
+- [[ 🎩 Header | Components#header]]
+- [[ 🦶 Footer | Components#footer]]
 
 </details>
 
