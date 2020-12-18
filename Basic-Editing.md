@@ -52,7 +52,7 @@ A default folder to hold all your site's images.
 You can organize and place your images however you want though.
 For example, you could put photos of your team in `/team/photos/` and just refer to them like `team/photos/anna-sun.jpg`.
 
-To actually insert images into your site, see the [[components page | Components]].
+To actually insert images into your site, see the [[figure component | Components#figure]] and the [[gallery component | Components#gallery]].
 
 ## Input Papers
 
