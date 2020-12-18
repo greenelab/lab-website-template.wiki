@@ -42,7 +42,9 @@ Overrides the site-wide default background in the [config file](#config-file).
 
 ## Logo
 
-See the [[header component | Components#header]].
+If your logo is an SVG (highly recommended), replace the file [`/_includes/logo.svg`](https://github.com/greenelab/lab-website-template/blob/main/_includes/logo.svg) with it.
+
+Otherwise, see the [[header component | Components#header]].
 
 ## Images
 
