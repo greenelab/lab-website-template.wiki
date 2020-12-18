@@ -3,6 +3,7 @@ You probably wont need to use these components, as they're automatically used in
 ## Card
 
 A multi-size, flexible card with an image, a title link, markdown text, and extra rows for special items such as tags.
+
 Notably used in the [[research list component | Components#research-list]] and the [[resource list component | Components#resource-list]].
 
 ```markdown
@@ -55,6 +56,7 @@ Can be text, markdown, or another component obtained via [Liquid's capture funct
 ## Tags
 
 A list of tags in "chips" (colored pill shapes).
+
 Notably used in the [[research list component | Components#research-list]], the [[resource list component | Components#resource-list]], the [[blog list component | Components#blog-list]], and the [[blog post layout | Customization#layouts]].
 
 ```markdown
@@ -77,6 +79,7 @@ GitHub repo to automatically fetch tags (aka "topics") from and display.
 ## Social Link
 
 A social link icon.
+
 Notably used in the [[footer component| Components#footer]] and [[member page layout | Customization#layouts]].
 
 ```markdown
@@ -89,7 +92,7 @@ Notably used in the [[footer component| Components#footer]] and [[member page la
 
 Type of the link.
 Determines the icon, tooltip text, and what is prepended to the link.
-See [`/_includes/social-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/social-link.html) for what social medias are built-in, and to add your own.
+Look in [`/_includes/social-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/social-link.html) to see what types are included or to add your own.
 If you add your own, make sure to also change [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html).
 
 **`link`**
@@ -101,6 +104,7 @@ Defaults to the [[site-wide variables | Basic Editing#config-file]].
 ## Paper Link
 
 A supplementary link to show for a paper, with icon and text.
+
 Notably used in the [[research list component | Components#research-list]].
 
 ```markdown
@@ -115,7 +119,7 @@ Notably used in the [[research list component | Components#research-list]].
 **`type`**
 
 Determines the icon and default text to show for the link.
-Look in
+Look in [/_includes/paper-link.html](https://github.com/greenelab/lab-website-template/blob/main/_includes/paper-link.html) to see what types are included or to add your own.
 
 **`text`**
 
