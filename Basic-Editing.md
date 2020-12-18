@@ -44,6 +44,16 @@ Overrides the site-wide default background in the [config file](#config-file).
 
 See the [[header component | Components#header]].
 
+## Images
+
+[`/images`](https://github.com/greenelab/lab-website-template/blob/main/images)
+
+A default folder to hold all your site's images.
+You can organize and place your images however you want though.
+For example, you could put photos of your team in `/team/photos/` and just refer to them like `team/photos/anna-sun.jpg`.
+
+To actually insert images into your site, see the [[components page | Components]].
+
 ## Input Papers
 
 [`/_data/research-input.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-input.yml)
@@ -314,16 +324,6 @@ They can be transparent, but make sure they can be distinguished on any backgrou
 What's included in this template is a simplified subset that should work fine on all modern browsers.
 
 **Note:** [`/_includes/favicons.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/favicons.html) and [`/favicons/site.webmanifest`](https://github.com/greenelab/lab-website-template/blob/main/favicons/site.webmanifest) assume this folder is called `/favicons`.
-
-## Images
-
-[`/images`](https://github.com/greenelab/lab-website-template/blob/main/images)
-
-A default folder to hold all your site's images.
-You can organize and place your images however you want though.
-For example, you could put photos of your team in `/team/photos/` and just refer to them like `team/photos/anna-sun.jpg`.
-
-To actually insert images into your site, see the [[components page | Components]].
 
 ## Config File
 
