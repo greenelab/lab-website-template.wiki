@@ -231,8 +231,7 @@ Url to a profile image for the team member's page.
 **`role`**
 
 Role (e.g. "programmer", "undergrad", "phd", etc.) to assign to the team member.
-The role shows up as an icon and text on their bio page, and as an icon over their picture in the [[team list component | Components#team-list]].
-Look at the [[role component | Extra Components#role]] to see what roles are supported.
+See the [[role component | Extra Components#role]].
 
 **`group`**
 
@@ -246,7 +245,7 @@ This field is a list of variations of the team member's name to search for that 
 **`website` / `email` / `twitter` / etc.**
 
 Social media links/handles for the team member.
-Look at the [[social link component | Extra Components#social-link]] to see what social medias are supported.
+See the [[social link component | Extra Components#social-link]].
 
 ## Blog Posts
 
