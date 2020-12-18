@@ -125,13 +125,13 @@ We recommend putting a section break before every `# Heading 1` and `## Heading 
 
 ## Centerer
 
-An alternative method for centering arbitrary items that can't be centered with `{:.center}`, such as groups of other components or manually-written HTML elements:
+An alternative method for centering arbitrary items that can't be centered with `{:.center}`, such as groups of other components:
 
 ```markdown
 {% capture html %}
-<div>item 1</div>
-<div>item 2</div>
-<div>item 3</div>
+  {% include some-other-component.html %}
+  {% include some-other-component.html %}
+  {% include some-other-component.html %}
 {% endcapture %}
 
 {% include centerer.html html=html spaced=true %}
@@ -157,7 +157,7 @@ If you put multiple of these components in a row, the image and text sides alter
   include feature.html
   image="images/group-photo.jpg"
   link="team"
-  heading="Meet our team"
+  title="Meet our team"
   text="Our team is made up of people all around the globe, dedicated to transparent and reproducible science."
 %}
 ```
@@ -170,7 +170,7 @@ Url to an image for the feature.
 
 Url to link to when clicking on the image.
 
-**`heading`**
+**`title`**
 
 Heading for the feature.
 A few words work best.
@@ -219,3 +219,82 @@ Most often you'll want either full width `100%` or fixed height e.g. `300px`, le
 Whether or not to remove the visual effects from the image, such as the shadow and zoom on hover.
 Useful for transparent images that you want to blend in with the background.
 Defaults to `false`.
+
+## Gallery
+
+A gallery of images, with links and tooltips.
+
+```markdown
+{%
+  include gallery.html
+  image1="images/cell.jpg"
+  link1="https://cell.com/"
+  tooltip1="Cell"
+  image2="images/virus.jpg"
+  link2="https://virus.com/"
+  tooltip2="Virus"
+  image3="images/cell.jpg"
+  image4="images/virus.jpg"
+  image5="images/bacteria.jpg"
+%}
+```
+
+**`imageX`**
+
+Url to the image.
+
+**`linkX`**
+
+Url to link to when clicking the image.
+
+**`tooltipX`**
+
+Tooltip to show when hovering over the image.
+
+## Card
+
+A multi-size, flexible card with an image, a title link, markdown text, and extra rows for special items such as tags.
+
+```markdown
+{% capture other_component %}
+{% include some-other-component.html %}
+{% endcapture %}
+
+{%
+  include card.html
+  size="large"
+  image="images/space.jpg"
+  link="https://nasa.gov/"
+  title="Large card"
+  truncate=2
+  row1="A row of text"
+  row2="Another row of text"
+  row3=other_component
+%}
+```
+
+**`size`**
+
+Size and design of the card.
+Can be `large`, `medium`, or `small`.
+
+**`image`**
+
+Url to an image for the card.
+
+**`link`**
+
+Url to link to when clicking the image or the title of the card.
+
+**`title`**
+
+Heading for the card.
+
+**`truncate`**
+
+How many first rows (not including the title) to truncate with an ellipsis `...` if too wide to fit in the card.
+
+**`rowX`**
+
+Row to put under the card image and title.
+Can be text, markdown, or another component obtained via [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
