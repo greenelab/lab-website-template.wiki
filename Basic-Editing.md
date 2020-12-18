@@ -40,6 +40,10 @@ Overrides the site-wide default description in the [config file](#config-file).
 Background image for the page, used in the header and footer.
 Overrides the site-wide default background in the [config file](#config-file).
 
+## Logo
+
+See the [[header component | Components#header]].
+
 ## Input Papers
 
 [`/_data/research-input.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-input.yml)
@@ -296,10 +300,6 @@ Author's team member page filename.
 List of topics/themes for the blog post.
 Can be a comma-separated string or an array.
 Shows up on the post page and in the [[blog list component | Components#blog-list]].
-
-## Logo
-
-See the [[header component | Components#header]].
 
 ## Favicons
 
