@@ -76,6 +76,8 @@ GitHub repo to automatically fetch tags (aka "topics") from and display.
 
 A social link icon.
 
+To add more options, look at [`/_includes/social-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/social-link.html) and make sure to also change [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html).
+
 ```markdown
 {% capture html %}
 {% include social-link.html type="email" link="specific-email@email.com" %}
