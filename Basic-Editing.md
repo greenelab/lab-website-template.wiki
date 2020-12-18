@@ -74,8 +74,6 @@ An identifier string that [Manubot](https://manubot.org/) can understand and cit
 
 A url to a striking image for the paper.
 Use a figure from the paper, or if there are none, a journal logo or issue cover.
-You can link to an external image, or provide a relative url to an image in your repo.
-If not specified, or if the image url is broken, a default thumbnail will be shown.
 
 **`repo`** (optional)
 
@@ -188,8 +186,6 @@ An arbitrary group (eg "new", "featured", "legacy", etc) that the [[resource lis
 **`image`**
 
 A url to a striking image for the resource.
-You can link to an external image, or provide a relative url to an image in your repo.
-If not specified, or if the image url is broken, a default thumbnail will be shown.
 
 **`link`**
 
