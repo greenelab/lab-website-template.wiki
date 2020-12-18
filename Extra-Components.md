@@ -77,7 +77,7 @@ GitHub repo to automatically fetch tags (aka "topics") from and display.
 ## Social Link
 
 A social link icon.
-Notably used in the [[header and footer components| Components#header]].
+Notably used in the [[footer component| Components#footer]] and [[member page layout | Customization#layouts]].
 
 ```markdown
 {% include social-link.html type="email" link="specific-email@email.com" %}
