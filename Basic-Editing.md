@@ -89,20 +89,9 @@ Tags should generally be key topics/themes representing the paper.
 
 List of additional links for the paper, aside from the one Manubot returns for the citation, that the [[research list component | Components#research-list]] will display.
 
-**`type`**
+**`type` / `text` / `link`**
 
-Determines the icon and default text to show in the extra link.
-Look at the [[paper link component | Extra Components#paper-link]] to see what types are supported.
-
-**`text`**
-
-Text to show next to the icon in the extra link.
-If not specified, it defaults to some generic text that matches the `type`.
-
-**`link`**
-
-Url to link to in the extra link.
-If not specified, defaults to the url that Manubot returns for the citation.
+See the [[paper link component | Extra Components#paper-link]].
 
 **`date` / `authors` / `publisher` / other**
 
