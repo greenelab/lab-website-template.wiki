@@ -278,6 +278,9 @@ A multi-size, flexible card with an image, a title link, markdown text, and extr
 Size and design of the card.
 Can be `large`, `medium`, or `small`.
 
+`large` and `medium` arrange the card vertically, image at the top, then title, then rows.
+`small` arranges the card with the image on the left, and the title and rows on the right.
+
 **`image`**
 
 Url to an image for the card.
