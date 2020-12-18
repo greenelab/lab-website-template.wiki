@@ -51,6 +51,14 @@ Reusable, small snippets of HTML that can take parameters.
 This is where the code for [[components | Components]] are, if you need to edit them.
 See the [[components | Components]] page for which ones you are meant to use or edit.
 
+_Special Note:_
+
+You can also put SVGs you wish to inline in this folder.
+Inlining an SVG means putting its source code directly into the page, instead of linking to an external file using an [<img> tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img).
+This allows you to style an SVG (things like fill color, stroke width, etc) from outside of it, in a separate CSS file.
+This way you can use the same image in multiple different contexts without duplicating it.
+For example, you can have a single logo file, and color it white when on a dark background, and color it black when on a light background.
+
 ## Plugins
 
 [`/js`](https://github.com/greenelab/lab-website-template/tree/main/js)
