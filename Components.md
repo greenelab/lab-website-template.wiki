@@ -6,64 +6,6 @@ Simply place the code for one of the components below in one of your `index.md`'
 Unless noted otherwise, all of the component parameters are optional and have graceful fallbacks.
 
 [🧪 Component Demos 🧪]()
-
-## Centerer
-
-An alternative method for centering arbitrary items that can't be centered with `{:.center}`, such as groups of other components:
-
-```markdown
-{% capture html %}
-  {% include some-other-component.html %}
-  {% include some-other-component.html %}
-  {% include some-other-component.html %}
-{% endcapture %}
-
-{% include centerer.html html=html spaced=true %}
-```
-
-**`html`**
-
-The string of HTML content to center, most conveniently obtained via [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
-
-**`spaced`**
-
-Whether or not to add a bit of space between the items being centered.
-Defaults to `false`.
-
-## Feature
-
-An image, a heading, some text, and a link.
-Useful for your home page, where you want to highlight key points about your lab.
-If you put multiple of these components in a row, the image and text sides alternate.
-
-```markdown
-{%
-  include feature.html
-  image="images/group-photo.jpg"
-  link="team"
-  title="Meet our team"
-  text="Our team is made up of people all around the globe, dedicated to transparent and reproducible science."
-%}
-```
-
-**`image`**
-
-Url to an image for the feature.
-
-**`link`**
-
-Url to link to when clicking on the image.
-
-**`title`**
-
-Heading for the feature.
-A few words work best.
-
-**`text`**
-
-Text to show below the heading.
-Can contain Markdown.
-
 ## Figure
 
 An image, a caption, and a link.
@@ -135,6 +77,40 @@ Url to link to when clicking the image.
 
 Tooltip to show when hovering over the image.
 
+## Feature
+
+An image, a heading, some text, and a link.
+Useful for your home page, where you want to highlight key points about your lab.
+If you put multiple of these components in a row, the image and text sides alternate.
+
+```markdown
+{%
+  include feature.html
+  image="images/group-photo.jpg"
+  link="team"
+  title="Meet our team"
+  text="Our team is made up of people all around the globe, dedicated to transparent and reproducible science."
+%}
+```
+
+**`image`**
+
+Url to an image for the feature.
+
+**`link`**
+
+Url to link to when clicking on the image.
+
+**`title`**
+
+Heading for the feature.
+A few words work best.
+
+**`text`**
+
+Text to show below the heading.
+Can contain Markdown.
+
 ## Big Link
 
 A big link with icon and text.
@@ -160,6 +136,29 @@ Text for the link, to the right of the icon.
 **`link`**
 
 Url to link to.
+
+## Centerer
+
+An alternative method for centering arbitrary items that can't be centered with `{:.center}`, such as groups of other components:
+
+```markdown
+{% capture html %}
+  {% include some-other-component.html %}
+  {% include some-other-component.html %}
+  {% include some-other-component.html %}
+{% endcapture %}
+
+{% include centerer.html html=html spaced=true %}
+```
+
+**`html`**
+
+The string of HTML content to center, most conveniently obtained via [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
+
+**`spaced`**
+
+Whether or not to add a bit of space between the items being centered.
+Defaults to `false`.
 
 ## Header
 
