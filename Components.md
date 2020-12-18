@@ -7,6 +7,8 @@ Unless noted otherwise, all of the component parameters are optional and have gr
 
 [🧪 Component Demos 🧪]()
 
+# Basic
+
 ## Basic formatting
 
 Most of this is just the formatting built into [Markdown](https://commonmark.org/help/).
@@ -251,6 +253,36 @@ Url to link to when clicking the image.
 
 Tooltip to show when hovering over the image.
 
+## Big Link
+
+A big link with icon and text.
+Useful for emphasizing important links, such as other key pages on your site that aren’t in the top nav bar.
+
+```markdown
+{% capture html %}
+  {% include big-link.html icon="fas fa-hands-helping" text="Join the team" link="join" %}
+  {% include big-link.html icon="fas fa-user-friends" text="Collaborators" link="collaborators" %}
+{% endcapture %}
+
+{% include centerer.html html=html spaced=true %}
+```
+
+**`icon`**
+
+The [Font Awesome Free](https://fontawesome.com/icons?m=free) icon class to use in the link.
+
+**`text`**
+
+Text for the link, to the right of the icon.
+
+**`link`**
+
+Url to link to.
+
+# Special
+
+You probably wont need to use these, as they're automatically used in the more common components above.
+
 ## Card
 
 A multi-size, flexible card with an image, a title link, markdown text, and extra rows for special items such as tags.
@@ -302,32 +334,6 @@ How many first rows (not including the title) to truncate with an ellipsis `...`
 Row to put under the card image and title.
 Can be text, markdown, or another component obtained via [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
 
-## Big Link
-
-A big link with icon and text.
-Useful for emphasizing important links, such as other key pages on your site that aren’t in the top nav bar.
-
-```markdown
-{% capture html %}
-  {% include big-link.html icon="fas fa-hands-helping" text="Join the team" link="join" %}
-  {% include big-link.html icon="fas fa-user-friends" text="Collaborators" link="collaborators" %}
-{% endcapture %}
-
-{% include centerer.html html=html spaced=true %}
-```
-
-**`icon`**
-
-The [Font Awesome Free](https://fontawesome.com/icons?m=free) icon class to use in the link.
-
-**`text`**
-
-Text for the link, to the right of the icon.
-
-**`link`**
-
-Url to link to.
-
 ## Tags
 
 A list of tags in "chips" (colored pill shapes).
@@ -348,3 +354,6 @@ Can be a comma-separated string or an array.
 **`repo`**
 
 GitHub repo to automatically fetch tags (aka "topics") from and display.
+
+## Social Link
+
