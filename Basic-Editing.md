@@ -242,7 +242,7 @@ Url to a profile image for the team member's page.
 
 Role (e.g. "programmer", "undergrad", "phd", etc.) to assign to the team member.
 The role shows up as an icon and text on their bio page, and as an icon over their picture in the [[team list component | Components#team-list]].
-Look in the [[role component | Components#role]] to see what unique roles can be specified or to add your own.
+Look in the [[role component | Extra Components#role]] to see what unique roles can be specified or to add your own.
 
 **`group`**
 
@@ -256,7 +256,7 @@ This field is a list of variations of the team member's name to search for that 
 **`website` / `twitter` / etc.**
 
 Social media links/handles for the team member.
-Look at [[social link component | Components#social-link]] and [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html) to see what social media sites can be specified or to add your own.
+Look at [[social link component | Extra Components#social-link]] to see what social medias are supported.
 
 ## Blog Posts
 
@@ -374,7 +374,7 @@ Appears in various spots in the template, but most notably, in the name of the t
 
 **`email` / `google` / `github` / etc.**
 
-Default social media links for the [[social link component | Components#social-link]], notably used in the [[footer component | Components#footer]].
+Default social media links for the [[social link component | Extra Components#social-link]], notably used in the [[footer component | Components#footer]].
 
 **`baseurl`**
 
