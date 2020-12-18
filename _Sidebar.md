@@ -13,6 +13,7 @@
 
 - [[📁 Generic Folders | Basic Editing#generic-folders]]
 - [[📝 Index Files | Basic Editing#index-files]]
+- [[ 🗚 Basic Formatting| Components#basic-formatting]]
 - [[🌐 Logo | Basic Editing#logo]]
 - [[🖼️ Images | Basic Editing#images]]
 - [[📜 Input Papers | Basic Editing#input-papers]]
@@ -31,7 +32,6 @@
 <details>
 <summary>[[🧱 Components | Components]]</summary>
 
-- [[ 🗚 Basic Formatting| Components#basic-formatting]]
 - [[ 💠 Centerer | Components#centerer]]
 - [[ 📰 Feature | Components#feature]]
 - [[ 🖼️ Figure | Components#figure]]
