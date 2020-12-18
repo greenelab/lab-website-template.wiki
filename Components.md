@@ -301,3 +301,29 @@ How many first rows (not including the title) to truncate with an ellipsis `...`
 
 Row to put under the card image and title.
 Can be text, markdown, or another component obtained via [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
+
+## Big Link
+
+A big link with icon and text.
+Useful for emphasizing important links, such as other key pages on your site that aren’t in the top nav bar.
+
+```markdown
+{% capture html %}
+  {% include big-link.html icon="fas fa-hands-helping" text="Join the team" link="join" %}
+  {% include big-link.html icon="fas fa-user-friends" text="Collaborators" link="collaborators" %}
+{% endcapture %}
+
+{% include centerer.html html=html spaced=true %}
+```
+
+**`icon`**
+
+The [Font Awesome Free](https://fontawesome.com/icons?m=free) icon class to use in the link.
+
+**`text`**
+
+Text for the link, to the right of the icon.
+
+**`link`**
+
+Url to link to.
