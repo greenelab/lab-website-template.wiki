@@ -82,6 +82,7 @@ GitHub repo for the paper that the [[research list component | Components#resear
 **`tags`** (optional)
 
 List of tags for the paper that the [[research list component | Components#research-list]] will display, along with any tags fetched from `repo`.
+Can be a comma-separated string or an array.
 Tags should generally be key topics/themes representing the paper.
 
 **`extra-links`** (optional)
@@ -303,6 +304,7 @@ Author's team member page filename.
 **`tags`**
 
 List of topics/themes for the blog post.
+Can be a comma-separated string or an array.
 Shows up on the post page and in the [[blog list component | Components#blog-list]].
 
 ## Icons
