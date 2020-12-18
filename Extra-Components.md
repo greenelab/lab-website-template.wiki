@@ -155,3 +155,33 @@ Look in [`/_includes/role.html`](https://github.com/greenelab/lab-website-templa
 
 Whether or not to show text next to the icon.
 Defaults to `false`.
+
+## Portrait
+
+A portrait for a team member, with image, link, name, and role.
+
+```markdown
+{%
+  include portrait.html
+  name="Tim Member"
+  image="images/team/tim.jpg"
+  link="members/tim-member"
+  role="programmer"
+%}
+```
+
+**`name`**
+
+Name of the team member to show under the image.
+
+**`image`**
+
+Url to an image for the portrait.
+
+**`link`**
+
+Url to link to when clicking on the image or name.
+
+**`role`**
+
+See the [[role component | Extra Components#role]].
