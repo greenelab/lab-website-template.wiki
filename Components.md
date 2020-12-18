@@ -95,7 +95,7 @@ popup.innerText = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed 
 In-line code:
 
 ```markdown
-This sentence has `inline code`, useful for making references to variables, packages, versions, etc within a sentence.
+This sentence has `inline code`, useful for making references to variables, packages, versions, etc. within a sentence.
 ```
 
 A centered element:
