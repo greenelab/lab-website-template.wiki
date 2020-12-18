@@ -30,13 +30,12 @@
 <details>
 <summary>[[🧱 Components | Components]]</summary>
 
-- [[ 🃏 Card | Extra Components#card]]
-- [[ 🃏 Card | Extra Components#card]]
-- [[ 🃏 Card | Extra Components#card]]
-- [[ 🃏 Card | Extra Components#card]]
-- [[ 🃏 Card | Extra Components#card]]
-- [[ 🃏 Card | Extra Components#card]]
-- [[ 🃏 Card | Extra Components#card]]
+- [[ 🗚 Basic Formatting| Extra Components#basic-formatting]]
+- [[ 📃 Centerer | Extra Components#centerer]]
+- [[ 📰 Feature | Extra Components#feature]]
+- [[ 🖼️ Figure | Extra Components#figure]]
+- [[ 📷 Gallery | Extra Components#gallery]]
+- [[ 🔗 Big Link | Extra Components#big-link]]
 
 </details>
 
@@ -44,9 +43,11 @@
 <summary>[[🧱 Extra Components | Extra Components]]</summary>
 
 - [[ 🃏 Card | Extra Components#card]]
-- [[ 🃏 Card | Extra Components#card]]
-- [[ 🃏 Card | Extra Components#card]]
-- [[ 🃏 Card | Extra Components#card]]
+- [[ 🏷️ Tags | Extra Components#tags]]
+- [[ 📱 Social Link | Extra Components#social-link]]
+- [[ 📜 Paper Link| Extra Components#paper-link]]
+- [[ 🎓 Role | Extra Components#role]]
+- [[ 🖼️ Portrait | Extra Components#portrait]]
 
 </details>
 
