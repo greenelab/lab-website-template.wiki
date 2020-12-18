@@ -123,6 +123,22 @@ Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deseru
 Sections are the alternating white and light-gray backgrounds that span the entire width of the page.
 We recommend putting a section break before every `# Heading 1` and `## Heading 2`.
 
+## Icons
+
+This template builds in [Font Awesome Free](https://fontawesome.com/), a large library of beautiful, clean, consistent, professionally-designed icons.
+[Find the icon you want](https://fontawesome.com/icons?d=gallery&q=icon&m=free), and paste its HTML code right into your markdown:
+
+<i class="fas fa-flask"></i>
+<i class="fas fa-microscope"></i>
+<i class="fas fa-glasses"></i>
+<i class="fas fa-vial"></i>
+<i class="fas fa-bacteria"></i>
+<i class="fas fa-virus"></i>
+
+Use the same [style](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use) of icon across your site to maintain a consistent look.
+See the [styling section](https://fontawesome.com/how-to-use/on-the-web/styling/sizing-icons) of their docs to see some of the easy ways you can modify the look of the icons.
+
+
 ## Centerer
 
 An alternative method for centering arbitrary items that can't be centered with `{:.center}`, such as groups of other components:
@@ -276,3 +292,81 @@ Text for the link, to the right of the icon.
 **`link`**
 
 Url to link to.
+
+You probably wont need to use these, as they're automatically used in the more common components.
+
+## Card
+
+A multi-size, flexible card with an image, a title link, markdown text, and extra rows for special items such as tags.
+
+```markdown
+{% capture other_component %}
+{% include some-other-component.html %}
+{% endcapture %}
+
+{%
+  include card.html
+  size="large"
+  image="images/space.jpg"
+  link="https://nasa.gov/"
+  title="Large card"
+  truncate=2
+  row1="A row of text"
+  row2="Another row of text"
+  row3=other_component
+%}
+```
+
+**`size`**
+
+Size and design of the card.
+Can be `large`, `medium`, or `small`.
+
+`large` and `medium` arrange the card vertically, image at the top, then title, then rows.
+`small` arranges the card with the image on the left, and the title and rows on the right.
+
+**`image`**
+
+Url to an image for the card.
+
+**`link`**
+
+Url to link to when clicking the image or the title of the card.
+
+**`title`**
+
+Heading for the card.
+
+**`truncate`**
+
+How many first rows (not including the title) to truncate with an ellipsis `...` if too wide to fit in the card.
+
+**`rowX`**
+
+Row to put under the card image and title.
+Can be text, markdown, or another component obtained via [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
+
+## Tags
+
+A list of tags in "chips" (colored pill shapes).
+
+```markdown
+{%
+  include tags.html
+  tags="ovarian cancer, dataset, gene expression"
+  repo="your-lab/some-repo"
+%}
+```
+
+**`tags`**
+
+List of tags to display, along with any tags fetched from `repo`.
+Can be a comma-separated string or an array.
+
+**`repo`**
+
+GitHub repo to automatically fetch tags (aka "topics") from and display.
+
+## Social Link
+
+A social link
