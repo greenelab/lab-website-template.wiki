@@ -295,3 +295,29 @@ Text for the link, to the right of the icon.
 **`link`**
 
 Url to link to.
+
+## Header
+
+[/_includes/header.html](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html)
+
+What displays at the top of every page.
+
+#### Logo
+
+If your logo is a PNG or JPG, `<!-- comment out -->` the [line referencing `logo.svg`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L10), un-comment [the line referencing `logo.png`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L11), and change the path to where you are storing your logo.
+
+A version of your logo with tight cropping (small or no margins) will tend to look the best.
+
+#### Nav Links
+
+Also add or remove header nav links in this file.
+
+Be wary of different screen sizes.
+Test by resizing your browser window from full-width to very narrow.
+Adjust the `$tablet` and `$phone cutoff` points in [`/css/variables.scss`](https://github.com/greenelab/lab-website-template/blob/main/css/variables.scss) until the header elements wrap at the right time.
+
+## Footer
+
+[/_includes/footer.html](https://github.com/greenelab/lab-website-template/blob/main/_includes/footer.html)
+
+What displays at the bottom of every page.
