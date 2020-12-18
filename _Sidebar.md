@@ -37,7 +37,10 @@
 <details>
 <summary>[[🧱 Extra Components | Extra Components]]</summary>
 
--
+- [[ 🃏 Card | Extra Components#card]]
+- [[ 🃏 Card | Extra Components#card]]
+- [[ 🃏 Card | Extra Components#card]]
+- [[ 🃏 Card | Extra Components#card]]
 
 </details>
 
