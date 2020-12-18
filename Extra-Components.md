@@ -133,4 +133,25 @@ Defaults to the url that [[Manubot | Basic Editing#generate-citations]] returns 
 
 ## Role
 
-The role shows up as an icon and text on their bio page, and as an icon over their picture in the [[team list component | Components#team-list]].
+A team member role, with icon and text.
+
+Notably used in the [[portrait component| Extra Components#portrait]] and [[member page layout | Customization#layouts]].
+
+```markdown
+{%
+  include role.html
+  type="phd"
+  text=true
+%}
+```
+
+**`type`**
+
+Type of role.
+Determines the icon, text, and tooltip text.
+Look in [`/_includes/role.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/role.html) to see what types are included or to add your own.
+
+**`text`**
+
+Whether or not to show text next to the icon.
+Defaults to `false`.
