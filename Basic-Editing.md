@@ -307,9 +307,9 @@ List of topics/themes for the blog post.
 Can be a comma-separated string or an array.
 Shows up on the post page and in the [[blog list component | Components#blog-list]].
 
-## Icons
+## Favicons
 
-[`/icons`](https://github.com/greenelab/lab-website-template/blob/main/icons)
+[`/favicons`](https://github.com/greenelab/lab-website-template/blob/main/favicons)
 
 A special folder for icons for when your site is bookmarked in a browser, added as an app shortcut on a phone, and shared on social media.
 _These are important!_
@@ -319,7 +319,7 @@ They can be transparent, but make sure they can be distinguished on any backgrou
 [realfavicongenerator.net](https://realfavicongenerator.net/) can help you generate all the necessary icon variations, but it goes overboard with its support for unused legacy browsers like Internet Explorer.
 What's included in this template is a simplified subset that should work fine on all modern browsers.
 
-**Note:** [`/_includes/icons.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/icons.html) and [`/icons/site.webmanifest`](https://github.com/greenelab/lab-website-template/blob/main/icons/site.webmanifest) assume this folder is called `/icons`.
+**Note:** [`/_includes/favicons.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/favicons.html) and [`/favicons/site.webmanifest`](https://github.com/greenelab/lab-website-template/blob/main/favicons/site.webmanifest) assume this folder is called `/favicons`.
 
 ## Images
 
