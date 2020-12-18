@@ -46,6 +46,8 @@ Link to a page within the site:
 [Meet our team!](team)
 ```
 
+Unless noted otherwise, all links in `.yml` files, `.md` files, and components can be absolute links (e.g. `https://google.com/`) or relative links to items within your repo (e.g. `images/group-photo.jpg`).
+
 Headings:
 
 ```markdown
@@ -163,8 +165,6 @@ If you put multiple of these components in a row, the image and text sides alter
 **`image`**
 
 A url to an image for the feature.
-You can link to an external image, or provide a relative url to an image in your repo.
-If not specified, or if the image url is broken, a default thumbnail will be shown.
 
 **`link`**
 
@@ -178,8 +178,44 @@ A few words work best.
 **`text`**
 
 Text to show below the heading.
-Can contain Markdown or Markdown captured from [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
+Can contain Markdown.
 
 ## Figure
 
 An image, a caption, and a link.
+
+```markdown
+{%
+  include figure.html
+  image="images/group-photo.jpg"
+  caption="The team at our annual Christmas party, 2025"
+  link="team"
+  width="100%"
+  height="300px"
+  flat="true"
+%}
+```
+
+**`image`**
+
+A url to an image for the figure.
+
+**`caption`**
+
+A caption for the figure.
+Can contain Markdown.
+
+**`link`**
+
+The url to link to when clicking on the image.
+
+**`width` / `height`**
+
+Explicitly set the width and/or height of the image, in percent `%` or pixels `px`.
+Most often you'll want either full width `100%` or fixed height e.g. `300px`, leaving the other dimension unspecified to preserve the aspect ratio of the original image.
+
+**`flat`**
+
+Whether or not to remove the visual effects from the image, such as the shadow and zoom on hover.
+Useful for transparent images that you want to blend in with the background.
+Defaults to `false`.
