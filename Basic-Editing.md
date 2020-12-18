@@ -150,7 +150,7 @@ To save time, when going through the list of papers, the script skips ones that 
 To clear this "cache", simply delete the output file.
 Or if you want to re-generate the citation for a particular paper, find its entry in the output file and delete it.
 
-## Display Papers
+## Output Papers
 
 [`/_data/research-output.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml)
 
