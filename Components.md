@@ -164,11 +164,11 @@ If you put multiple of these components in a row, the image and text sides alter
 
 **`image`**
 
-A url to an image for the feature.
+Url to an image for the feature.
 
 **`link`**
 
-The url to link to when clicking on the image.
+Url to link to when clicking on the image.
 
 **`heading`**
 
@@ -198,16 +198,16 @@ An image, a caption, and a link.
 
 **`image`**
 
-A url to an image for the figure.
+Url to an image for the figure.
 
 **`caption`**
 
-A caption for the figure.
+Caption for the figure.
 Can contain Markdown.
 
 **`link`**
 
-The url to link to when clicking on the image.
+Url to link to when clicking on the image.
 
 **`width` / `height`**
 
