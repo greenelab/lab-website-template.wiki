@@ -34,14 +34,14 @@ With these, when you open or update a PR, Netlify will post a comment with a lin
 2. [Install RubyGems](https://rubygems.org/pages/download)
 3. Open your command line
 4. [Install Jekyll](https://jekyllrb.com/) by running `gem install bundler jekyll`
-5. Go to the folder where you cloned your site, eg `cd your-lab-website`
+5. Go to the folder where you cloned your site, eg. `cd your-lab-website`
 6. Start the site by running `./start.sh`
 7. The site should automatically open in a browser.
    Any changes you make should automatically rebuild the site and refresh the page, except for changes to `_config.yml` which require re-running the start script.
 
 ## Publish your site
 
-1. In the [[config file | Basic Editing#config-file]], set `baseurl` to a `/` and whatever you named your site repo, eg `/your-lab-website`
+1. In the [[config file | Basic Editing#config-file]], set `baseurl` to a `/` and whatever you named your site repo, eg. `/your-lab-website`
 2. [Turn on GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) in the settings of your repo
 3. Your site should be live within a minute or two
 4. Go where GitHub shows you that your site is published.
