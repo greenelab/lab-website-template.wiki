@@ -13,7 +13,7 @@
 
 - [[📁 Generic Folders | Basic Editing#generic-folders]]
 - [[📝 Index Files | Basic Editing#index-files]]
-- [[ 🗚 Basic Formatting| Components#basic-formatting]]
+- [[🗚 Basic Formatting| Components#basic-formatting]]
 - [[🌐 Logo | Basic Editing#logo]]
 - [[🖼️ Images | Basic Editing#images]]
 - [[📜 Input Papers | Basic Editing#input-papers]]
@@ -32,25 +32,19 @@
 <details>
 <summary>[[🧱 Components | Components]]</summary>
 
-- [[ 💠 Centerer | Components#centerer]]
-- [[ 📰 Feature | Components#feature]]
-- [[ 🖼️ Figure | Components#figure]]
-- [[ 📷 Gallery | Components#gallery]]
-- [[ 🔗 Big Link | Components#big-link]]
-- [[ 🎩 Header | Components#header]]
-- [[ 🦶 Footer | Components#footer]]
-
-</details>
-
-<details>
-<summary>[[🧱 Extra Components | Extra Components]]</summary>
-
-- [[ 🃏 Card | Extra Components#card]]
-- [[ 🏷️ Tags | Extra Components#tags]]
-- [[ 📱 Social Link | Extra Components#social-link]]
-- [[ 📜 Paper Link| Extra Components#paper-link]]
-- [[ 🎓 Role | Extra Components#role]]
-- [[ 🖼️ Portrait | Extra Components#portrait]]
+- [[🖼️ Figure | Components#figure]]
+- [[📷 Gallery | Components#gallery]]
+- [[📰 Feature | Components#feature]]
+- [[🔗 Big Link | Components#big-link]]
+- [[💠 Centerer | Components#centerer]]
+- [[🎩 Header | Components#header]]
+- [[🦶 Footer | Components#footer]]
+- [[🔍 Card Search | Components#card-search]]
+- [[🔬 Research List | Components#research-list]]
+- [[🧰 Resource List | Components#resource-list]]
+- [[👥 Team List | Components#team-list]]
+- [[🖊️ Blog List | Components#blog-list]]
+- [[▶️ Embeds | Components#embeds]]
 
 </details>
 
@@ -65,6 +59,18 @@
 - [[📁 Collection Folders | Customization#collection-folders]]
 - [[⬜ Whitespace Quirks | Customization#whitespace-quirks]]
 - [[⚙️ Under the Hood | Customization#under-the-hodo]]
+
+</details>
+
+<details>
+<summary>[[🧱 Extra Components | Extra Components]]</summary>
+
+- [[🃏 Card | Extra Components#card]]
+- [[🏷️ Tags | Extra Components#tags]]
+- [[📱 Social Link | Extra Components#social-link]]
+- [[📜 Paper Link| Extra Components#paper-link]]
+- [[🎓 Role | Extra Components#role]]
+- [[🖼️ Portrait | Extra Components#portrait]]
 
 </details>
 
