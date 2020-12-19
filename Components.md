@@ -306,4 +306,13 @@ To put these embeds in your site, all you have to do is paste the code they give
 
 <a class="twitter-timeline" data-width="400" data-height="400" href="https://twitter.com/GreeneScientist?ref_src=twsrc%5Etfw">Tweets by GreeneScientist</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 {:.center}
+
+### Latest YouTube Videos
+
+{% capture html %}
+<!-- YouTube embed. Go to a video, click share, then embed. -->
+<iframe width="600" height="400" src="https://www.youtube.com/embed/GMEHQQ7_4Yo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+{% endcapture %}
+
+{% include centerer.html html=html %}
 ```
