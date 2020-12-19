@@ -302,7 +302,7 @@ The [[research list component | Components#research-list]] will read from this f
 
 [`/_data/resources.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/resources.yml)
 
-Where you input your resources to be displayed by the [[resource list component | Components#resource-list]].
+Where you input your tools, software, datasets, etc. to be displayed by the [[resource list component | Components#resource-list]].
 
 ```yaml
 # a resource
