@@ -302,6 +302,8 @@ For YouTube, go to a video, click share, then embed.
 To put these embeds in your site, all you have to do is paste the code they give you straight into your markdown, like this:
 
 ```markdown
+### Latest Tweets
+
 <a class="twitter-timeline" data-width="400" data-height="400" href="https://twitter.com/GreeneScientist?ref_src=twsrc%5Etfw">Tweets by GreeneScientist</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 {:.center}
 ```
