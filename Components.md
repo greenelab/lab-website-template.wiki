@@ -189,7 +189,7 @@ What displays at the bottom of every page.
 
 Add or remove [[social link components | Extra Components#social-link]] in this file.
 
-Optionally, [uncomment the line](https://github.com/greenelab/lab-website-template/blob/main/_includes/footer.html#L11) that displays a copyright for the current year and the [[title of your lab | Basic Editing#config-file]].
+Optionally, [un-comment the line](https://github.com/greenelab/lab-website-template/blob/main/_includes/footer.html#L11) that displays a copyright for the current year and the [[title of your lab | Basic Editing#config-file]].
 
 ## Card Search
 
