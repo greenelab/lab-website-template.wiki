@@ -6,6 +6,7 @@ Simply place the code for one of the components below in one of your `index.md`'
 Unless noted otherwise, all of the component parameters are optional and have graceful fallbacks.
 
 [🧪 Component Demos 🧪]()
+
 ## Figure
 
 An image, a caption, and a link.
@@ -210,11 +211,11 @@ Appears in the `Showing X of N [subject]` text underneath the component.
 
 ## Research List
 
-A sorted, grouped list of all of your papers.
+A list of all of your papers, sorted from newest to oldest, and grouped into `### Heading 3`'s by year.
 
 Can be used on any page, but assumes its content from [`_data/research-output.yml`](https://github.com/greenelab/lab-website-template/edit/main/_data/research-output.yml).
 
-Uses the [[card component | Components#card]] (small).
+Uses the [[card component | Extra Components#card]] (small).
 
 ```markdown
 {% include research-list.html %}
