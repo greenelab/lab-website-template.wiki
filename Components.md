@@ -206,12 +206,12 @@ Searching is case insensitive.
 
 **`subject`**
 
-What the search is being used for.
-Appears in the `Showing X of N [subject]` text underneath the component.
+What the search is being used for, e.g. "papers".
+Appears in the `Showing X of N papers` text underneath the component.
 
 ## Research List
 
-A list of all of your papers in [[research-output.yml | Basic Editing#output-papers]], sorted from newest to oldest, and grouped into `### Heading 3`'s by year.
+All of your papers in [[research-output.yml | Basic Editing#output-papers]], sorted from newest to oldest, and grouped into `### Heading 3`'s by year.
 
 Uses the [[card component | Extra Components#card]] (small).
 
@@ -252,11 +252,6 @@ Uses the [[portrait component | Extra Components#portrait]]
   {% include team-list.html role="pi" group="" %}
   {% include team-list.html role="phd" group="" %}
   {% include team-list.html role="programmer" group="" %}
-{% endcapture %}
-
-{% include centerer.html html=html %}
-
-{% capture html %}
   {% include team-list.html role="pi" group="alumni" mini=true %}
   {% include team-list.html role="phd" group="alumni" mini=true %}
   {% include team-list.html role="programmer" group="alumni" mini=true %}
@@ -287,13 +282,26 @@ Defaults to `false`.
 
 **`order`**
 
-Comma-separated list of [[team member page | Basic Editing#team-members]] filenames (without extensions) in a specific order, e.g. `mr-important, tim-member, lois-onthe-totempole`.
+Comma-separated list of [[team member page | Basic Editing#team-members]] filenames (without extensions) in a specific order, e.g. `i-am-important, tim-member, lois-onthe-totempole`.
 Only necessary if sorting by role (as in the example above) isn't sufficient.
 
 ## Blog List
 
-**``**
+All of your blog posts in  [[_posts | Basic Editing#blog-posts]], sorted from newest to oldest, and grouped into [[ sections | Basic Editing#section-break] by year.
 
-**``**
+```markdown
+{% include blog-list.html %}
+```
 
 ## Embeds
+
+Most social media sites have some sort of way to embed content posted there into other websites.
+[Here is Twitter's](https://publish.twitter.com/) for embedding timelines and the like.
+For YouTube, go to a video, click share, then embed.
+
+To put these embeds in your site, all you have to do is paste the code they give you straight into your markdown, like this:
+
+```markdown
+<a class="twitter-timeline" data-width="400" data-height="400" href="https://twitter.com/GreeneScientist?ref_src=twsrc%5Etfw">Tweets by GreeneScientist</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+{:.center}
+```
