@@ -189,3 +189,41 @@ What displays at the bottom of every page.
 Add or remove [[social link components | Extra Components#social-link]] in this file.
 
 Optionally, [uncomment the line](https://github.com/greenelab/lab-website-template/blob/main/_includes/footer.html#L11) that displays a copyright for the current year and the [[title of your lab | Basic Editing#config-file]].
+
+## Card Search
+
+A search box to find all [[card components | Extra Components#card]] (like the ones used in one of the list components below) on the page that contain certain words/names.
+
+The user can type in "terms" (single words) or "phrases" (quoted multiple words), like `term1 term2 "full phrase 1" "full phrase 2"`.
+Cards that contain all of the terms and at least one of the phrases will be considered a match.
+Search words will be highlighted in the results (if they're longer than 2 characters).
+Searching is case insensitive.
+
+```markdown
+{% include card-search.html subject="papers" %}
+```
+
+**`subject`**
+
+What the search is being used for.
+Appears in the `Showing X of N [subject]` text underneath the component.
+
+## Research List
+
+A sorted, grouped list of all of your papers.
+
+Can be used on any page, but assumes its content from [`_data/research-output.yml`](https://github.com/greenelab/lab-website-template/edit/main/_data/research-output.yml).
+
+Uses the [[card component | Components#card]] (small).
+
+```markdown
+{% include research-list.html %}
+```
+
+## Resource List
+
+## Team List
+
+## Blog List
+
+## Embeds
