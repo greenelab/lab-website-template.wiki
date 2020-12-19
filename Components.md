@@ -221,15 +221,17 @@ Uses the [[card component | Extra Components#card]] (small).
 
 ## Resource List
 
-All of your tools, software, datasets, etc. in [[resources.yml | Basic Editing#resources]], in order, and filtered/grouped by `type`.
+All of your tools, software, datasets, etc. in [[resources.yml | Basic Editing#resources]], in order, and filtered by `type`.
+
+Uses the [[card component | Extra Components#card]].
 
 ```markdown
 {% include resource-list.html group="featured" size="large" %}
 ```
 
-**`Group`**
+**`group`**
 
-Show only the resources that have been assigned this group in [[resources.yml | Basic Editing#resources]].
+List only the resources that have been assigned this group in [[resources.yml | Basic Editing#resources]].
 This way, you can use this component multiple times in a row to put your resources in order of group, and even make different groups different sizes.
 
 Set to `""` to list the resources that have no assigned group.
@@ -241,9 +243,52 @@ What size of [[card component | Extra Components#card]] to use.
 
 ## Team List
 
-**``**
+All of your team members in [[_members | Basic Editing#team-members]], in order, and filtered by `role` or `group`.
 
-**``**
+Uses the [[portrait component | Extra Components#portrait]]
+
+```markdown
+{% capture html %}
+  {% include team-list.html role="pi" group="" %}
+  {% include team-list.html role="phd" group="" %}
+  {% include team-list.html role="programmer" group="" %}
+{% endcapture %}
+
+{% include centerer.html html=html %}
+
+{% capture html %}
+  {% include team-list.html role="pi" group="alumni" mini=true %}
+  {% include team-list.html role="phd" group="alumni" mini=true %}
+  {% include team-list.html role="programmer" group="alumni" mini=true %}
+{% endcapture %}
+
+{% include centerer.html html=html %}
+```
+
+**`role`**
+
+List only the team members that have been assigned this role in [[_members | Basic Editing#team-members]].
+
+Set to `""` to list the members that have no assigned role.
+Delete field entirely to list all roles.
+
+**`group`**
+
+List only the team members that have been assigned this group in [[_members | Basic Editing#team-members]].
+
+Set to `""` to list the members that have no assigned group.
+Delete field entirely to list all groups.
+
+**`mini`**
+
+Whether or not to make the portrait mini.
+Useful for larger lists of people, such as past team members.
+Defaults to `false`.
+
+**`order`**
+
+Comma-separated list of [[team member page | Basic Editing#team-members]] filenames (without extensions) in a specific order, e.g. `mr-important, tim-member, lois-onthe-totempole`.
+Only necessary if sorting by role (as in the example above) isn't sufficient.
 
 ## Blog List
 
