@@ -30,6 +30,20 @@
 </details>
 
 <details>
+<summary>[[⚙️ Customization | Customization ]]</summary>
+
+- [[💬 Blog Post Comments | Customization#blog-post-comments]]
+- [[🎞️ Layouts | Customization#layouts]]
+- [[🎨 Styles | Customization#styles]]
+- [[🧱 Includes | Customization#includes]]
+- [[🔌 Plugins | Customization#plugins]]
+- [[📁 Collection Folders | Customization#collection-folders]]
+- [[⬜ Whitespace Quirks | Customization#whitespace-quirks]]
+- [[⚙️ Under the Hood | Customization#under-the-hodo]]
+
+</details>
+
+<details>
 <summary>[[🧱 Components | Components]]</summary>
 
 - [[🖼️ Figure | Components#figure]]
@@ -45,20 +59,6 @@
 - [[👥 Team List | Components#team-list]]
 - [[🖊️ Blog List | Components#blog-list]]
 - [[▶️ Embeds | Components#embeds]]
-
-</details>
-
-<details>
-<summary>[[⚙️ Customization | Customization ]]</summary>
-
-- [[💬 Blog Post Comments | Customization#blog-post-comments]]
-- [[🎞️ Layouts | Customization#layouts]]
-- [[🎨 Styles | Customization#styles]]
-- [[🧱 Includes | Customization#includes]]
-- [[🔌 Plugins | Customization#plugins]]
-- [[📁 Collection Folders | Customization#collection-folders]]
-- [[⬜ Whitespace Quirks | Customization#whitespace-quirks]]
-- [[⚙️ Under the Hood | Customization#under-the-hodo]]
 
 </details>
 
