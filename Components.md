@@ -211,9 +211,7 @@ Appears in the `Showing X of N [subject]` text underneath the component.
 
 ## Research List
 
-A list of all of your papers, sorted from newest to oldest, and grouped into `### Heading 3`'s by year.
-
-Can be used on any page, but assumes its content from [`_data/research-output.yml`](https://github.com/greenelab/lab-website-template/edit/main/_data/research-output.yml).
+A list of all of your papers in [[research-output.yml | Basic Editing#output-papers]], sorted from newest to oldest, and grouped into `### Heading 3`'s by year.
 
 Uses the [[card component | Extra Components#card]] (small).
 
@@ -223,8 +221,34 @@ Uses the [[card component | Extra Components#card]] (small).
 
 ## Resource List
 
+All of your tools, software, datasets, etc. in [[resources.yml | Basic Editing#resources]], in order, and filtered/grouped by `type`.
+
+```markdown
+{% include resource-list.html group="featured" size="large" %}
+```
+
+**`Group`**
+
+Show only the resources that have been assigned this group in [[resources.yml | Basic Editing#resources]].
+This way, you can use this component multiple times in a row to put your resources in order of group, and even make different groups different sizes.
+
+Set to `""` to list the resources that have no assigned group.
+Delete field entirely to list all resources.
+
+**`size`**
+
+What size of [[card component | Extra Components#card]] to use.
+
 ## Team List
 
+**``**
+
+**``**
+
 ## Blog List
+
+**``**
+
+**``**
 
 ## Embeds
