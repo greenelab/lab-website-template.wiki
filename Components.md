@@ -310,7 +310,6 @@ To put these embeds in your site, all you have to do is paste the code they give
 ### Latest YouTube Videos
 
 {% capture html %}
-<!-- YouTube embed. Go to a video, click share, then embed. -->
 <iframe width="600" height="400" src="https://www.youtube.com/embed/GMEHQQ7_4Yo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 {% endcapture %}
 
