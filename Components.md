@@ -200,6 +200,9 @@ Cards that contain all of the terms and at least one of the phrases will be cons
 Search words will be highlighted in the results (if they're longer than 2 characters).
 Searching is case insensitive.
 
+On any page where you have this component, you can append `?search=some search terms` to the url to prepopulate the search box and run the search.
+Most notably, this is used on [[team member pages | Basic Editing#team-members]] to link to the research papers that a particular member has written.
+
 ```markdown
 {% include card-search.html subject="papers" %}
 ```
