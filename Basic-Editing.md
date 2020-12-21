@@ -177,9 +177,11 @@ See the [styling section](https://fontawesome.com/how-to-use/on-the-web/styling/
 
 ## Logo
 
-If your logo is an SVG (highly recommended), replace [`/_includes/logo.svg`](https://github.com/greenelab/lab-website-template/blob/main/_includes/logo.svg) with it.
+If your logo is an SVG (highly recommended), replace the [`/_includes/logo.svg`](https://github.com/greenelab/lab-website-template/blob/main/_includes/logo.svg) file with it.
 
 Otherwise, see the [[header component | Components#header]].
+
+A version of your logo with tight cropping (small or no margins) will tend to look the best.
 
 ## Images
 
