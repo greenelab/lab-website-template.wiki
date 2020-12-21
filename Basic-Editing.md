@@ -391,7 +391,7 @@ Arbitrary group (e.g. "new", "alumni", etc.) that the [[team list component | Co
 
 **`search`**
 
-Team member pages have a link at the bottom that goes to the "research" page and pre-populates any [[card search component | Components#card-search]] with the team member's name.
+Team member pages have a link at the bottom that goes to the "research" page and [[searches | Components#card-search]] for any papers with the team member's name.
 This field is a list of variations of the team member's name to search for that might be cited in papers.
 
 **`website` / `email` / `twitter` / etc.**
