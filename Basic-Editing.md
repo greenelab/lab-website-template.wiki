@@ -181,7 +181,7 @@ If your logo is an SVG (highly recommended), replace the [`/_includes/logo.svg`]
 
 Otherwise, see the [[header component | Components#header]].
 
-A version of your logo with tight cropping (small or no margins) will tend to look the best.
+A square version of your logo with tight cropping (small or no margins) will tend to look the best.
 
 ## Images
 
