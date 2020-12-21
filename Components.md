@@ -1,7 +1,6 @@
 Components are building blocks for visual and interactive elements on your site.
-
 This template comes with many pre-made and flexible components so you can assemble your website however you want with ease.
-Simply place the code for one of the components below in one of your `index.md`'s or other markdown files, and it will appear in your site.
+Simply place the example code for one of the components below in one of your `index.md`'s or other markdown files, and it will appear in your site.
 
 Unless noted otherwise, all of the component parameters are optional and have graceful fallbacks.
 
@@ -169,6 +168,8 @@ What displays at the top of every page.
 
 #### Logo
 
+If your logo is an SVG (highly recommended), replace [`/_includes/logo.svg`](https://github.com/greenelab/lab-website-template/blob/main/_includes/logo.svg) with it.
+
 If your logo is a PNG or JPG, `<!-- comment out -->` the [line referencing `logo.svg`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L10), un-comment [the line referencing `logo.png`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L11), and change the path to where you are storing your logo.
 
 A version of your logo with tight cropping (small or no margins) will tend to look the best.
@@ -193,10 +194,10 @@ Optionally, [un-comment the line](https://github.com/greenelab/lab-website-templ
 
 ## Card Search
 
-A search box to find all [[card components | Extra Components#card]] (like the ones used in one of the list components below) on the page that contain certain words/names.
+A search box to find all [[card components | Extra Components#card]] (like the ones used in the list components below) on the page that contain certain words/names.
 
 The user can type in "terms" (single words) or "phrases" (quoted multiple words), like `term1 term2 "full phrase 1" "full phrase 2"`.
-Cards that contain all of the terms and at least one of the phrases will be considered a match.
+Cards that contain **all of the terms** and **at least one of the phrases** will be considered a match.
 Search words will be highlighted in the results (if they're longer than 2 characters).
 Searching is case insensitive.
 
