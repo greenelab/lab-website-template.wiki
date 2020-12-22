@@ -203,9 +203,7 @@ For example, you could put photos of your team in `/team/photos/` and just refer
 
 To actually insert images into your site, see the [[figure component | Components#figure]] and the [[gallery component | Components#gallery]].
 
-**`placeholder.svg`**
-
-A default fallback image for any [[components | Components]] that take an image as a parameter.
+**Note**: `placeholder.svg` is a default fallback for any image that isn't specified or can't be loaded.
 
 ## Input Papers
 
