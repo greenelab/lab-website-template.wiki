@@ -1,77 +1,78 @@
-[[🏠 Docs Home | Home]]
 
-[[⭐ Demos | Demos]]
+[🏠 Docs Home](https://github.com/greenelab/lab-website-template/wiki/Home)
 
-[[🚀 Features | Features]]
+[⭐ Demos](https://github.com/greenelab/lab-website-template/wiki/Demos)
 
-[[🧠 Background Knowledge | Background Knowledge]]
+[🚀 Features](https://github.com/greenelab/lab-website-template/wiki/Features)
 
-[[▶️ Get Started | Get Started]]
+[🧠 Background Knowledge](https://github.com/greenelab/lab-website-template/wiki/Background-Knowledge)
+
+[▶️ Get Started](https://github.com/greenelab/lab-website-template/wiki/Get-Started)
 
 <details>
-<summary>[[📝 Basic Editing | Basic Editing]]</summary>
+<summary><a href="https://github.com/greenelab/lab-website-template/wiki/Basic-Editing">📝 Basic Editing</a></summary>
 
-- [[📁 Generic Folders | Basic Editing#generic-folders]]
-- [[📝 Index Files | Basic Editing#index-files]]
-- [[🗚 Basic Formatting| Components#basic-formatting]]
-- [[🌐 Logo | Basic Editing#logo]]
-- [[🖼️ Images | Basic Editing#images]]
-- [[📜 Input Papers | Basic Editing#input-papers]]
-- [[🤖 Generate Citations | Basic Editing#generate-citations]]
-- [[📜 Output Papers | Basic Editing#display-papers]]
-- [[🧰 Resources | Basic Editing#resources]]
-- [[👥 Team Members | Basic Editing#team-members]]
-- [[🖊️ Blog Posts | Basic Editing#blog-posts]]
-- [[🎭 Favicons | Basic Editing#favicons]]
-- [[⚙️ Config File | Basic Editing#config-file]]
-- [[💻 Start Script | Basic Editing#start-script]]
-- [[💻 Build Script | Basic Editing#build-script]]
+- [📁 Generic Folders](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#generic-folders)
+- [📝 Index Files](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#index-files)
+- [🗚 Basic Formatting](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#basic-formatting)
+- [🌐 Logo](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#logo)
+- [🖼️ Images](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#images)
+- [📜 Input Papers](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#input-papers)
+- [🤖 Generate Citations](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#generate-citations)
+- [📜 Output Papers](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#display-papers)
+- [🧰 Resources](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#resources)
+- [👥 Team Members](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#team-members)
+- [🖊️ Blog Posts](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#blog-posts)
+- [🎭 Favicons](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#favicons)
+- [⚙️ Config File](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#config-file)
+- [💻 Start Script](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#start-script)
+- [💻 Build Script](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#build-script)
 
 </details>
 
 <details>
-<summary>[[⚙️ Customization | Customization ]]</summary>
+<summary><a href="https://github.com/greenelab/lab-website-template/wiki/Customization">⚙️ Customization</a></summary>
 
-- [[💬 Blog Post Comments | Customization#blog-post-comments]]
-- [[🎞️ Layouts | Customization#layouts]]
-- [[🎨 Styles | Customization#styles]]
-- [[🧱 Includes | Customization#includes]]
-- [[🔌 Plugins | Customization#plugins]]
-- [[📁 Collection Folders | Customization#collection-folders]]
-- [[⬜ Whitespace Quirks | Customization#whitespace-quirks]]
-- [[⚙️ Under the Hood | Customization#under-the-hodo]]
-
-</details>
-
-<details>
-<summary>[[🧱 Components | Components]]</summary>
-
-- [[🖼️ Figure | Components#figure]]
-- [[📷 Gallery | Components#gallery]]
-- [[📰 Feature | Components#feature]]
-- [[🔗 Big Link | Components#big-link]]
-- [[💠 Centerer | Components#centerer]]
-- [[🎩 Header | Components#header]]
-- [[🦶 Footer | Components#footer]]
-- [[🔍 Card Search | Components#card-search]]
-- [[🔬 Research List | Components#research-list]]
-- [[🧰 Resource List | Components#resource-list]]
-- [[👥 Team List | Components#team-list]]
-- [[🖊️ Blog List | Components#blog-list]]
-- [[▶️ Embeds | Components#embeds]]
+- [💬 Blog Post Comments](https://github.com/greenelab/lab-website-template/wiki/Customization#blog-post-comments)
+- [🎞️ Layouts](https://github.com/greenelab/lab-website-template/wiki/Customization#layouts)
+- [🎨 Styles](https://github.com/greenelab/lab-website-template/wiki/Customization#styles)
+- [🧱 Includes](https://github.com/greenelab/lab-website-template/wiki/Customization#includes)
+- [🔌 Plugins](https://github.com/greenelab/lab-website-template/wiki/Customization#plugins)
+- [📁 Collection Folders](https://github.com/greenelab/lab-website-template/wiki/Customization#collection-folders)
+- [⬜ Whitespace Quirks](https://github.com/greenelab/lab-website-template/wiki/Customization#whitespace-quirks)
+- [⚙️ Under the Hood](https://github.com/greenelab/lab-website-template/wiki/Customization#under-the-hodo)
 
 </details>
 
 <details>
-<summary>[[🧱 Extra Components | Extra Components]]</summary>
+<summary><a href="https://github.com/greenelab/lab-website-template/wiki/Components">🧱 Components</a></summary>
 
-- [[🃏 Card | Extra Components#card]]
-- [[🏷️ Tags | Extra Components#tags]]
-- [[📱 Social Link | Extra Components#social-link]]
-- [[📜 Paper Link| Extra Components#paper-link]]
-- [[🎓 Role | Extra Components#role]]
-- [[🖼️ Portrait | Extra Components#portrait]]
+- [🖼️ Figure](https://github.com/greenelab/lab-website-template/wiki/Components#figure)
+- [📷 Gallery](https://github.com/greenelab/lab-website-template/wiki/Components#gallery)
+- [📰 Feature](https://github.com/greenelab/lab-website-template/wiki/Components#feature)
+- [🔗 Big Link](https://github.com/greenelab/lab-website-template/wiki/Components#big-link)
+- [💠 Centerer](https://github.com/greenelab/lab-website-template/wiki/Components#centerer)
+- [🎩 Header](https://github.com/greenelab/lab-website-template/wiki/Components#header)
+- [🦶 Footer](https://github.com/greenelab/lab-website-template/wiki/Components#footer)
+- [🔍 Card Search](https://github.com/greenelab/lab-website-template/wiki/Components#card-search)
+- [🔬 Research List](https://github.com/greenelab/lab-website-template/wiki/Components#research-list)
+- [🧰 Resource List](https://github.com/greenelab/lab-website-template/wiki/Components#resource-list)
+- [👥 Team List](https://github.com/greenelab/lab-website-template/wiki/Components#team-list)
+- [🖊️ Blog List](https://github.com/greenelab/lab-website-template/wiki/Components#blog-list)
+- [▶️ Embeds](https://github.com/greenelab/lab-website-template/wiki/Components#embeds)
 
 </details>
 
-[[❓ Support | Support]]
+<details>
+<summary><a href="https://github.com/greenelab/lab-website-template/wiki/Extra-Components">🧱 Extra Components</a></summary>
+
+- [🃏 Card](https://github.com/greenelab/lab-website-template/wiki/Extra-Components#card)
+- [🏷️ Tags](https://github.com/greenelab/lab-website-template/wiki/Extra-Components#tags)
+- [📱 Social Link](https://github.com/greenelab/lab-website-template/wiki/Extra-Components#social-link)
+- [📜 Paper Link](https://github.com/greenelab/lab-website-template/wiki/Extra-Components#paper-link)
+- [🎓 Role](https://github.com/greenelab/lab-website-template/wiki/Extra-Components#role)
+- [🖼️ Portrait](https://github.com/greenelab/lab-website-template/wiki/Extra-Components#portrait)
+
+</details>
+
+[❓ Support](https://github.com/greenelab/lab-website-template/wiki/Support)
