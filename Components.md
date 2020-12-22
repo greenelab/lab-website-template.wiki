@@ -168,13 +168,17 @@ What displays at the top of every page.
 
 #### Logo
 
-If your logo is an SVG (highly recommended), [[see here | Basic Editing#logo]].
+If your logo is an SVG (highly recommended), replace the [`/_includes/logo.svg`](https://github.com/greenelab/lab-website-template/blob/main/_includes/logo.svg) file with it.
 
 If your logo is a PNG or JPG, `<!-- comment out -->` the [line referencing `logo.svg`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L10), un-comment [the line referencing `logo.png`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L11), and change the path to where you are storing your logo.
 
 A square version of your logo with tight cropping (small or no margins) will tend to look the best.
 
+If your logo already contains the title of your lab, `<!-- comment out -->` the [line referencing `{{ site.title }}`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L13).
+
 #### Nav Links
+
+To change the navigation links at the top of each page, add/remove/edit the [`<a>` elements](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L16).
 
 Also add or remove header nav links in this file.
 
