@@ -4,7 +4,7 @@ Simply place the example code for one of the components below in one of your `in
 
 Unless noted otherwise, all of the component parameters are optional and have graceful fallbacks.
 
-[🧪 Component Demos 🧪]()
+[🧪 Component Demos 🧪](https://greenelab.github.io/lab-website-template/)
 
 ## Figure
 
