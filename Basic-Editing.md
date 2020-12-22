@@ -471,6 +471,10 @@ What's included in this template is a simplified subset that should work fine on
 The main Jekyll configuration for your site.
 Contains important site-wide settings and variables.
 
+Changes to this file require re-running the [start script](#start-script).
+
+Much of what is in this file is more appropriately documented on [https://jekyllrb.com/docs/configuration/](https://jekyllrb.com/docs/configuration/), but here are the more common fields you might want to edit.
+
 ```markdown
 # site-wide variables
 title: Your Lab Website
@@ -496,9 +500,6 @@ defaults:
 # other stuff to ignore
 ...
 ```
-
-Much of what is in this file is more appropriately documented on [https://jekyllrb.com/docs/configuration/](https://jekyllrb.com/docs/configuration/).
-We'll just talk about the the more common fields you might want to edit.
 
 **`title`**
 
