@@ -1,4 +1,4 @@
-<img height="200" src="https://raw.githubusercontent.com/greenelab/lab-website-template/main/icons/share-thumbnail.jpg?raw=true" alt="Lab Website Template">
+<img height="200" src="https://raw.githubusercontent.com/greenelab/lab-website-template/main/favicons/share-thumbnail.jpg?raw=true" alt="Lab Website Template">
 
 # Lab Website Template  &nbsp;–&nbsp;  documentation
 
