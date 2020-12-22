@@ -180,8 +180,6 @@ If your logo already contains the title of your lab, `<!-- comment out -->` the 
 
 To change the navigation links at the top of each page, add/remove/edit the [`<a>` elements](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L16).
 
-Also add or remove header nav links in this file.
-
 Be wary of different screen sizes.
 Test by resizing your browser window from full-width to very narrow.
 Adjust the `$tablet` and `$phone cutoff` points in [`/css/variables.scss`](https://github.com/greenelab/lab-website-template/blob/main/css/variables.scss) until the header elements wrap at the right time.
