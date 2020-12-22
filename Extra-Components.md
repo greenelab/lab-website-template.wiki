@@ -160,7 +160,7 @@ Defaults to `false`.
 
 A portrait for a team member, with image, link, name, and role.
 
-Notably used in the [[team list component | Components#team-list]]
+Notably used in the [[team list component | Components#team-list]].
 
 ```markdown
 {%
