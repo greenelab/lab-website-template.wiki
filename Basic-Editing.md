@@ -59,6 +59,16 @@ _italic text_
 ~~strike-through text~~
 ```
 
+#### Comments
+
+```markdown
+<!-- a comment in HTML -->
+
+{% comment %}
+A comment in Liquid
+{% endcomment %}
+```
+
 #### List
 
 ```markdown
