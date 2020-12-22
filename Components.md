@@ -284,10 +284,12 @@ Whether or not to make the portrait mini.
 Useful for larger lists of people, such as past team members.
 Defaults to `false`.
 
+<!--
 **`order`**
 
 Comma-separated list of [[team member page | Basic Editing#team-members]] filenames (without extensions) in a specific order, e.g. `i-am-important, tim-member, lois-onthe-totempole`.
 Only necessary if sorting by role (as in the example above) isn't sufficient.
+-->
 
 ## Blog List
 
