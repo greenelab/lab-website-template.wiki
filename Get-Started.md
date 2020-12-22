@@ -5,6 +5,8 @@
    We recommend naming your repository something like `your-lab-website` to avoid confusion with the template itself.
    Leave `Include all branches` unchecked.
 
+![Don't fork!](https://user-images.githubusercontent.com/8326331/102901215-5b45ea80-443b-11eb-9943-a2556e492090.png)
+
 ## Edit your site with GitHub
 
 1. [[Find the item you want to edit | Basic Editing]]
