@@ -474,12 +474,12 @@ Contains important site-wide settings and variables.
 ```markdown
 # site-wide variables
 title: Your Lab Website
-email: jane.smith@gmail.com
-google: Jane Smith # Google Scholar
-github: fakelab
-twitter: faketwitterhandle # without the @
-instagram: fakeinstagramhandle # without the @
-youtube: fakeyoutubechannel # without the @
+email: jane.smith@your-lab.com
+google: Jane Smith # name to search on Google Scholar
+github: your-lab
+twitter: YourLabHandle # without the @
+instagram: YourLabHandle # without the @
+youtube: YourLabChannel
 
 # base directory where site is hosted
 baseurl: /your-lab-website
