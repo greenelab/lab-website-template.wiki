@@ -1,4 +1,4 @@
-You probably wont need to use these components, as they're automatically used in the [[standard components | Components]] that you'll more commonly be using.
+You probably won't need to use these components, as they're automatically used in the [[standard components | Components]] that you'll more commonly be using.
 
 ## Card
 
