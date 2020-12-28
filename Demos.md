@@ -6,7 +6,7 @@ Here are demos of some sites made with the template.
   <tr>
     <td align="center">
       <a href="https://greenelab.github.io/lab-website-template/">
-        <img src="https://raw.githubusercontent.com/greenelab/lab-website-template/main/icons/share-thumbnail.jpg?raw=true" height="100px" /><br>
+        <img src="https://raw.githubusercontent.com/greenelab/lab-website-template/main/favicons/share-thumbnail.jpg?raw=true" height="100px" /><br>
         Lab Website Template
       </a><br>
       (what the template comes with)
