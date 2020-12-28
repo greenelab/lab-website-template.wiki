@@ -30,6 +30,8 @@ We recommend deleting them all, then adding just `GitHub commit status → Deplo
 With these, when you open or update a PR, Netlify will post a comment with a link to the preview and its status, and also add a [check](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/about-required-status-checks)/[status](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-status-checks) for the preview.
 4. [Make a pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) to your repo, and a live preview website of the changes will be automatically built and shown in the pull request according to your notifications.
 
+Plus special steps for [[generating citations | Basic Editing#on-github]].
+
 ## Preview and test changes on your computer
 
 1. [Install Ruby](https://www.ruby-lang.org/en/documentation/installation/)
@@ -40,6 +42,8 @@ With these, when you open or update a PR, Netlify will post a comment with a lin
 6. Start the site by running `./start.sh`
 7. The site should automatically open in a browser.
    Any changes you make should automatically rebuild the site and refresh the page, except for changes to `_config.yml` which require re-running the start script.
+
+Plus special steps for [[generating citations | Basic Editing#on-your-computer]].
 
 ## Publish your site
 
