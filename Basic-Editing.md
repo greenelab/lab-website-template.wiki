@@ -258,8 +258,9 @@ See the [[paper link component | Extra Components#paper-link]].
 **`date` / `authors` / `publisher` / other**
 
 In rare cases, you may want to override information that Manubot returns for the citation.
-Any property you manually put in the input will be passed through untouched to the output.
-If you do this, use the output file as a reference for what format the template expects certain properties to be in (e.g. dates should be `YYYY-MM-DD`).
+Any field you manually put in the input will be passed through untouched to the output.
+If you do this, use the output file as a reference for what format the template expects certain fields to be in.
+Most notably, dates should be `YYYY-MM-DD`.
 
 ## Generate Citations
 
@@ -300,6 +301,8 @@ If you have [hundreds of papers](https://greenelab.com/research/), generating th
 To save time, when going through the list of papers, the script skips ones that are already in the output (that have the same `id` field).
 To clear this "cache", simply delete the output file.
 Or if you want to re-generate the citation for a particular paper, find its entry in the output file and delete it.
+
+**Note:** Even if a paper is skipped, [any field you manually put in the input](#input-papers) will still be copied over.
 
 ## Output Papers
 
