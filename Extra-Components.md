@@ -2,7 +2,7 @@ You probably won't need to use these components, as they're automatically used i
 
 ## Card
 
-A multi-size, flexible card with an image, a title link, markdown text, and extra rows for special items such as tags.
+A multi-size, flexible card with an image, a title link, text, and extra rows for special items such as tags.
 
 Notably used in the [[research list component | Components#research-list]] and the [[resource list component | Components#resource-list]].
 
@@ -51,7 +51,7 @@ How many first rows (not including the title) to truncate with an ellipsis `...`
 **`rowX`**
 
 Row to put under the card image and title.
-Can be text, markdown, or another component obtained via [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
+Can be text or another component obtained via [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
 
 ## Tags
 
