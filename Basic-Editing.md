@@ -208,6 +208,7 @@ To actually insert images into your site, see the [[figure component | Component
 [`/_data/research-input.yml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-input.yml)
 
 Where you input your papers.
+Provide an id for the paper (and some additional metadata if you want), and the template will automatically fill in the authors, publisher, date, etc. after completing the steps in the next section.
 
 ```yml
 # a paper
@@ -266,7 +267,7 @@ Most notably, dates should be `YYYY-MM-DD`.
 
 ## Generate Citations
 
-To generate citations automatically, we need to run a special Python script [`/_data/build-research.py`](https://github.com/greenelab/lab-website-template/blob/main/_data/build-research.py).
+Now that you've provided your paper id's per the previous section, we need to run a special Python script [`/_data/build-research.py`](https://github.com/greenelab/lab-website-template/blob/main/_data/build-research.py) to automatically fill in the authors, publisher, date, etc.
 The script uses [Manubot](https://manubot.org/) to generate a citation for each paper, then exports the results.
 
 #### On GitHub
