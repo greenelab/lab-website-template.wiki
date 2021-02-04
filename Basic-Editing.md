@@ -457,7 +457,7 @@ Author for the blog post.
 
 **`member-page`**
 
-Author's team member page filename.
+Author's team member page filename (without `.md`).
 
 **`tags`**
 
