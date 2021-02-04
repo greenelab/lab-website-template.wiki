@@ -22,6 +22,8 @@ The downside though is that it's harder to [update your website when this templa
 
 1. [Make a GitHub account](https://github.com/join)
 2. [Make a fork of this repo under you account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo).
+3. [Rename your fork repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository#:~:text=On%20GitHub%2C%20navigate%20to%20the,Click%20Rename.)
+  We recommend naming your repository something like `your-lab-website` to avoid confusion with the template itself.
 
 This approach makes it easier to [update your website when this template gets updated](#update-your-site-when-this-template-gets-updated) (though still requires command line usage).
 The downsides though is that it doesn't really match the intent of the tool.
