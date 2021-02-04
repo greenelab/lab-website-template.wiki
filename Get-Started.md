@@ -91,14 +91,14 @@ Then:
 
 ## Update your site when this template gets updated
 
-#### Use This Template
+### Use This Template
 
 If your repo says `generated from greenelab/lab-website-template`.
 
 See [this post](https://stackoverflow.com/questions/56577184/github-pull-changes-from-a-template-repository) about pulling upstream changes from a template repository.
 **Requires manually resolving merge conflicts**.
 
-#### Fork
+### Fork
 
 If your repo says `forked from greenelab/lab-website-template`.
 
