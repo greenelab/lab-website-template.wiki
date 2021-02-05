@@ -18,6 +18,7 @@ Navigating to `yoursite.com/awards`, for example, would actually take you to `yo
 
 ```markdown
 ---
+# front matter
 title: Awards
 description: Description unique to this page
 background: images/different-bg-for-this-page.jpg
