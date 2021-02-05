@@ -281,7 +281,7 @@ Here's how to have GitHub run the script for you so you can conveniently preview
 5. GitHub should automatically run the Python script
 6. Citations should be automatically generated and exported to `/_data/research-output.yml`
 7. GitHub should automatically commit the output file onto your pull request
-8. The [[research list component | Components#research-list]] will now (in [pull request previews](#previewing-and-testing-changes-on-the-github-website) and when you merge the pull request) show the updated list of papers
+8. The [[research list component | Components#research-list]] will now (in [[pull request previews | Get-Started#on-github-1]] and when you merge the pull request) show the updated list of papers
 
 † When possible, make pull requests from branches on your main website repo rather than from forks of it.
 GitHub Actions still has certain [quirks](https://github.com/stefanzweifel/git-auto-commit-action/issues/117) and [limitations](https://github.com/stefanzweifel/git-auto-commit-action#using-the-action-in-forks-from-public-repositories) with forks, so theses processes will be more reliable with branches.
