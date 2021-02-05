@@ -1,8 +1,8 @@
-## Start a copy of this template
+## Start your copy
 
 There are two ways to start your own copy of this template, each with pros and cons:
 
-### Use This Template
+#### Use This Template
 
 <img src="https://user-images.githubusercontent.com/8326331/106949308-c4877180-66fa-11eb-9300-9468cb8a6aaa.png" height="30px" alt="Use this template"/>
 
@@ -16,7 +16,7 @@ Your website uses it as a starting point, but otherwise makes a clean break.
 You get a clean commit history, without [the development history of this template](https://github.com/greenelab/lab-website-template/commits/main), which you don't need.
 The downside though is that it's harder to [update your website when this template gets updated](#update-your-site-when-this-template-gets-updated).
 
-### Fork
+#### Fork
 
 <img src="https://user-images.githubusercontent.com/8326331/106949309-c4877180-66fa-11eb-86fd-d0a2741e49d0.png" height="30px" alt="Fork"/>
 
@@ -29,12 +29,16 @@ This approach makes it easier to [update your website when this template gets up
 The downsides though is that it doesn't really match the intent of the tool.
 It allows actions that aren't needed, like being able to push changes to the template itself, and it includes [the development history of this template](https://github.com/greenelab/lab-website-template/commits/main), which you don't need.
 
-## Edit your site with GitHub
+## Edit your site
+
+#### On GitHub
 
 1. [[Find the item you want to edit | Basic Editing]]
 2. [Edit the item through the GitHub website interface](https://docs.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository)
 
-## Edit your site on your computer
+This approach is easy and convenient, but it also only lets you make changes to your live site directly (i.e. the `main` branch).
+
+#### On your computer
 
 1. [[Find the item you want to edit | Basic Editing]]
 2. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
@@ -42,7 +46,14 @@ It allows actions that aren't needed, like being able to push changes to the tem
 4. Edit the item on your computer with your favorite [text editor](https://code.visualstudio.com/)
 5. [Commit the changes with Git](https://docs.github.com/en/github/managing-files-in-a-repository/managing-files-using-the-command-line)
 
-## Preview and test changes on GitHub
+This approach allows you to make changes directly to your live site (i.e. the `main` branch), or make draft/suggested changes (i.e. [pull requests](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests)) before going live.
+
+## Preview and test changes
+
+If you want to see your changes before they get published to your live site, you can follow these approaches.
+If you like to live on the edge and don't care about this, you can skip to the next section [publishing your site](#publish-your-site).
+
+#### On GitHub
 
 1. [Make a Netlify account](https://app.netlify.com/signup) for your organization
 2. [Hook up Netlify to your repo](https://docs.netlify.com/configure-builds/get-started/#basic-build-settings)
@@ -54,7 +65,7 @@ With these, when you open or update a PR, Netlify will post a comment with a lin
 
 Plus special steps for [[generating citations | Basic Editing#on-github]].
 
-## Preview and test changes on your computer
+#### On your computer
 
 1. [Install Ruby](https://www.ruby-lang.org/en/documentation/installation/)
 2. [Install RubyGems](https://rubygems.org/pages/download)
@@ -93,16 +104,16 @@ Then:
 
 ## Update your site when this template gets updated
 
-### Use This Template
+#### Use This Template
 
-If your repo says `generated from greenelab/lab-website-template`.
+(If your repo says `generated from greenelab/lab-website-template`)
 
 See [this post](https://stackoverflow.com/questions/56577184/github-pull-changes-from-a-template-repository) about pulling upstream changes from a template repository.
 **Requires manually resolving merge conflicts**.
 
-### Fork
+#### Fork
 
-If your repo says `forked from greenelab/lab-website-template`.
+(If your repo says `forked from greenelab/lab-website-template`)
 
 See [this article](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) about syncing a fork.
 Allows you to automatically merge upstream changes.
