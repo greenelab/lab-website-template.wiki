@@ -13,7 +13,7 @@ Here are demos of some sites made with the template.
     </td>
     <td align="center">
       <a href="https://greenelab.com/">
-        <img src="https://greenelab.com/icons/share-thumbnail.jpg" height="100px" /><br>
+        <img src="https://greenelab.com/favicons/share-thumbnail.jpg" height="100px" /><br>
         GreeneLab.com
       </a>
     </td>
