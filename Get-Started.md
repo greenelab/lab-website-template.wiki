@@ -95,7 +95,7 @@ Having a custom domain, like `greenelab.com`, is good for your brand and a profe
     1. Purchase a domain name from a reputable service, such as Google Domains, Namecheap, etc.
     2. Point your domain name provider to GitHub Pages using an `A` record.
        It's slightly different for each company, so they should have their own instructions on how to do this.
-    3. Set the custom domain field in the settings of the repo.
+    3. Set the custom domain field in the settings of repo repo.
 2. In the [[config file | Basic Editing#config-file]], set `baseurl` to `""` to make the template assume that the root of your site is at `your-new-domain.com/` instead of, for example, `your-lab.github.io/your-lab-website`.
 
 ## Update your site when this template gets updated
