@@ -55,9 +55,11 @@ _Special Note:_
 
 You can also put SVGs you wish to inline in this folder.
 Inlining an SVG means putting its source code directly into the page, instead of linking to an external file using an [<img> tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img).
-This allows you to style an SVG (things like fill color, stroke width, etc) from outside of it, in a separate CSS file.
+This allows you to style an SVG (things like fill color, stroke width, etc) from outside of it.
 This way you can use the same image in multiple different contexts without duplicating it.
 For example, you can have a single logo file, and color it white when on a dark background, and color it black when on a light background.
+Try using [`currentColor`](https://www.digitalocean.com/community/tutorials/css-currentcolor) in your SVG to have it always match the color of text it appears next to.
+Or if you're more advanced, you can style your SVG with separate CSS where needed.
 
 ## Plugins
 
