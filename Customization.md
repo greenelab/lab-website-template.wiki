@@ -77,7 +77,7 @@ These plugins have some configuration options, but edit with care.
 ## Collection Folders
 
 Any sub-folder prefixed with a `_` will become a [collection](https://jekyllrb.com/docs/collections/).
-You only need to make your own if you need a collection of content other than the ones already included in the template (`/_members` and `/_posts`).
+You only need to make your own if you need a collection of items other than the ones already included in the template (`/_members` and `/_posts`).
 
 ## Whitespace Quirks
 
