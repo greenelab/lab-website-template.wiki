@@ -84,7 +84,7 @@ Plus special steps for [[generating citations | Basic Editing#on-your-computer]]
 2. [Turn on GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) in the settings of your repo
 3. Your site should be live within a minute or two
 4. Go where GitHub shows you that your site is published.
-   If you haven't set up a custom domain, it should be at `https://your-lab.github.io/your-lab-website/` by default.
+   If you haven't set up a custom domain, it should be at e.g. `https://your-lab.github.io/your-lab-website/` by default.
 
 ## Hook up a custom domain
 
