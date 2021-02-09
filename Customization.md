@@ -51,6 +51,12 @@ Reusable, small snippets of HTML that can take parameters.
 This is where the code for [[components | Components]] are, if you need to edit them.
 See the [[components | Components]] page for which ones you are meant to use or edit.
 
+Basic syntax:
+
+```
+{% include file-name.html parameter="value" %}
+```
+
 _Special Note:_
 
 You can also put SVGs you wish to inline in this folder.
