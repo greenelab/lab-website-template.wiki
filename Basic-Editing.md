@@ -496,17 +496,3 @@ Default description that will show under search engine results for any page.
 **`defaults` → `background`**
 
 Default background image for each page, used in the header and footer.
-
-## Start Script
-
-[`start.sh`](https://github.com/greenelab/lab-website-template/blob/main/_config.yaml)
-
-A convenient script to start and open the site on your computer.
-From the folder where you cloned your website repo, run `./start.sh`.
-
-## Build Script
-
-[`build.sh`](https://github.com/greenelab/lab-website-template/blob/main/_config.yaml)
-
-A script to run if you are [generating automatic citations on your computer](#on-your-computer).
-From the folder where you cloned your website repo, run `./build.sh`.
