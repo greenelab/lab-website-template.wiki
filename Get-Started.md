@@ -113,3 +113,46 @@ See [this post](https://stackoverflow.com/questions/56577184/github-pull-changes
 
 See [this article](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) about syncing a fork.
 Allows you to automatically merge upstream changes.
+
+## Automatic Citations
+
+To automatically generate citations for your research papers, we need to run a special Python script [`/_data/build-research.py`](https://github.com/greenelab/lab-website-template/blob/main/_data/build-research.py) to automatically fill in the authors, publisher, date, etc.
+The script uses [Manubot](https://manubot.org/) to generate a citation for each paper, then exports the results.
+
+#### On GitHub
+
+Here's how to have GitHub run the script for you so you can conveniently preview and test changes to your papers on the GitHub website.
+
+1. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your main website repo
+2. If making changes from a fork† of your main website repo, [enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the fork as well
+3. Add or change the desired papers in `/_data/research-input.yaml`
+4. [Make a pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)† with the changes 
+5. GitHub should automatically run the Python script
+6. Citations should be automatically generated and exported to `/_data/research-output.yaml`
+7. GitHub should automatically commit the output file onto your pull request
+8. The [[research list component | Components#research-list]] will now (in [[pull request previews | Get Started#on-github-1]] and when you merge the pull request) show the updated list of papers
+
+† When possible, make pull requests from branches on your main website repo rather than from forks of it.
+GitHub Actions still has certain [quirks](https://github.com/stefanzweifel/git-auto-commit-action/issues/117) and [limitations](https://github.com/stefanzweifel/git-auto-commit-action#using-the-action-in-forks-from-public-repositories) with forks, so theses processes will be more reliable with branches.
+
+#### On your computer
+
+Here's how to run the script manually so you can preview and test changes to your papers on your computer.
+
+1. [Install Python](https://www.python.org/downloads/)
+2. [Install pip](https://pip.pypa.io/en/stable/installing/)
+3. [Install Manubot](https://github.com/manubot/manubot#installation)
+4. Add or change the desired papers in `/_data/research-input.yaml`
+5. Run `./build.sh`, which will run the Python script
+6. Citations should be automatically generated and output to `/_data/research-output.yaml`
+7. The [[research list component | Components#research-list]] will now show the updated list of papers
+
+#### Citation Cache
+
+If you have [hundreds of papers](https://greenelab.com/research/), generating the citations for all of them can take a while.
+To save time, when going through the list of papers, the script skips ones that are already in the output (that have the same `id` field).
+To clear this "cache", simply delete the output file.
+Or if you want to re-generate the citation for a particular paper, find its entry in the output file and delete it.
+
+**Note:** Even if a paper is skipped, [[any field you manually put in the input | Basic Editing#input-papers]] will still be copied over.
+
