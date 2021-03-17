@@ -1,6 +1,6 @@
 The tasks/files you'll most commonly be doing/using.
 
-## Generic Folders
+## Folders
 
 Any sub-folder you create in your repo will create a sub-folder in the resulting site.
 For example, if you create a folder named `/awards` and put a [file named `index.md`](#index-files) in it, you'll have a page at `yoursite.com/awards`.
