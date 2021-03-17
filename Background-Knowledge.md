@@ -3,9 +3,9 @@ If you don't know what any of these things are, this template might not be for y
 That said, the template tries to make things as simple as possible, and if you're willing to learn, you should still be able to use it fairly easily.
 
 - A **repository** (or _repo_ for short) is a place to store code for a project
-- **[Git](https://try.github.io/)** is a way of tracking changes to code in repos through a [command line](https://en.wikipedia.org/wiki/Command-line_interface).
+- **[Git](https://try.github.io/)** is a way of tracking and making changes to code in repos through a [command line](https://en.wikipedia.org/wiki/Command-line_interface).
 - **[GitHub](https://github.com/)** is an online place to store, view, track, share, and collaborate on code in repos.
-  You can make simple changes to your code on the GitHub website itself, but for most changes you'll need to use [Git](https://git-scm.com/).
+  You can make simple changes to your code on the GitHub website itself, but for other changes you'll need to use [Git](https://git-scm.com/).
 - **[GitHub Pages](https://pages.github.com/)** (or _gh-pages_ for short) is a service built-in to GitHub that can host a website for you, for free.
   No need to buy monthly hosting from GoDaddy!
   Put the source code for your website in a repo, turn on GitHub Pages, and the site will go live.
