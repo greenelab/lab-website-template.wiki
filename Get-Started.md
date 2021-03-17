@@ -21,7 +21,7 @@ The downside though is that it's harder to [update your website when this templa
 <img src="https://user-images.githubusercontent.com/8326331/106949309-c4877180-66fa-11eb-86fd-d0a2741e49d0.png" height="30px" alt="Fork"/>
 
 1. [Make a GitHub account](https://github.com/join)
-2. [Make a fork of this repo under you account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo)
+2. [Make a fork of this repo under your account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo)
 3. [Rename your fork repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository#:~:text=On%20GitHub%2C%20navigate%20to%20the,Click%20Rename.).
   Please name your repository something like `your-lab-website` to avoid confusion with the template itself.
 
