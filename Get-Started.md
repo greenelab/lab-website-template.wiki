@@ -31,7 +31,7 @@ To set this up, follow these one-time steps:
     - `GitHub pull request comment → Deploy Preview succeeded`
     - `GitHub pull request comment → Deploy Preview failed`  
 
-Now, when you open or update a pull request with any of [the workflows below](#edit-your-site), Netlify will post a comment with a link to the preview and add a [check](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/about-required-status-checks)/[status](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-status-checks) for the pull request.
+Now, when you open or update a pull request on GitHub with any of [the workflows below](#edit-your-site), Netlify will post a comment on it with a link to the preview and a pull request [check](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/about-required-status-checks)/[status](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-status-checks).
 
 ## Edit your site
 
