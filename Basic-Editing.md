@@ -1,5 +1,7 @@
 The tasks/files you'll most commonly be doing/using.
 
+Unless noted otherwise, all parameters are optional and have graceful fallbacks.
+
 ## Folders
 
 Any sub-folder you create in your repo will create a sub-folder in the resulting site.
