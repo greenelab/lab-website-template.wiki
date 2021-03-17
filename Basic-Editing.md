@@ -270,6 +270,13 @@ Any field you manually put in the input will be passed through untouched to the 
 If you do this, use the output file as a reference for what format the template expects certain fields to be in.
 Most notably, dates should be `YYYY-MM-DD`.
 
+#### Citation Cache
+
+If you have [hundreds of papers](https://greenelab.com/research/), generating the citations for all of them can take a while.
+To save time, when going through the list of papers, the template skips ones that are already in the output (that have the same `id` field).
+To clear this "cache", simply delete the output file.
+Or if you want to re-generate the citation for a particular paper, find its entry in the output file and delete it.
+
 ## Resources
 
 [`/_data/resources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/resources.yaml)
