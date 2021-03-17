@@ -295,7 +295,7 @@ Only necessary if sorting by `role` (as in the example above) isn't sufficient.
 
 ## Blog List
 
-All of your blog posts in  [[_posts | Basic Editing#blog-posts]], sorted from newest to oldest, and grouped into [[ sections | Basic Editing#section-break] by year.
+All of your blog posts in  [[_posts | Basic Editing#blog-posts]], sorted from newest to oldest, and grouped into [[ sections | Basic Editing#section-break]] by year.
 
 ```markdown
 {% include blog-list.html %}
