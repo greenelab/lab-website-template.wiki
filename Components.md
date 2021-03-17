@@ -218,6 +218,7 @@ Appears in the `Showing X of N papers` text underneath the component.
 ## Research List
 
 All of your papers in [[research.yaml | Basic Editing#research]] with automatically generated citations, sorted from newest to oldest, and grouped into `### Heading 3`'s by year.
+Actually reads the data from the file [`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml), automatically generated from [`/_data/research.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research.yml).
 
 Uses the [[card component | Extra Components#card]] (small).
 
