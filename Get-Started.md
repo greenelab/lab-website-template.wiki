@@ -7,7 +7,7 @@ To start a **fresh copy** of the template as a starting point for your website:
    Name your repository something like `your-lab-website` to avoid confusion with the template itself.
    Leave `Include all branches` unchecked.
 
-**Alternatively**, if you want to more easily [update your template version](#update-the-template) and you're okay with having the [the development of this template](https://github.com/greenelab/lab-website-template/commits/main) in your commit history:
+**Alternatively**, if you want to more easily [update your template version](#update-the-template) and you're okay with having the [the development of this template](https://github.com/greenelab/lab-website-template/commits/main) in your [commit history](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History):
 
 1. [Make a GitHub account](https://github.com/join)
 2. [Make a fork of this repo under your account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) with the <img src="https://user-images.githubusercontent.com/8326331/106949309-c4877180-66fa-11eb-86fd-d0a2741e49d0.png" height="20px" alt="Fork"/> button
@@ -15,6 +15,9 @@ To start a **fresh copy** of the template as a starting point for your website:
   Name your repository something like `your-lab-website` to avoid confusion with the template itself.
 
 ## Edit your site
+
+First, [[find the item you need to edit to make the changes you want | Basic Editing]].
+Then, follow one of the following workflows that suits you the best.
 
 #### On GitHub
 
