@@ -18,7 +18,7 @@ To start a **fresh copy** of the template as a starting point for your website:
 
 ## Set up previews
 
-When you or someone on your team wants to make changes to your website, you'll likely want a convenient way review and preview the changes before publishing them.
+When you or someone on your team wants to make changes to your website, you'll likely want a convenient way 👁️ preview and ✏️ review the changes before publishing them.
 To set this up, follow these one-time steps:
 
 1. [Make a Netlify account](https://app.netlify.com/signup) for your organization
