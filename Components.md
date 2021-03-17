@@ -217,7 +217,7 @@ Appears in the `Showing X of N papers` text underneath the component.
 
 ## Research List
 
-All of your papers in [[research-output.yaml | Basic Editing#output-papers]], sorted from newest to oldest, and grouped into `### Heading 3`'s by year.
+All of your papers in [[research.yaml | Basic Editing#research]] with automatically generated citations, sorted from newest to oldest, and grouped into `### Heading 3`'s by year.
 
 Uses the [[card component | Extra Components#card]] (small).
 
