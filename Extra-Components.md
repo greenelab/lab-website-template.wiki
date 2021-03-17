@@ -55,7 +55,7 @@ Can be text or another component obtained via [Liquid's capture function](https:
 
 ## Tags
 
-A list of tags in "chips" (colored pill shapes).
+A list of tags as "chips" (colored pill shapes).
 
 Notably used in the [[research list component | Components#research-list]], the [[resource list component | Components#resource-list]], the [[blog list component | Components#blog-list]], and the [[blog post layout | Customization#layouts]].
 
