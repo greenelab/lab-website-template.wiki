@@ -250,7 +250,7 @@ What size of [[card component | Extra Components#card]] to use.
 
 ## Team List
 
-All of your team members in [[_members | Basic Editing#team-members]], in order, and filtered by `role` or `group`.
+All of your team members in [[/_members | Basic Editing#team-members]], in order, and filtered by `role` or `group`.
 
 Uses the [[portrait component | Extra Components#portrait]]
 
@@ -296,7 +296,7 @@ Only necessary if sorting by `role` (as in the example above) isn't sufficient.
 
 ## Blog List
 
-All of your blog posts in  [[_posts | Basic Editing#blog-posts]], sorted from newest to oldest, and grouped into [[ sections | Basic Editing#section-break]] by year.
+All of your blog posts in  [[/_posts | Basic Editing#blog-posts]], sorted from newest to oldest, and grouped into [[ sections | Basic Editing#section-break]] by year.
 
 ```markdown
 {% include blog-list.html %}
