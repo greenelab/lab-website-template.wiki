@@ -101,7 +101,7 @@ If you add your own, make sure to also change [`/_layouts/member.html`](https://
 
 Url, email, or social media handle to link to.
 Automatically prepended with the appropriate url based on `type`, e.g. `link="some_twitter_handle"` links to `https://twitter.com/some_twitter_handle`.
-Defaults to the [[site-wide variables | Basic Editing#config-file]].
+Defaults to the [[config file social media site-wide variables | Basic Editing#config-file]].
 
 ## Paper Link
 
