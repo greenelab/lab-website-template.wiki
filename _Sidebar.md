@@ -12,7 +12,7 @@
 <details>
 <summary><a href="https://github.com/greenelab/lab-website-template/wiki/Basic-Editing">📝 Basic Editing</a></summary>
 
-- [📁 Generic Folders](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#generic-folders)
+- [📁 Folders](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#folders)
 - [📝 Index Files](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#index-files)
 - [🗚 Basic Formatting](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#basic-formatting)
 - [🌐 Logo](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#logo)
