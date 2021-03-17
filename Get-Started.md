@@ -1,22 +1,15 @@
-## Start your copy
-
-To start a **fresh copy** of the template as a starting point for your website:
+## Set up your site
 
 1. [Make a GitHub account](https://github.com/join)
-2. [Create a new repo from this template under your account](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template) with the <img src="https://user-images.githubusercontent.com/8326331/106949308-c4877180-66fa-11eb-9300-9468cb8a6aaa.png" height="20px" alt="Use this template"/> button.
-   Name your repository something like `your-lab-website` to avoid confusion with the template itself.
-   Leave `Include all branches` unchecked.
-3. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo
+2. Start your copy of this template in one of two ways:
+    1. [Create a new repo from this template under your account](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template) with the <img src="https://user-images.githubusercontent.com/8326331/106949308-c4877180-66fa-11eb-9300-9468cb8a6aaa.png" height="20px" alt="Use this template"/> button (leave `Include all branches` unchecked), if you want a fresh copy of the template and a clean break
+    2. [Make a fork of this repo under your account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) with the <img src="https://user-images.githubusercontent.com/8326331/106949309-c4877180-66fa-11eb-86fd-d0a2741e49d0.png" height="20px" alt="Fork"/> button, if you want to more easily [update your template version](#update-the-template) and you're okay with having the [the development of this template](https://github.com/greenelab/lab-website-template/commits/main) in your [commit history](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History)
+3. [Name](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository#:~:text=On%20GitHub%2C%20navigate%20to%20the,Click%20Rename.) your repo something like `your-lab-website` to avoid confusion with the template itself.
+4. [Enable GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) on your repo
+5. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo
+6. In the [[config file | Basic Editing#config-file]], set `baseurl` whatever you named your site repo, e.g. `/your-lab-website`, and [publish the changes](#edit-your-site)
 
-**Alternatively**, if you want to more easily [update your template version](#update-the-template) and you're okay with having the [the development of this template](https://github.com/greenelab/lab-website-template/commits/main) in your [commit history](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History):
-
-1. [Make a GitHub account](https://github.com/join)
-2. [Make a fork of this repo under your account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) with the <img src="https://user-images.githubusercontent.com/8326331/106949309-c4877180-66fa-11eb-86fd-d0a2741e49d0.png" height="20px" alt="Fork"/> button
-3. [Rename your fork repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository#:~:text=On%20GitHub%2C%20navigate%20to%20the,Click%20Rename.).
-  Name your repository something like `your-lab-website` to avoid confusion with the template itself.
-4. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your fork
-
-## Set up previews
+#### Pull request previews
 
 When you or someone on your team wants to make changes to your website, you'll likely want a convenient way 👁️ preview and ✏️ review the changes before publishing them.
 To set this up, follow these one-time steps:
@@ -36,16 +29,16 @@ Now, when you open or update a pull request on GitHub with any of [the workflows
 ## Edit your site
 
 First, [[find the items you need to edit | Basic Editing]] to make the changes you want.
-Then, choose the workflow that best suits you.
+Then, choose the workflow that best suits you:
 
-#### Simple
+#### On GitHub
 
 1. [Edit an item through the GitHub website interface](https://docs.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository)
 2. Choose _"Commit directly to the `main` branch"_ to publish your changes immediately, **OR** choose _"create a new branch and start a pull request"_ to preview your changes before merging and publishing them
 
 This workflow is the easiest and requires no installation, but only allows changing 1 file at a time and usually isn't as nice as editing in a good [text editor](https://code.visualstudio.com/) that has image previews, syntax highlighting, etc.
 
-#### Basic
+#### On your computer
 
 1. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 2. Decide how you'll be making changes:
@@ -59,14 +52,6 @@ This workflow is the easiest and requires no installation, but only allows chang
 7. If working from a branch or fork, [make a pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) to your main website repo, preview the changes, and merge when ready to publish
 
 This approach requires installing and experience with Git, but is usually easier for larger edits.
-
-## Publish your site
-
-1. In the [[config file | Basic Editing#config-file]], set `baseurl` to a `/` and whatever you named your site repo, e.g. `/your-lab-website`
-2. [Turn on GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) in the settings of your repo
-3. Your site should be live within a minute or two
-4. Go where GitHub shows you that your site is published.
-   If you haven't set up a custom domain, it should be at e.g. `https://your-lab.github.io/your-lab-website/` by default.
 
 ## Hook up a custom domain
 
@@ -88,4 +73,4 @@ If your repo says `generated from greenelab/lab-website-template`, see [this pos
 **Requires manually resolving merge conflicts**.
 
 If your repo says `forked from greenelab/lab-website-template`, see [this article](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) about syncing a fork.
-Allows you to automatically merge upstream changes.
+Allows you to automatically merge upstream changes with Git.
