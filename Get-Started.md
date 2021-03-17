@@ -1,33 +1,18 @@
 ## Start your copy
 
-There are two ways to start your own copy of this template, each with pros and cons:
-
-#### Use This Template
-
-<img src="https://user-images.githubusercontent.com/8326331/106949308-c4877180-66fa-11eb-9300-9468cb8a6aaa.png" height="30px" alt="Use this template"/>
+To start a **fresh copy** of the template as a starting point for your website:
 
 1. [Make a GitHub account](https://github.com/join)
-2. [Create a new repo under your account from this template](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template).
-   Please name your repository something like `your-lab-website` to avoid confusion with the template itself.
+2. [Create a new repo under your account from this template](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template) with the <img src="https://user-images.githubusercontent.com/8326331/106949308-c4877180-66fa-11eb-9300-9468cb8a6aaa.png" height="20px" alt="Use this template"/> button.
+   Name your repository something like `your-lab-website` to avoid confusion with the template itself.
    Leave `Include all branches` unchecked.
 
-This approach more closely matches the intent of this tool.
-Your website uses it as a starting point, but otherwise makes a clean break.
-You get a clean commit history, without [the development history of this template](https://github.com/greenelab/lab-website-template/commits/main) that you don't need.
-The downside though is that it's harder to [update your website when this template gets updated](#update-your-site-when-this-template-gets-updated).
-
-#### Fork
-
-<img src="https://user-images.githubusercontent.com/8326331/106949309-c4877180-66fa-11eb-86fd-d0a2741e49d0.png" height="30px" alt="Fork"/>
+**Alternatively**, if you want to more easily [update your template version](#update-the-template) and you're okay with having the [the development of this template](https://github.com/greenelab/lab-website-template/commits/main) in your commit history:
 
 1. [Make a GitHub account](https://github.com/join)
-2. [Make a fork of this repo under your account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo)
+2. [Make a fork of this repo under your account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) with the <img src="https://user-images.githubusercontent.com/8326331/106949309-c4877180-66fa-11eb-86fd-d0a2741e49d0.png" height="20px" alt="Fork"/> button
 3. [Rename your fork repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository#:~:text=On%20GitHub%2C%20navigate%20to%20the,Click%20Rename.).
-  Please name your repository something like `your-lab-website` to avoid confusion with the template itself.
-
-This approach makes it easier to [update your website when this template gets updated](#update-your-site-when-this-template-gets-updated) (though still requires command line usage).
-The downsides though is that it doesn't really match the intent of the tool.
-It allows actions that aren't needed, like being able to push changes to the template itself, and it includes [the development history of this template](https://github.com/greenelab/lab-website-template/commits/main) that you don't need.
+  Name your repository something like `your-lab-website` to avoid confusion with the template itself.
 
 ## Edit your site
 
@@ -98,18 +83,16 @@ Having a custom domain, like `greenelab.com`, is good for your brand and a profe
     3. Set the custom domain field in the settings of repo repo.
 2. In the [[config file | Basic Editing#config-file]], set `baseurl` to `""` to make the template assume that the root of your site is at `your-new-domain.com/` instead of, for example, `your-lab.github.io/your-lab-website`.
 
-## Update your site when this template gets updated
+## Update the template
 
-#### Use This Template
+Here's how to update your site to the latest version of the template.
 
-(If your repo says `generated from greenelab/lab-website-template`)
+If your repo says `generated from greenelab/lab-website-template`:
 
 See [this post](https://stackoverflow.com/questions/56577184/github-pull-changes-from-a-template-repository) about pulling upstream changes from a template repository.
 **Requires manually resolving merge conflicts**.
 
-#### Fork
-
-(If your repo says `forked from greenelab/lab-website-template`)
+If your repo says `forked from greenelab/lab-website-template`:
 
 See [this article](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) about syncing a fork.
 Allows you to automatically merge upstream changes.
