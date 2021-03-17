@@ -13,7 +13,7 @@ There are two ways to start your own copy of this template, each with pros and c
 
 This approach more closely matches the intent of this tool.
 Your website uses it as a starting point, but otherwise makes a clean break.
-You get a clean commit history, without [the development history of this template](https://github.com/greenelab/lab-website-template/commits/main), which you don't need.
+You get a clean commit history, without [the development history of this template](https://github.com/greenelab/lab-website-template/commits/main) that you don't need.
 The downside though is that it's harder to [update your website when this template gets updated](#update-your-site-when-this-template-gets-updated).
 
 #### Fork
@@ -27,7 +27,7 @@ The downside though is that it's harder to [update your website when this templa
 
 This approach makes it easier to [update your website when this template gets updated](#update-your-site-when-this-template-gets-updated) (though still requires command line usage).
 The downsides though is that it doesn't really match the intent of the tool.
-It allows actions that aren't needed, like being able to push changes to the template itself, and it includes [the development history of this template](https://github.com/greenelab/lab-website-template/commits/main), which you don't need.
+It allows actions that aren't needed, like being able to push changes to the template itself, and it includes [the development history of this template](https://github.com/greenelab/lab-website-template/commits/main) that you don't need.
 
 ## Edit your site
 
