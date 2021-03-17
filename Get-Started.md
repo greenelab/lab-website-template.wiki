@@ -35,7 +35,8 @@ Now, when you open or update a pull request on GitHub with any of [the workflows
 
 ## Edit your site
 
-First [[find the items you need to edit | Basic Editing]] to make the changes you want, then choose one of the following workflows that suits you best.
+First, [[find the items you need to edit | Basic Editing]] to make the changes you want.
+Then, choose the workflow that best suits you.
 
 #### Simple
 
