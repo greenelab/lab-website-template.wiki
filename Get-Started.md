@@ -41,24 +41,24 @@ Then, choose the workflow that best suits you.
 #### Simple
 
 1. [Edit an item through the GitHub website interface](https://docs.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository)
-2. Choose _Commit directly to the `main` branch_ to publish your changes immediately, **OR** choose _create a new branch and start a pull request_ to preview your changes before merging and publishing them
+2. Choose _"Commit directly to the `main` branch"_ to publish your changes immediately, **OR** choose _"create a new branch and start a pull request"_ to preview your changes before merging and publishing them
 
 This workflow is the easiest and requires no installation, but only allows changing 1 file at a time and usually isn't as nice as editing in a good [text editor](https://code.visualstudio.com/) that has image previews, syntax highlighting, etc.
 
 #### Basic
 
 1. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-2. Choose where you'll be making changes:
-    a. Make changes directly to the `main` branch of your website repo
-    b. Make changes to another branch of your website repo, e.g. `add-sarah-bio`
-    c. Make changes to a fork of your main website repo
-3. If using a fork, **[enable GitHub actions on the fork BEFORE making the pull request](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository)**
-3. [Clone](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository) the repo to your computer
-4. Edit the cloned site on your computer with your favorite [text editor](https://code.visualstudio.com/)
-5. [Commit and push the changes with Git](https://docs.github.com/en/github/managing-files-in-a-repository/managing-files-using-the-command-line)
-6. If working from a branch or fork, [make a pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) to your main website repo
+2. Decide how you'll be making changes:
+    1. Make changes directly to the `main` branch of your website repo. Publishes changes immediately.
+    2. Make changes to another branch (e.g. `add-sarah-bio`) of your website repo. Allows previewing changes before publishing.
+    3. Make changes to a fork of your website repo. Allows previewing changes before publishing.
+3. If using a fork, **[enable GitHub actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the fork BEFORE opening the pull request**
+4. [Clone](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository) the repo to your computer
+5. Edit the cloned site on your computer with your favorite [text editor](https://code.visualstudio.com/)
+6. [Commit and push the changes with Git](https://docs.github.com/en/github/managing-files-in-a-repository/managing-files-using-the-command-line)
+7. If working from a branch or fork, [make a pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) to your main website repo, preview the changes, and merge when ready to publish
 
-This approach requires installing Git and basic knowledge of it, but is usually easier for larger edits.
+This approach requires installing and experience with Git, but is usually easier for larger edits.
 
 ## Publish your site
 
@@ -84,55 +84,8 @@ Having a custom domain, like `greenelab.com`, is good for your brand and a profe
 
 Here's how to update your site to the latest version of the template.
 
-If your repo says `generated from greenelab/lab-website-template`:
-
-See [this post](https://stackoverflow.com/questions/56577184/github-pull-changes-from-a-template-repository) about pulling upstream changes from a template repository.
+If your repo says `generated from greenelab/lab-website-template`, see [this post](https://stackoverflow.com/questions/56577184/github-pull-changes-from-a-template-repository) about pulling upstream changes from a template repository.
 **Requires manually resolving merge conflicts**.
 
-If your repo says `forked from greenelab/lab-website-template`:
-
-See [this article](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) about syncing a fork.
+If your repo says `forked from greenelab/lab-website-template`, see [this article](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) about syncing a fork.
 Allows you to automatically merge upstream changes.
-
-## Automatic Citations
-
-To automatically generate citations for your research papers, we need to run a special Python script [`/_data/build-research.py`](https://github.com/greenelab/lab-website-template/blob/main/_data/build-research.py) to automatically fill in the authors, publisher, date, etc.
-The script uses [Manubot](https://manubot.org/) to generate a citation for each paper, then exports the results.
-
-#### On GitHub
-
-Here's how to have GitHub run the script for you so you can conveniently preview and test changes to your papers on the GitHub website.
-
-1. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your main website repo
-2. If making changes from a fork† of your main website repo, [enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the fork as well
-3. Add or change the desired papers in `/_data/research-input.yaml`
-4. [Make a pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)† with the changes 
-5. GitHub should automatically run the Python script
-6. Citations should be automatically generated and exported to `/_data/research-output.yaml`
-7. GitHub should automatically commit the output file onto your pull request
-8. The [[research list component | Components#research-list]] will now (in [[pull request previews | Get Started#on-github-1]] and when you merge the pull request) show the updated list of papers
-
-† When possible, make pull requests from branches on your main website repo rather than from forks of it.
-GitHub Actions still has certain [quirks](https://github.com/stefanzweifel/git-auto-commit-action/issues/117) and [limitations](https://github.com/stefanzweifel/git-auto-commit-action#using-the-action-in-forks-from-public-repositories) with forks, so theses processes will be more reliable with branches.
-
-#### On your computer
-
-Here's how to run the script manually so you can preview and test changes to your papers on your computer.
-
-1. [Install Python](https://www.python.org/downloads/)
-2. [Install pip](https://pip.pypa.io/en/stable/installing/)
-3. [Install Manubot](https://github.com/manubot/manubot#installation)
-4. Add or change the desired papers in `/_data/research-input.yaml`
-5. Run `./build.sh`, which will run the Python script
-6. Citations should be automatically generated and output to `/_data/research-output.yaml`
-7. The [[research list component | Components#research-list]] will now show the updated list of papers
-
-#### Citation Cache
-
-If you have [hundreds of papers](https://greenelab.com/research/), generating the citations for all of them can take a while.
-To save time, when going through the list of papers, the script skips ones that are already in the output (that have the same `id` field).
-To clear this "cache", simply delete the output file.
-Or if you want to re-generate the citation for a particular paper, find its entry in the output file and delete it.
-
-**Note:** Even if a paper is skipped, [[any field you manually put in the input | Basic Editing#input-papers]] will still be copied over.
-
