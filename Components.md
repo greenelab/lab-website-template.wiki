@@ -237,10 +237,10 @@ Uses the [[card component | Extra Components#card]].
 
 **`group`**
 
-List only the resources that have been assigned this group in [[resources.yaml | Basic Editing#resources]].
-This way, you can use this component multiple times in a row to put your resources in order of group, and even make different groups different sizes.
+List only the resources that have been assigned this `group` in [[resources.yaml | Basic Editing#resources]].
+This way, you can use this component multiple times in a row to put your resources in order of `group`, and even make different groups different sizes.
 
-Set to `""` to list the resources that have no assigned group.
+Set to `""` to list the resources that have no assigned `group`.
 Delete field entirely to list all resources.
 
 **`size`**
@@ -268,16 +268,16 @@ Uses the [[portrait component | Extra Components#portrait]]
 
 **`role`**
 
-List only the team members that have been assigned this role in [[_members | Basic Editing#team-members]].
+List only the team members that have been assigned this `role` in [[_members | Basic Editing#team-members]].
 
-Set to `""` to list the members that have no assigned role.
+Set to `""` to list the members that have no assigned `role`.
 Delete field entirely to list all roles.
 
 **`group`**
 
-List only the team members that have been assigned this group in [[_members | Basic Editing#team-members]].
+List only the team members that have been assigned this `group` in [[_members | Basic Editing#team-members]].
 
-Set to `""` to list the members that have no assigned group.
+Set to `""` to list the members that have no assigned `group`.
 Delete field entirely to list all groups.
 
 **`mini`**
@@ -290,7 +290,7 @@ Defaults to `false`.
 **`order`**
 
 Comma-separated list of [[team member page | Basic Editing#team-members]] filenames (without extensions) in a specific order, e.g. `i-am-important, tim-member, lois-onthe-totempole`.
-Only necessary if sorting by role (as in the example above) isn't sufficient.
+Only necessary if sorting by `role` (as in the example above) isn't sufficient.
 -->
 
 ## Blog List
