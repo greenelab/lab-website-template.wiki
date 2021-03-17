@@ -204,12 +204,13 @@ To actually insert images into your site, see the [[figure component | Component
 
 **Note**: `placeholder.svg` is a default fallback for any image that isn't specified or can't be loaded.
 
-## Input Papers
+## Research
 
-[`/_data/research-input.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-input.yaml)
+[`/_data/research.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research.yaml)
 
-Where you input your papers.
-Provide an id for the paper (and some additional metadata if you want), and the template will automatically fill in the authors, publisher, date, etc. after completing the steps in the next section.
+Where you input your papers, to be displayed by the [[research list component | Components#research-list]].
+
+Provide an id for the paper (and some additional metadata if you want), and the template will automatically fill in the authors, publisher, date, etc. using [Manubot](https://manubot.org/).
 
 ```yaml
 # a paper
@@ -240,6 +241,7 @@ Identifier string that [Manubot](https://manubot.org/) can understand and cite: 
 
 Url to a striking image for the paper.
 Use a figure from the paper, or if there are none, a journal logo or issue cover.
+[Here are some best practices for making a good thumbnail image](https://github.com/manubot/catalog#thumbnail-guidelines).
 
 **`repo`**
 
@@ -265,55 +267,6 @@ In rare cases, you may want to override information that Manubot returns for the
 Any field you manually put in the input will be passed through untouched to the output.
 If you do this, use the output file as a reference for what format the template expects certain fields to be in.
 Most notably, dates should be `YYYY-MM-DD`.
-
-## Generate Citations
-
-Now that you've provided your paper id's per the previous section, we need to run a special Python script [`/_data/build-research.py`](https://github.com/greenelab/lab-website-template/blob/main/_data/build-research.py) to automatically fill in the authors, publisher, date, etc.
-The script uses [Manubot](https://manubot.org/) to generate a citation for each paper, then exports the results.
-
-#### On GitHub
-
-Here's how to have GitHub run the script for you so you can conveniently preview and test changes to your papers on the GitHub website.
-
-1. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your main website repo
-2. If making changes from a fork† of your main website repo, [enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the fork as well
-3. Add or change the desired papers in `/_data/research-input.yaml`
-4. [Make a pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)† with the changes 
-5. GitHub should automatically run the Python script
-6. Citations should be automatically generated and exported to `/_data/research-output.yaml`
-7. GitHub should automatically commit the output file onto your pull request
-8. The [[research list component | Components#research-list]] will now (in [[pull request previews | Get Started#on-github-1]] and when you merge the pull request) show the updated list of papers
-
-† When possible, make pull requests from branches on your main website repo rather than from forks of it.
-GitHub Actions still has certain [quirks](https://github.com/stefanzweifel/git-auto-commit-action/issues/117) and [limitations](https://github.com/stefanzweifel/git-auto-commit-action#using-the-action-in-forks-from-public-repositories) with forks, so theses processes will be more reliable with branches.
-
-#### On your computer
-
-Here's how to run the script manually so you can preview and test changes to your papers on your computer.
-
-1. [Install Python](https://www.python.org/downloads/)
-2. [Install pip](https://pip.pypa.io/en/stable/installing/)
-3. [Install Manubot](https://github.com/manubot/manubot#installation)
-4. Add or change the desired papers in `/_data/research-input.yaml`
-5. Run `./build.sh`, which will run the Python script
-6. Citations should be automatically generated and output to `/_data/research-output.yaml`
-7. The [[research list component | Components#research-list]] will now show the updated list of papers
-
-#### Citation Cache
-
-If you have [hundreds of papers](https://greenelab.com/research/), generating the citations for all of them can take a while.
-To save time, when going through the list of papers, the script skips ones that are already in the output (that have the same `id` field).
-To clear this "cache", simply delete the output file.
-Or if you want to re-generate the citation for a particular paper, find its entry in the output file and delete it.
-
-**Note:** Even if a paper is skipped, [any field you manually put in the input](#input-papers) will still be copied over.
-
-## Output Papers
-
-[`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yaml)
-
-Where your fully cited papers get exported after generating citations.
-The [[research list component | Components#research-list]] will read from this file and display your papers wherever you put the component on your site.
 
 ## Resources
 
