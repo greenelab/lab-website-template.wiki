@@ -217,7 +217,7 @@ Appears in the `Showing X of N papers` text underneath the component.
 
 ## Research List
 
-All of your papers in [[research-output.yml | Basic Editing#output-papers]], sorted from newest to oldest, and grouped into `### Heading 3`'s by year.
+All of your papers in [[research-output.yaml | Basic Editing#output-papers]], sorted from newest to oldest, and grouped into `### Heading 3`'s by year.
 
 Uses the [[card component | Extra Components#card]] (small).
 
@@ -227,7 +227,7 @@ Uses the [[card component | Extra Components#card]] (small).
 
 ## Resource List
 
-All of your tools, software, datasets, etc. in [[resources.yml | Basic Editing#resources]], in order, and filtered by `type`.
+All of your tools, software, datasets, etc. in [[resources.yaml | Basic Editing#resources]], in order, and filtered by `type`.
 
 Uses the [[card component | Extra Components#card]].
 
@@ -237,7 +237,7 @@ Uses the [[card component | Extra Components#card]].
 
 **`group`**
 
-List only the resources that have been assigned this group in [[resources.yml | Basic Editing#resources]].
+List only the resources that have been assigned this group in [[resources.yaml | Basic Editing#resources]].
 This way, you can use this component multiple times in a row to put your resources in order of group, and even make different groups different sizes.
 
 Set to `""` to list the resources that have no assigned group.
