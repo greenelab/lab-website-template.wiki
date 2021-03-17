@@ -426,7 +426,7 @@ Shows up on the post page and in the [[blog list component | Components#blog-lis
 [`/favicons`](https://github.com/greenelab/lab-website-template/blob/main/favicons)
 
 A special folder for icons for when your site is bookmarked in a browser, added as an app shortcut on a phone, and shared on social media.
-_These are important!_
+**These are important for your branding!**
 Replace these images with variations of your own logo, taking care to match the size and cropping.
 They can be transparent, but make sure they can be distinguished on any background, dark or light.
 
