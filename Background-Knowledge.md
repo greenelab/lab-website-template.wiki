@@ -1,6 +1,7 @@
-Here are some very basic explanations of terminology and technologies used in this template.
-If you don't know what any of these things are, this template might not be for you.
-That said, the template tries to make things as simple as possible, and if you're willing to learn, you should still be able to use it fairly easily.
+Here are some very basic explanations of terminology and technologies used in this template to help you interpret the rest of the documentation.
+
+If all of these things look unfamiliar, this template might not be for you.
+However, the template tries to make things as simple as possible, and if you're willing to learn, you should still be able to use it.
 
 - A **repository** (or _repo_ for short) is a place to store code for a project
 - **[Git](https://try.github.io/)** is a way of tracking and making changes to code in repos through a [command line](https://en.wikipedia.org/wiki/Command-line_interface).
