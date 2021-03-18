@@ -160,40 +160,6 @@ The string of HTML content to center, most conveniently obtained via [Liquid's c
 Whether or not to add a bit of space between the items being centered.
 Defaults to `false`.
 
-## Header
-
-[`/_includes/header.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html)
-
-What displays at the top of every page.
-
-#### Logo
-
-If your logo is an SVG (highly recommended), replace the [`/_includes/logo.svg`](https://github.com/greenelab/lab-website-template/blob/main/_includes/logo.svg) file with it.
-
-If your logo is a PNG or JPG, `<!-- comment out -->` the [line referencing `logo.svg`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L10), un-comment [the line referencing `logo.png`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L11), and change the path to where you are storing your logo.
-
-A square version of your logo with tight cropping (small or no margins) will tend to look the best.
-
-If your logo already contains the title of your lab, `<!-- comment out -->` the [line referencing `{{ site.title }}`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L13).
-
-#### Nav Links
-
-To change the navigation links at the top of each page, add/remove/edit the [`nav-link` items](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L16).
-
-Be wary of different screen sizes.
-Test by resizing your browser window from full-width to very narrow.
-Adjust the `$tablet` and `$phone` cutoff points in [`/css/variables.scss`](https://github.com/greenelab/lab-website-template/blob/main/css/variables.scss) so that things in the header wrap at the right time.
-
-## Footer
-
-[`/_includes/footer.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/footer.html)
-
-What displays at the bottom of every page.
-
-Add or remove [[social link components | Extra Components#social-link]] in this file.
-
-Optionally, [un-comment the line](https://github.com/greenelab/lab-website-template/blob/main/_includes/footer.html#L11) that displays a copyright for the current year and the [[title of your lab | Basic Editing#config-file]].
-
 ## Card Search
 
 A search box to find all [[card components | Extra Components#card]] (like the ones used in the list components below) on the page that contain certain words/names.
