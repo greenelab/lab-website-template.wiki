@@ -210,7 +210,8 @@ To actually insert images into your site, see the [[figure component | Component
 
 [`/_data/research.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research.yaml)
 
-Where you input your papers, to be displayed by the [[research list component | Components#research-list]].
+Where you input your papers.
+Automatic citations are generated from this file and exported to [`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml) which the [[research list component | Components#research-list]] displays.
 
 Provide an id for the paper (and some additional metadata if you want), and the template will automatically fill in the authors, publisher, date, etc. using [Manubot](https://manubot.org/).
 
@@ -321,7 +322,7 @@ Description of the resource.
 
 GitHub repo for the resource that the [[resource list component | Components#resource-list]] will automatically fetch tags (aka "topics") from and display.
 
-## Team Members
+## Team
 
 [`/_members`](https://github.com/greenelab/lab-website-template/blob/main/_members)
 
