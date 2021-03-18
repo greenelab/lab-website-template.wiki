@@ -22,8 +22,8 @@ Navigating to `yoursite.com/awards`, for example, would actually take you to `yo
 ---
 # front matter
 title: Awards
-description: Description unique to this page
-background: images/different-bg-for-this-page.jpg
+description: Description for this page
+background: images/bg-for-this-page.jpg
 ---
 
 Some text written in Markdown for the Awards page.
@@ -190,9 +190,88 @@ This template includes [Font Awesome Free](https://fontawesome.com/), a large li
 Use the same [style](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use) of icon across your site to maintain a consistent look.
 See the [styling section](https://fontawesome.com/how-to-use/on-the-web/styling/sizing-icons) of their docs to see some of the easy ways you can modify the look of the icons.
 
-## Logo
+## Config File
 
-See the [[header component | Components#header]].
+[`_config.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_config.yaml)
+
+The main configuration for your site.
+Contains important site-wide settings and variables.
+
+```markdown
+# site settings
+title: Lab Website Template
+description: An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.
+logo: images/logo.svg
+background: images/background.jpg
+
+# site nav bar
+nav:
+  - link: research
+    tooltip: Published works
+  - link: resources
+    tooltip: Tools, datasets, and more
+  - link: team
+    tooltip: About our team
+  - link: blog
+    tooltip: Musings and miscellany
+  - link: contact
+    tooltip: Email, address, and location
+
+# site social media
+email: jane.smith@your-lab.com
+google-scholar: Jane Smith
+github: your-lab
+twitter: YourLabHandle
+instagram: YourLabHandle
+youtube: YourLabChannel
+rss: feed.xml
+
+# base directory where site is hosted
+baseurl: /lab-website-template
+
+# other stuff to ignore
+...
+```
+
+**`title`**
+
+Title of your site.
+Appears in various spots in the template, but most notably, in the name of the tab and the [[header component | Components#header]].
+
+**`description`**
+
+Default description that will show under search engine results for any page.
+
+**`logo`**
+
+Logo image for the site, in `.svg`, `.png`, or `.jpg` format.
+We strongly recommend you use `.svg`.
+A square version of your logo without text and with tight cropping (small or no margins) will look the best.
+
+If your logo already contains the title of your lab, `<!-- comment out -->` [this line in `/_includes/header.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L12).
+
+**`background`**
+
+Default background image for each page, used in the header and footer.
+
+**`nav`**
+
+Links to show in the header of every page.
+
+`link`: The page/folder to link to and the link text
+`tooltip`: Some text to show when hovering over the link
+
+**`email` / `google-scholar` / `github` / etc.**
+
+Site social media links to show in the footer of every page, without `@`'s or other prefixes.
+
+**`baseurl`**
+
+Tells Jekyll what directory your site is being hosted from, e.g. `some-domain.com/` vs `some-domain.com/some-folder`.
+This affects how links between different pages on your site work and how testing the site on your computer works.
+
+To start, you should set this to whatever you named your repo, because by default your site [[will be published | Get Started#publish-your-site]] at a url like `https://your-lab.github.io/your-lab-website/`.
+If you're [[hooking up a custom domain | Get Started#hook-up-a-custom-domain]] or otherwise hosting your site from the root directory, set this to `""`.
 
 ## Images
 
@@ -444,65 +523,3 @@ They can be transparent, but make sure they can be distinguished on any backgrou
 What's included in this template is a simplified subset that should work fine on all modern browsers.
 
 **Note:** [`/_includes/favicons.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/favicons.html) and [`/favicons/site.webmanifest`](https://github.com/greenelab/lab-website-template/blob/main/favicons/site.webmanifest) assume this folder is called `/favicons`.
-
-## Config File
-
-[`_config.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_config.yaml)
-
-The main Jekyll configuration for your site.
-Contains important site-wide settings and variables.
-
-Changes to this file require re-running the [start script](#start-script).
-
-Much of what is in this file is more appropriately documented on [https://jekyllrb.com/docs/configuration/](https://jekyllrb.com/docs/configuration/), but here are the more common fields you might want to edit.
-
-```markdown
-# site-wide variables
-title: Your Lab Website
-email: jane.smith@your-lab.com
-google: Jane Smith # name to search on Google Scholar
-github: your-lab
-twitter: YourLabHandle # without the @
-instagram: YourLabHandle # without the @
-youtube: YourLabChannel
-
-# base directory where site is hosted
-baseurl: /your-lab-website
-
-# default front matter parameters for markdown files
-defaults:
-  - scope:
-      path: ""
-    values:
-      description: A description of your site.
-      background: images/test-tube.jpg
-      layout: default
-
-# other stuff to ignore
-...
-```
-
-**`title`**
-
-Title of your site.
-Appears in various spots in the template, but most notably, in the name of the tab and the [[header component | Components#header]].
-
-**`email` / `google` / `github` / etc.**
-
-Default social media links, notably used in the [[social link component | Extra Components#social-link]] and the [[footer component | Components#footer]].
-
-**`baseurl`**
-
-Tells Jekyll what directory your site is being hosted from, e.g. `some-domain.com/` vs `some-domain.com/some-folder`.
-This affects how links between different pages on your site work and how testing the site on your computer works.
-
-To start, you should set this to whatever you named your repo, because by default your site [[will be published | Get Started#publish-your-site]] at a url like `https://your-lab.github.io/your-lab-website/`.
-If you're [[hooking up a custom domain | Get Started#hook-up-a-custom-domain]] or otherwise hosting your site from the root directory, set this to `""`.
-
-**`defaults` → `description`**
-
-Default description that will show under search engine results for any page.
-
-**`defaults` → `background`**
-
-Default background image for each page, used in the header and footer.
