@@ -15,16 +15,13 @@
 - [📁 Folders](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#folders)
 - [📝 Index Files](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#index-files)
 - [🗚 Basic Formatting](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#basic-formatting)
-- [🌐 Logo](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#logo)
+- [⚙️ Config File](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#config-file)
 - [🖼️ Images](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#images)
 - [📜 Research](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#research)
 - [🧰 Resources](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#resources)
 - [👥 Team Members](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#team-members)
 - [🖊️ Blog Posts](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#blog-posts)
 - [🎭 Favicons](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#favicons)
-- [⚙️ Config File](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#config-file)
-- [💻 Start Script](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#start-script)
-- [💻 Build Script](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#build-script)
 
 </details>
 
@@ -50,8 +47,6 @@
 - [📰 Feature](https://github.com/greenelab/lab-website-template/wiki/Components#feature)
 - [🔗 Big Link](https://github.com/greenelab/lab-website-template/wiki/Components#big-link)
 - [💠 Centerer](https://github.com/greenelab/lab-website-template/wiki/Components#centerer)
-- [🎩 Header](https://github.com/greenelab/lab-website-template/wiki/Components#header)
-- [🦶 Footer](https://github.com/greenelab/lab-website-template/wiki/Components#footer)
 - [🔍 Card Search](https://github.com/greenelab/lab-website-template/wiki/Components#card-search)
 - [🔬 Research List](https://github.com/greenelab/lab-website-template/wiki/Components#research-list)
 - [🧰 Resource List](https://github.com/greenelab/lab-website-template/wiki/Components#resource-list)
