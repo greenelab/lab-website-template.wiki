@@ -459,7 +459,7 @@ This field is a list of variations of the team member's name to search for that 
 **`website` / `email` / `twitter` / etc.**
 
 Social media links/handles for the team member, without `@` or any other prefix.
-See the [[social link component | Extra Components#social-link]].
+See the [[social link component | Extra Components#social-link]] for supported platforms.
 
 ## Blog Posts
 
