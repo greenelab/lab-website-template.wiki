@@ -278,6 +278,8 @@ To save time, when going through the list of papers, the template skips ones tha
 To clear this "cache", simply delete the output file.
 Or if you want to re-generate the citation for a particular paper, find its entry in the output file and delete it.
 
+**Note:** Even if a paper is skipped, any field you manually put in the input will still be copied over.
+
 ## Resources
 
 [`/_data/resources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/resources.yaml)
