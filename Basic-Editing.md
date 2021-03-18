@@ -210,10 +210,10 @@ To actually insert images into your site, see the [[figure component | Component
 
 [`/_data/research.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research.yaml)
 
-Where you input your papers.
-Automatic citations are generated from this file and exported to [`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml) which the [[research list component | Components#research-list]] displays.
+Where you input your papers for automatic citation.
 
-Provide an id for the paper (and some additional metadata if you want), and the template will automatically fill in the authors, publisher, date, etc. using [Manubot](https://manubot.org/).
+Provide an id for the paper (and some additional metadata if you want), and the template will fill in the authors, publisher, date, etc. using [Manubot](https://manubot.org/).
+Those details get saved to [`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml) which the [[research list component | Components#research-list]] displays
 
 ```yaml
 # a paper
@@ -268,13 +268,13 @@ See the [[paper link component | Extra Components#paper-link]].
 
 In rare cases, you may want to override information that Manubot returns for the citation.
 Any field you manually put in the input will be passed through untouched to the output.
-If you do this, use the output file as a reference for what format the template expects certain fields to be in.
+If you do this, use [`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml) as a reference for what format the template expects certain fields to be in.
 Most notably, dates should be `YYYY-MM-DD`.
 
 #### Citation Cache
 
 If you have [hundreds of papers](https://greenelab.com/research/), generating the citations for all of them can take a while.
-To save time, when going through the list of papers, the template skips ones that are already in the output (that have the same `id` field).
+To save time, when going through the list of papers, the template skips ones that are already in [`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml) (that have the same `id` field).
 To clear this "cache", simply delete the output file.
 Or if you want to re-generate the citation for a particular paper, find its entry in the output file and delete it.
 
