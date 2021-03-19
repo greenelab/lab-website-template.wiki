@@ -17,7 +17,7 @@
 - [🗚 Basic Formatting](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#basic-formatting)
 - [⚙️ Config File](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#config-file)
 - [🖼️ Images](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#images)
-- [📜 Research](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#research)
+- [📜 Research Papers](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#research)
 - [🧰 Resources](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#resources)
 - [👥 Team Members](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#team-members)
 - [🖊️ Blog Posts](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#blog-posts)
@@ -35,7 +35,7 @@
 - [🔌 Plugins](https://github.com/greenelab/lab-website-template/wiki/Customization#plugins)
 - [📁 Collection Folders](https://github.com/greenelab/lab-website-template/wiki/Customization#collection-folders)
 - [⬜ Whitespace Quirks](https://github.com/greenelab/lab-website-template/wiki/Customization#whitespace-quirks)
-- [⚙️ Under the Hood](https://github.com/greenelab/lab-website-template/wiki/Customization#under-the-hodo)
+- [⚙️ Under the hood](https://github.com/greenelab/lab-website-template/wiki/Customization#under-the-hodo)
 
 </details>
 
