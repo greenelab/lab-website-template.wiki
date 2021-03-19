@@ -9,7 +9,7 @@
 5. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo to allow automatic citations
 6. In the [[config file | Basic Editing#config-file]], set `baseurl` whatever you named your site repo, e.g. `/your-lab-website`, and [publish the changes](#edit-your-site)
 
-#### Pull request previews
+#### Previewing changes
 
 When you or someone on your team wants to make changes to your website, you'll likely want a convenient way to 👁️ preview and ✏️ review the changes before publishing them.
 To set this up, follow these one-time steps:
