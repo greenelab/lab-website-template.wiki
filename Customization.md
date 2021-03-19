@@ -39,7 +39,8 @@ Team member pages and blog post pages have their own layouts in `member.html` an
 [`/css`](https://github.com/greenelab/lab-website-template/tree/main/css)
 
 Sass files that determine how the site and [[components | Components]] look.
-Notably, see [`/css/variables.scss`](https://github.com/greenelab/lab-website-template/blob/main/css/variables.scss) to change things like site-wide colors and fonts.
+
+See [`/css/theme.scss`](https://github.com/greenelab/lab-website-template/blob/main/css/variables.scss) to customize the "theme" of the site, like the colors and fonts.
 
 If you need to add your own custom styles, make a new `.scss` file here and add it to the list in [`/_includes/styles.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/styles.html).
 
