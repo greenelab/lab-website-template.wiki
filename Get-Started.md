@@ -15,7 +15,7 @@ When you or someone on your team wants to make changes to your website, you'll l
 To set this up, follow these one-time steps:
 
 1. [Make a Netlify account](https://app.netlify.com/signup) for your organization
-2. [Hook up Netlify to your repo](https://docs.netlify.com/configure-builds/get-started/#basic-build-settings)
+2. [Hook up Netlify to your website repo](https://www.netlify.com/blog/2016/09/29/a-step-by-step-guide-deploying-on-netlify/)
 3. [Set the deploy notifications you want](https://docs.netlify.com/site-deploys/notifications/).
   A bunch are enabled by default.
   We recommend deleting them all, then adding just:
