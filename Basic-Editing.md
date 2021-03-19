@@ -10,7 +10,7 @@ For example, if you create a folder named `/awards` and put a [file named `index
 The pages built into this template – `/blog`, `/contact`, `/research`, `/resources`, `/team` – are just a side effect of this behavior.
 If you want to change what pages are on your site, simply create/delete these folders, and update the [[header component | Components#header]].
 
-## Index Files
+## Index files
 
 "Index" is a web naming convention for referring to the "main" page of a particular folder.
 The `index.md` file in the root of the repo is the landing/home page for your site.
@@ -190,7 +190,7 @@ This template includes [Font Awesome Free](https://fontawesome.com/), a large li
 Use the same [style](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use) of icon across your site to maintain a consistent look.
 See the [styling section](https://fontawesome.com/how-to-use/on-the-web/styling/sizing-icons) of their docs to see some of the easy ways you can modify the look of the icons.
 
-## Config File
+## Config file
 
 [`_config.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_config.yaml)
 
@@ -350,7 +350,7 @@ Any field you manually put in the input will be passed through untouched to the 
 If you do this, use [`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml) as a reference for what format the template expects certain fields to be in.
 Most notably, dates should be `YYYY-MM-DD`.
 
-#### Citation Cache
+#### Citation cache
 
 If you have [hundreds of papers](https://greenelab.com/research/), generating the citations for all of them can take a while.
 To save time, when going through the list of papers, the template skips ones that are already in [`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml) (that have the same `id` field).
@@ -403,7 +403,7 @@ Description of the resource.
 
 GitHub repo for the resource that the [[resource list component | Components#resource-list]] will automatically fetch tags (aka "topics") from and display.
 
-## Team
+## Team members
 
 [`/_members`](https://github.com/greenelab/lab-website-template/blob/main/_members)
 
@@ -461,7 +461,7 @@ This field is a list of variations of the team member's name to search for that 
 Social media links/handles for the team member, without `@` or any other prefix.
 See the [[social link component | Extra Components#social-link]] for supported platforms.
 
-## Blog Posts
+## Blog posts
 
 [`/_posts`](https://github.com/greenelab/lab-website-template/blob/main/_posts)
 
