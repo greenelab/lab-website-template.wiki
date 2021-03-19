@@ -45,9 +45,9 @@ This workflow is the easiest and requires no installation, but only allows chang
 
 1. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 2. Decide how you'll be making changes:
-    1. Make changes directly to the `main` branch of your website repo. Publishes changes immediately.
-    2. Make changes to another branch (e.g. `add-sarah-bio`) of your website repo. Allows previewing changes before publishing.
-    3. Make changes to a fork of your website repo. Allows previewing changes before publishing.
+    1. Make changes directly to the `main` branch of your website repo (_publishes changes immediately_).
+    2. Make changes to another branch (e.g. `add-sarah-bio`) of your website repo (_allows previewing changes before publishing_)
+    3. Make changes to a fork of your website repo (_allows previewing changes before publishing_)
 3. If using a fork, **[enable GitHub actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the fork BEFORE opening the pull request** to allow automatic citations
 4. [Clone](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository) the repo to your computer
 5. Edit the cloned site on your computer with your favorite [text editor](https://code.visualstudio.com/)
