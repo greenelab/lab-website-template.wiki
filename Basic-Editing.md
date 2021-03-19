@@ -285,7 +285,7 @@ To actually insert images into your site, see the [[figure component | Component
 
 **Note**: `placeholder.svg` is a default fallback for any image that isn't specified or can't be loaded.
 
-## Research
+## Research papers
 
 [`/_data/research.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research.yaml)
 
