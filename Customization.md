@@ -24,6 +24,17 @@ Usually for these, you just create an account the paste the code snippet they gi
 
 Others just give you a plugin and the tools you need to run your own server, giving you greater privacy and security, but requiring more work to set up.
 
+## Theme
+
+[`/css`](https://github.com/greenelab/lab-website-template/tree/main/css)
+
+Sass style files that determine how the site and [[components | Components]] look.
+
+[`/css/theme.scss`](https://github.com/greenelab/lab-website-template/blob/main/css/variables.scss) has a small convenient list of site-wide "theme" variables.
+Particularly, you should **change your site's accent color and fonts** to differentiate it from other sites built with the template.
+
+If you need to add your own custom styles, make a new `.scss` file here and add it to the list in [`/_includes/styles.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/styles.html).
+
 ## Layouts
 
 [`/_layouts`](https://github.com/greenelab/lab-website-template/tree/main/_layouts)
@@ -33,16 +44,6 @@ The HTML templates that all pages are built upon.
 `default.html` is the default layout for all pages, and should never really be edited.
 
 Team member pages and blog post pages have their own layouts in `member.html` and `post.html`, which inherit from `default.html`, and can be edited to add/remove/rearrange sections.
-
-## Styles
-
-[`/css`](https://github.com/greenelab/lab-website-template/tree/main/css)
-
-Sass files that determine how the site and [[components | Components]] look.
-
-[`/css/theme.scss`](https://github.com/greenelab/lab-website-template/blob/main/css/variables.scss) has a small convenient list of site-wide "theme" variables that you can edit to customize things like colors and fonts.
-
-If you need to add your own custom styles, make a new `.scss` file here and add it to the list in [`/_includes/styles.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/styles.html).
 
 ## Includes
 
