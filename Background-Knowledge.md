@@ -34,4 +34,4 @@ However, the template tries to make things as simple as possible, and if you're 
 - **[Ruby](https://www.ruby-lang.org/en/)** is a general-purpose programming language.
   You don't need to know Ruby to use this template, but you'll encounter a few [Ruby-related files](https://www.rubyguides.com/2018/09/ruby-gems-gemfiles-bundler/) in the template, because Jekyll is written in Ruby.
 - **[Python](https://www.python.org/)** is a general-purpose programming language.
-  You don't need to know Python to use this template, unless you want to understand or modify the behavior of [the automatic citations](#automatic-citations).
+  You don't need to know Python to use this template, unless you want to understand or modify the behavior of the automatic citations.
