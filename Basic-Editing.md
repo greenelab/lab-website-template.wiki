@@ -8,7 +8,7 @@ Any sub-folder you create in your repo will create a sub-folder in the resulting
 For example, if you create a folder named `/awards` and put a [file named `index.md`](#index-files) in it, you'll have a page at `yoursite.com/awards`.
 
 The pages built into this template – `/blog`, `/contact`, `/research`, `/resources`, `/team` – are just a side effect of this behavior.
-If you want to change what pages are on your site, simply create/delete these folders, and update the [[header component | Components#header]].
+If you want to change what pages are on your site, simply create/delete these folders.
 
 ## Index files
 
@@ -236,7 +236,8 @@ baseurl: /lab-website-template
 **`title`**
 
 Title of your site.
-Appears in various spots in the template, but most notably, in the name of the tab and the [[header component | Components#header]].
+Appears in various spots in the template, but most notably, in the name of the tab and the header.
+If your title is longer/wider than "Lab Website Template", make sure to check [these lines in the header styles](https://github.com/greenelab/lab-website-template/blob/main/css/header.scss#L66).
 
 **`description`**
 
@@ -256,10 +257,12 @@ Default background image for each page, used in the header and footer.
 
 **`nav`**
 
-Links to show in the header of every page.
+Navigation links to show in the header of every page.
 
 `link`: The page/folder to link to and the link text  
 `tooltip`: Some text to show when hovering over the link
+
+If your nav bar ends up being longer/wider than default one, make sure to check [these lines in the header styles](https://github.com/greenelab/lab-website-template/blob/main/css/header.scss#L66).
 
 **`email` / `google-scholar` / `github` / etc.**
 
