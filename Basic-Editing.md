@@ -258,7 +258,7 @@ Default background image for each page, used in the header and footer.
 
 Links to show in the header of every page.
 
-`link`: The page/folder to link to and the link text
+`link`: The page/folder to link to and the link text  
 `tooltip`: Some text to show when hovering over the link
 
 **`email` / `google-scholar` / `github` / etc.**
