@@ -29,8 +29,8 @@
 <summary><a href="https://github.com/greenelab/lab-website-template/wiki/Customization">⚙️ Customization</a></summary>
 
 - [💬 Blog Post Comments](https://github.com/greenelab/lab-website-template/wiki/Customization#blog-post-comments)
+- [🎨 Theme](https://github.com/greenelab/lab-website-template/wiki/Customization#theme)
 - [🎞️ Layouts](https://github.com/greenelab/lab-website-template/wiki/Customization#layouts)
-- [🎨 Styles](https://github.com/greenelab/lab-website-template/wiki/Customization#styles)
 - [🧱 Includes](https://github.com/greenelab/lab-website-template/wiki/Customization#includes)
 - [🔌 Plugins](https://github.com/greenelab/lab-website-template/wiki/Customization#plugins)
 - [📁 Collection Folders](https://github.com/greenelab/lab-website-template/wiki/Customization#collection-folders)
