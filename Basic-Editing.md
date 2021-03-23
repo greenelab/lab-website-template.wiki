@@ -62,6 +62,16 @@ _italic text_
 ~~strike-through text~~
 ```
 
+#### Line breaks
+
+```html
+<br>
+<br>
+Text with extra blank lines above and below
+<br>
+<br>
+```
+
 #### Comments
 
 ```markdown
