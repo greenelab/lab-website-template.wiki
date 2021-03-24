@@ -6,8 +6,6 @@ Unless noted otherwise, all parameters are optional and have graceful fallbacks.
 
 A multi-size, flexible card with an image, a title link, text, and extra rows for special items such as tags.
 
-Notably used in the [[research list component | Components#research-list]] and the [[resource list component | Components#resource-list]].
-
 ```markdown
 {% capture other_component %}
 {% include some-other-component.html %}
@@ -59,8 +57,6 @@ Can be text or another component obtained via [Liquid's capture function](https:
 
 A list of tags as "chips" (colored pill shapes).
 
-Notably used in the [[research list component | Components#research-list]], the [[resource list component | Components#resource-list]], the [[blog list component | Components#blog-list]], and the [[blog post layout | Customization#layouts]].
-
 ```markdown
 {%
   include tags.html
@@ -81,8 +77,6 @@ GitHub repo to automatically fetch tags (aka "topics") from and display.
 ## Social Link
 
 A social link icon.
-
-Notably used in the [[footer component| Components#footer]] and [[member page layout | Customization#layouts]].
 
 ```markdown
 {% include social-link.html type="email" link="specific-email@email.com" %}
@@ -107,8 +101,6 @@ Defaults to the [[config file social media site-wide variables | Basic Editing#c
 ## Paper Link
 
 A supplementary link to show for a paper, with icon and text.
-
-Notably used in the [[research list component | Components#research-list]].
 
 ```markdown
 {%
@@ -138,8 +130,6 @@ Defaults to the url that [[Manubot | Basic Editing#generate-citations]] returns 
 
 A team member role, with icon and text.
 
-Notably used in the [[portrait component| Extra Components#portrait]] and [[member page layout | Customization#layouts]].
-
 ```markdown
 {%
   include role.html
@@ -162,8 +152,6 @@ Defaults to `false`.
 ## Portrait
 
 A portrait for a team member, with image, link, name, and role.
-
-Notably used in the [[team list component | Components#team-list]].
 
 ```markdown
 {%
