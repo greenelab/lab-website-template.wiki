@@ -15,15 +15,6 @@
 
 [🧱 Components](https://github.com/greenelab/lab-website-template/wiki/Components)
 
-<summary><a href="https://github.com/greenelab/lab-website-template/wiki/Extra-Components">🧱 Extra Components</a></summary>
-
-- [🃏 Card](https://github.com/greenelab/lab-website-template/wiki/Extra-Components#card)
-- [🏷️ Tags](https://github.com/greenelab/lab-website-template/wiki/Extra-Components#tags)
-- [📱 Social Link](https://github.com/greenelab/lab-website-template/wiki/Extra-Components#social-link)
-- [📜 Paper Link](https://github.com/greenelab/lab-website-template/wiki/Extra-Components#paper-link)
-- [🎓 Role](https://github.com/greenelab/lab-website-template/wiki/Extra-Components#role)
-- [🖼️ Portrait](https://github.com/greenelab/lab-website-template/wiki/Extra-Components#portrait)
-
-</details>
+[🧱 Extra Components](https://github.com/greenelab/lab-website-template/wiki/Extra-Components)
 
 [❓ Support](https://github.com/greenelab/lab-website-template/wiki/Support)
