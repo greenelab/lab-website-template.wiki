@@ -333,14 +333,14 @@ Uses the [[portrait component | Extra Components#portrait]]
 
 **`role`**
 
-List only the team members that have been assigned this `role` in [[_members | Basic Editing#team-members]].
+List only the team members that have been assigned this `role` in [[/_members | Basic Editing#team-members]].
 
 Set to `""` to list the members that have no assigned `role`.
 Delete field entirely to list all roles.
 
 **`group`**
 
-List only the team members that have been assigned this `group` in [[_members | Basic Editing#team-members]].
+List only the team members that have been assigned this `group` in [[/_members | Basic Editing#team-members]].
 
 Set to `""` to list the members that have no assigned `group`.
 Delete field entirely to list all groups.
@@ -360,7 +360,7 @@ Only necessary if sorting by `role` (as in the example above) isn't sufficient.
 
 ## Blog List
 
-All of your blog posts in  [[/_posts | Basic Editing#blog-posts]], sorted from newest to oldest, and grouped into [[ sections | Basic Editing#section-break]] by year.
+All of your blog posts in  [[/_posts | Basic Editing#blog-posts]], sorted from newest to oldest, and grouped into [sections](#section) by year.
 
 ```markdown
 {% include blog-list.html %}
