@@ -20,7 +20,7 @@ It's beyond the purview of this template to build in solution for this, but luck
 Research the options [carefully](https://replyable.com/2017/03/disqus-is-your-data-worth-trading-for-convenience).
 
 Some are full services that take care of the plugin and server for you.
-Usually for these, you just create an account the paste the code snippet they give you anywhere you want a comment section to appear, e.g. at the bottom of `/_layouts/post.html`.
+Usually for these, you just create an account the paste the code snippet they give you anywhere you want a comment section to appear, e.g. at the bottom of [`/_layouts/post.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/post.html).
 
 Others just give you a plugin and the tools you need to run your own server, giving you greater privacy and security, but requiring more work to set up.
 
@@ -28,10 +28,9 @@ Others just give you a plugin and the tools you need to run your own server, giv
 
 [`/css`](https://github.com/greenelab/lab-website-template/tree/main/css)
 
-Sass style files that determine how the site and [[components | Components]] look.
+[Style files](https://sass-lang.com/) that determine how the site and [[components | Components]] look.
 
-[`/css/theme.scss`](https://github.com/greenelab/lab-website-template/blob/main/css/variables.scss) has a small convenient list of site-wide "theme" variables.
-Particularly, you should **change your site's accent color and fonts** to differentiate it from other sites built with the template.
+[`/css/theme.scss`](https://github.com/greenelab/lab-website-template/blob/main/css/variables.scss) has a few overarching "theme" variables/settings you can change to make your site look a bit different from other sites made with the template.
 
 If you need to add your own custom styles, make a new `.scss` file here and add it to the list in [`/_includes/styles.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/styles.html).
 
@@ -56,18 +55,8 @@ See the [[components | Components]] page for which ones you are meant to use or 
 Basic syntax:
 
 ```
-{% include file-name.html parameter="value" %}
+{% include some-component.html parameter="value" %}
 ```
-
-_Special Note:_
-
-You can also put SVGs you wish to inline in this folder.
-Inlining an SVG means putting its source code directly into the page, instead of linking to it as a separate file using an [`<img>` tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img).
-This allows you to style an SVG (things like fill color, stroke width, etc) from outside of it.
-This way you can use the same image in multiple different contexts without duplicating it.
-For example, you can have a single logo file, and color it white when on a dark background, and color it black when on a light background.
-Try using [`currentColor`](https://www.digitalocean.com/community/tutorials/css-currentcolor) in your SVG to have it always match the color of text it appears next to.
-Or if you're more advanced, you can style your SVG with separate CSS where needed.
 
 ## Plugins
 
@@ -89,18 +78,37 @@ Liquid has [special syntax to trim whitespace](https://shopify.github.io/liquid/
 Sometimes this matters, like when you have expressions on separate lines that might evaluate to blank, leading markdown to insert blank paragraphs, messing up layout.
 We recommend only adding the trim syntax when you observe unwanted whitespace/paragraphs in your resulting site.
 
+Also, Markdown sometimes does not parse HTML correctly when tags of [inline HTML elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Inline_elements) (like `<span>` or `<a>`) are on more than one line.
+
+Avoid doing:
+
+```html
+<a
+  href="https://some-site.com/"
+  data-tooltip="Some Site"
+>
+  Some Site
+</a>
+```
+
+and prefer this instead:
+
+```html
+<a href="https://some-site.com/" data-tooltip="Some Site">
+  Some Site
+</a>
+```
+
 ## Under the Hood
 
 Files and folders used internally by Jekyll or other tools in the setup.
 You probably won't ever need to edit these.
 
-- `404.md` - A fallback page for when a user goes to a page that doesn't exist on your site.
-- `.gitignore` - Files to not be tracked/included in your site's repo.
-- `/.github` - Files related to GitHub Actions that help [[build the research page | Basic Editing#generate-citations]].
+- `404.md` - A fallback page for when a user goes to a page that doesn't exist on your site
+- `.gitignore` - Files to not be tracked/included in your site's repo
 - `/_site` - The "compiled" output of the entire Jekyll site.
   Changes to it will get overwritten every time the site is rebuilt.
-  This folder is also what GitHub reads to make the GitHub Pages site.
-- `/.jekyll-cache` - Cache so that Jekyll can build and re-build the site quickly.
-- `debug.log` - Jekyll outputs this log when something goes wrong compiling the site.
+  This folder is the actual content that GitHub Pages publishes as your live site.
+- `/.github` - Files related to GitHub, including ones that execute automatic citations
 - `Gemfile` and `Gemfile.lock` - Files that specify the package dependencies of the project.
   Similar to `package.json` and `package-lock.json` in `npm`.
