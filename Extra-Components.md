@@ -1,6 +1,13 @@
 You probably won't need to use these components, as they're automatically used in the [[standard components | Components]] that you'll more commonly be using.
 
-Unless noted otherwise, all parameters are optional and have graceful fallbacks.
+## Table of Contents
+
+- [🃏 Card](#card)
+- [🏷️ Tags](#tags)
+- [📱 Social Link](#social-link)
+- [📜 Paper Link](#paper-link)
+- [🎓 Role](#role)
+- [🖼️ Portrait](#portrait)
 
 ## Card
 
