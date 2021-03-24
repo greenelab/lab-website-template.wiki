@@ -111,4 +111,4 @@ You probably won't ever need to edit these.
   This folder is the actual content that GitHub Pages publishes as your live site.
 - `/.github` - Files related to GitHub, including ones that execute automatic citations
 - `Gemfile` and `Gemfile.lock` - Files that specify the package dependencies of the project.
-  Similar to `package.json` and `package-lock.json` in `npm`.
+  Similar to `package.json` and `package-lock.json` in [npm](https://docs.npmjs.com/cli/v7/configuring-npm/package-json).
