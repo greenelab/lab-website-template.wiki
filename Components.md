@@ -6,6 +6,90 @@ Unless noted otherwise, all parameters are optional and have graceful fallbacks.
 
 [🧪 Component Demos 🧪](https://greenelab.github.io/lab-website-template/)
 
+## Section
+
+Each page's main content should be split up into sections.
+The sections span the entire width of the page, and have alternating white and light-gray backgrounds by default.
+
+Sections are written a bit differently than the other components.
+
+#### Break
+
+Putting `<!-- section break -->` in your markdown ends the previous section and starts a new one.
+
+```html
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+<!-- section break -->
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+```
+
+We recommend putting a section break before every `# Heading 1` and `## Heading 2` to visually break up your content and make it more readable.
+
+#### Dark
+
+Putting `<!-- section dark -->` in your markdown makes the current section have a dark background color, instead of the default light background.
+All of your text content in the section will switch from dark to light to stay readable.
+
+```html
+Previous section of content with default light background
+
+<!-- section break -->
+
+<!-- section dark -->
+
+New section of content that stands out with dark background
+```
+
+#### Background
+
+Putting `<!-- section background images/some-bg-image.jpg -->` in your markdown will put a background image under the current section (blended in with the solid background color to ensure there is enough contrast for text to be readable).
+
+The image is [scaled to cover](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) the size of the section.
+
+```html
+Plain boring section...
+
+<!-- section break -->
+
+<!-- section background images/explosion.jpg -->
+
+Exciting section with explosion image as its background!
+```
+
+#### Full
+
+Putting `<!-- section full -->` in your markdown makes the current section's content take up the full width of the page.
+This is useful if you have a very detailed [figure](#figure) you want to show, or in combination with the [banner component](#banner).
+
+```html
+Some previous section content
+
+<!-- section break -->
+
+<!-- section full -->
+
+{% include banner.html image="images/banner.jpg" %}
+```
+
+## Banner
+
+A basic, full-width image.
+If used in combination with `<!-- section full -->`, it spans the entire width of the page.
+
+Similar to using `<!-- section background -->`, except that the image isn't altered to maintain contrast for text readability, because no content is put on top of this component.
+Also, with `<!-- section background -->`, you may not see the full image.
+With this, you will always see the full image, in the original aspect ratio.
+
+```markdown
+{% include banner.html image="images/banner.jpg" %}
+```
+
+**`image`**
+
+Url to an image for the banner.
+
 ## Figure
 
 An image, a caption, and a link.
