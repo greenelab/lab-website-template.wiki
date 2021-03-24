@@ -27,7 +27,7 @@ However, the template tries to make things as simple as possible, and if you're 
   For example, you could provide Jekyll with a simple list of items, then use Liquid to sort them and [automatically](https://shopify.github.io/liquid/tags/iteration/) put each one in their own formatted table row.
   You can almost think of Liquid as (a much more limited) JavaScript for Jekyll, except that it still results in a static file at the end.
 
-And here are some "nice-to-know" things:
+And here are some nice-to-know things:
 
 - **[Sass](https://sass-lang.com/)** (a superset of [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)) is how you get a web page to look the way you want.
   You can set [positions, margins, colors, fonts, etc.](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference#Keyword_index), and apply them to certain elements (tables, images, etc.) in the HTML with [selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors).
