@@ -2,16 +2,16 @@ The tasks/files you'll most commonly be doing/using.
 
 ## Table of contents
 
-- [📁 Folders](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#folders)
-- [📝 Index Files](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#index-files)
-- [🗚 Basic Formatting](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#basic-formatting)
-- [⚙️ Config File](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#config-file)
-- [🖼️ Images](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#images)
-- [📜 Research Papers](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#research-papers)
-- [🧰 Resources](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#resources)
-- [👥 Team Members](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#team-members)
-- [🖊️ Blog Posts](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#blog-posts)
-- [🎭 Favicons](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#favicons)
+- [📁 Folders](#folders)
+- [📝 Index Files](#index-files)
+- [🗚 Basic Formatting](#basic-formatting)
+- [⚙️ Config File](#config-file)
+- [🖼️ Images](#images)
+- [📜 Research Papers](#research-papers)
+- [🧰 Resources](#resources)
+- [👥 Team Members](#team-members)
+- [🖊️ Blog Posts](#blog-posts)
+- [🎭 Favicons](#favicons)
 
 ## Folders
 
