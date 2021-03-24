@@ -83,7 +83,7 @@ Liquid has [special syntax to trim whitespace](https://shopify.github.io/liquid/
 Sometimes this matters, like when you have expressions on separate lines that might evaluate to blank, leading markdown to insert blank paragraphs, messing up layout.
 We recommend only adding the trim syntax when you observe unwanted whitespace/paragraphs in your resulting site.
 
-Also, when putting HTML in Markdown, make sure to put opening and closing tags on one line to avoid confusing the parser.
+When putting HTML in Markdown, make sure to put opening and closing tags on one line to avoid confusing the parser.
 Instead of this:
 
 ```html
