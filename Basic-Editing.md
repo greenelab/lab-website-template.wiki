@@ -12,18 +12,21 @@ If you want to change what pages are on your site, simply create/delete these fo
 
 ## Index files
 
-"Index" is a web naming convention for referring to the "main" page of a particular folder.
-The `index.md` file in the root of the repo is the landing/home page for your site.
+"Index" is a naming convention for referring to the "main" page of a particular folder.
+The `index.md` file in the root of the template is the landing/home page for your site.
 
 Likewise, an `index.md` file in a sub-folder is the main page for that sub-folder.
 Navigating to `yoursite.com/awards`, for example, would actually take you to `yoursite.com/awards/index.html`, generated from `/awards/index.md`.
+
+_Example:_
 
 ```markdown
 ---
 # front matter
 title: Awards
 description: Description for this page
-background: images/bg-for-this-page.jpg
+header: images/header-for-this-page.jpg
+footer: images/footer-for-this-page.jpg
 ---
 
 Some text written in Markdown for the Awards page.
@@ -31,17 +34,25 @@ Some text written in Markdown for the Awards page.
 
 **`title`**
 
-The title of the page to be shown in the tab name after the [site title](#config-file), like `Your Lab Website - Awards`.
+The title of the page.
+Shown in the tab name along with your [site title](#config-file), e.g. `Your Lab Website - Awards`.
 
 **`description`**
 
 Description of the page that will show under search engine results.
 Overrides the site-wide default description in the [config file](#config-file).
 
-**`background`**
+**`header`**
 
-Background image for the page, used in the header and footer.
-Overrides the site-wide default background in the [config file](#config-file).
+Background image for the header of the page.
+Overrides the site-wide default header background in the [config file](#config-file).
+Can be set to `none` to display a solid color.
+
+**`footer`**
+
+Background image for the footer of the page.
+Overrides the site-wide default footer background in the [config file](#config-file).
+Can be set to `none` to display a solid color.
 
 ## Basic formatting
 
@@ -170,25 +181,10 @@ popup.innerText = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed 
 This sentence has `inline code`, useful for making references to variables, packages, versions, etc. within a sentence.
 ```
 
-#### Section break
-
-```markdown
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-
-<!-- section break -->
-
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-```
-
-Sections are the alternating white and light-gray backgrounds that span the entire width of the page.
-We recommend putting a section break before every `# Heading 1` and `## Heading 2`.
-
 #### Icons
 
-This template includes [Font Awesome Free](https://fontawesome.com/), a large library of beautiful, clean, consistent, professionally-designed icons.
-[Find the icon you want](https://fontawesome.com/icons?d=gallery&q=icon&m=free), and paste its HTML code right into your markdown:
+This template has [Font Awesome Free](https://fontawesome.com/) built-in, a large library of beautiful, clean, consistent, professionally-designed icons.
+[Find the icon you want](https://fontawesome.com/icons?d=gallery&q=icon&m=free), and paste its HTML code right into your Markdown:
 
 ```markdown
 <i class="fas fa-flask"></i>
@@ -199,6 +195,7 @@ This template includes [Font Awesome Free](https://fontawesome.com/), a large li
 
 Use the same [style](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use) of icon across your site to maintain a consistent look.
 See the [styling section](https://fontawesome.com/how-to-use/on-the-web/styling/sizing-icons) of their docs to see some of the easy ways you can modify the look of the icons.
+Several of the [[Components | Components]] use these icons.
 
 ## Config file
 
@@ -207,12 +204,15 @@ See the [styling section](https://fontawesome.com/how-to-use/on-the-web/styling/
 The main configuration for your site.
 Contains important site-wide settings and variables.
 
+_Example:_
+
 ```markdown
 # site settings
 title: Lab Website Template
 description: An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.
 logo: images/logo.svg
-background: images/background.jpg
+header: images/header.jpg
+footer: images/footer.jpg
 
 # site nav bar
 nav:
@@ -247,6 +247,7 @@ baseurl: /lab-website-template
 
 Title of your site.
 Appears in various spots in the template, but most notably, in the name of the tab and the header.
+
 If your title is longer/wider than "Lab Website Template", make sure to check [these lines in the header styles](https://github.com/greenelab/lab-website-template/blob/main/css/header.scss#L66).
 
 **`description`**
@@ -261,9 +262,13 @@ A square version of your logo without text and with tight cropping (small or no 
 
 If your logo already contains the title of your lab, `<!-- comment out -->` [this line in `/_includes/header.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L12).
 
-**`background`**
+**`header`**
 
-Default background image for each page, used in the header and footer.
+Default background image for the header on each page.
+
+**`footer`**
+
+Default background image for the footer on each page.
 
 **`nav`**
 
@@ -277,11 +282,12 @@ If your nav bar ends up being longer/wider than default one, make sure to check 
 **`email` / `google-scholar` / `github` / etc.**
 
 Social media links to show in the footer of every page, without `@` or other prefixes.
+See the [[social link component | Extra Components#social-link]].
 
 **`baseurl`**
 
 Tells Jekyll what directory your site is being hosted from, e.g. `some-domain.com/` vs `some-domain.com/some-folder`.
-This affects how links between different pages on your site work and how testing the site on your computer works.
+This is necessary for links between different pages on your site to work.
 
 To start, you should set this to whatever you named your repo, because by default your site [[will be published | Get Started#publish-your-site]] at a url like `https://your-lab.github.io/your-lab-website/`.
 If you're [[hooking up a custom domain | Get Started#hook-up-a-custom-domain]] or otherwise hosting your site from the root directory, set this to `""`.
@@ -294,7 +300,7 @@ A default folder to hold all your site's images.
 You can organize and place your images however you want though.
 For example, you could put photos of your team in `/team/photos/` and just refer to them like `team/photos/anna-sun.jpg`.
 
-To actually insert images into your site, see the [[figure component | Components#figure]] and the [[gallery component | Components#gallery]].
+To actually insert images into your site, use components like the [[figure component | Components#figure]] or the [[gallery component | Components#gallery]].
 
 **Note**: `placeholder.svg` is a default fallback for any image that isn't specified or can't be loaded.
 
@@ -306,6 +312,8 @@ Where you input your papers for automatic citation.
 
 Provide an id for the paper (and some additional metadata if you want), and the template will fill in the authors, publisher, date, etc. using [Manubot](https://manubot.org/).
 Those details get saved to [`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml) which the [[research list component | Components#research-list]] displays.
+
+_Example:_
 
 ```yaml
 # a paper
@@ -329,8 +337,11 @@ Those details get saved to [`/_data/research-output.yaml`](https://github.com/gr
 
 **`id`**
 
-Identifier string that [Manubot](https://manubot.org/) can understand and cite: an identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc.), then a `:`, then the id of the paper.
-[See here](https://github.com/manubot/manubot/blob/main/manubot/cite/handlers.py#L126) for a full list of identifier types that Manubot supports.
+Identifier that [Manubot](https://manubot.org/) can understand and cite:
+
+An identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc.), then a `:`, then the id of the paper.
+
+[See here](https://github.com/manubot/manubot/blob/main/manubot/cite/handlers.py) for a full list of identifier types that Manubot supports.
 
 **`image`**
 
@@ -350,7 +361,7 @@ Tags should generally be key topics/themes representing the paper.
 
 **`extra-links`**
 
-List of additional links for the paper, aside from the one Manubot returns for the citation, that the [[research list component | Components#research-list]] will display.
+List of additional links for the paper, aside from the one Manubot generates for the citation, that the [[research list component | Components#research-list]] will display.
 
 **`type` / `text` / `link`**
 
@@ -358,7 +369,7 @@ See the [[paper link component | Extra Components#paper-link]].
 
 **`date` / `authors` / `publisher` / other**
 
-In rare cases, you may want to override information that Manubot returns for the citation.
+In rare cases, you may want to override information that Manubot generates for the citation.
 Any field you manually put in the input will be passed through untouched to the output.
 If you do this, use [`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml) as a reference for what format the template expects certain fields to be in.
 Most notably, dates should be `YYYY-MM-DD`.
@@ -376,7 +387,10 @@ Or if you want to re-generate the citation for a particular paper, find its entr
 
 [`/_data/resources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/resources.yaml)
 
-Where you input your tools, software, datasets, etc. to be displayed by the [[resource list component | Components#resource-list]].
+Where you input your tools, software, datasets, etc.
+Displayed by the [[resource list component | Components#resource-list]].
+
+_Example:_
 
 ```yaml
 # a resource
@@ -421,10 +435,12 @@ GitHub repo for the resource that the [[resource list component | Components#res
 [`/_members`](https://github.com/greenelab/lab-website-template/blob/main/_members)
 
 Where your team member bios go.
+Displayed by the [[team list component | Components#team-list]].
+
 Each file will automatically generate its own page according to its filename.
 For example, a file with the name `tim-member.md` will generate a page at `yoursite.com/members/tim-member`.
 
-The meta-data in each member file also determines what gets displayed in the [[team list component | Components#team-list]].
+_Example:_
 
 ```markdown
 ---
@@ -432,7 +448,7 @@ title: Tim Member
 image: images/team/some-image.jpg
 role: programmer
 group: current
-search:
+variations:
   - T Member
   - T. Member
   - Timothy Member
@@ -444,7 +460,7 @@ twitter: tims_twitter
 
 A bio for Tim, written in Markdown.
 A descriptions of his academic studies, his recent accomplishments, his goals for the future, his likes/dislikes, etc.
-Aim for one or two paragraphs.
+One or two paragraphs is probably best.
 ```
 
 **`title`**
@@ -453,7 +469,7 @@ Name to show on the team member's page.
 
 **`image`**
 
-Url to a profile image for the team member's page.
+Url to a portrait photo of the team member.
 
 **`role`**
 
@@ -464,33 +480,34 @@ See the [[role component | Extra Components#role]].
 
 Arbitrary group (e.g. "new", "alumni", etc.) that the [[team list component | Components#team-list]] can filter by.
 
-**`search`**
+**`variations`**
 
-Team member pages have a link at the bottom that goes to the "research" page and [[searches | Components#card-search]] for any papers with the team member's name.
+Team member pages have a link at the bottom that goes to the "Research" page and [[searches | Components#card-search]] for any papers with the team member's name.
 This field is a list of variations of the team member's name to search for that might be cited in papers.
 
 **`website` / `email` / `twitter` / etc.**
 
 Social media links/handles for the team member, without `@` or any other prefix.
-See the [[social link component | Extra Components#social-link]] for supported platforms.
+See the [[social link component | Extra Components#social-link]].
 
 ## Blog posts
 
 [`/_posts`](https://github.com/greenelab/lab-website-template/blob/main/_posts)
 
 Where your blog posts go.
-Each file will automatically generate its own page according to its filename.
+Displayed by the [[blog list component | Components#blog-list]].
 
+Each file will automatically generate its own page according to its filename.
 Name your post files in the format `YYYY-MM-DD-your-post-title.md`.
 For example, a file with the name `2020-04-26-intro-to-deep-learning` will generate a page at `yoursite.com/2020/04/26/intro-to-deep-learning`.
 
-The meta-data in each post file also determines what gets displayed in the [[blog list component | Components#blog-list]].
+_Example:_
 
 ```markdown
 ---
 title: An ordinary day in the life of me
 author: Tim Member
-member-page: tim-member
+member: tim-member
 tags:
   - biology
   - big data
@@ -513,9 +530,9 @@ Title for the blog post.
 
 Author for the blog post.
 
-**`member-page`**
+**`member`**
 
-Author's team member page filename (without `.md`).
+Filename of the author's team member page (without `.md`).
 
 **`tags`**
 
@@ -532,7 +549,7 @@ A special folder for icons for when your site is bookmarked in a browser, added 
 Replace these images with variations of your own logo, taking care to match the size and cropping.
 They can be transparent, but make sure they can be distinguished on any background, dark or light.
 
-[realfavicongenerator.net](https://realfavicongenerator.net/) can help you generate all the necessary icon variations, but it goes overboard with its support for unused legacy browsers like Internet Explorer.
+[realfavicongenerator.net](https://realfavicongenerator.net/) can help you generate all the necessary icon variations, but it goes overboard with its support for unused legacy browsers like Internet Explorer. 
 What's included in this template is a simplified subset that should work fine on all modern browsers.
 
 **Note:** [`/_includes/favicons.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/favicons.html) and [`/favicons/site.webmanifest`](https://github.com/greenelab/lab-website-template/blob/main/favicons/site.webmanifest) assume this folder is called `/favicons`.
