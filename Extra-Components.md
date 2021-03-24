@@ -7,7 +7,7 @@ You probably won't need to use these components, as they're automatically used i
 - [📱 Social Link](#social-link)
 - [📜 Paper Link](#paper-link)
 - [🎓 Role](#role)
-- [🖼️ Portrait](#portrait)
+- [👤 Portrait](#portrait)
 
 ## Card
 
