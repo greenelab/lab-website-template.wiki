@@ -19,11 +19,6 @@ However, the template tries to make things as simple as possible, and if you're 
   It tells the browser what to show, like paragraphs of text, tables of numbers, images with captions, etc.
 - **[Markdown](https://en.wikipedia.org/wiki/Markdown)** is a easier way to write certain [basic things from HTML](https://commonmark.org/help/).
   But browsers can't display markdown directly; it has to be converted to HTML first.
-- **[Sass](https://sass-lang.com/)** (a superset of [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)) is how you get a web page to look that way you want.
-  You can set [positions, margins, colors, fonts, etc.](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference#Keyword_index), and apply them to certain elements (tables, images, etc.) in the HTML with [selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors).
-- **[JavaScript](https://developer.mozilla.org/en-US/docs/Glossary/JavaScript)** (or _js_ for short) is a programming language to make web pages more interactive.
-  HTML is static/unchanging, but JavaScript allows the page to change dynamically as the user is viewing it.
-  For example, JavaScript can be used to hide/show certain paragraphs in the HTML based on what the user types into a search box.
 - **[Jekyll](https://jekyllrb.com/)** is a tool that can automatically generate large HTML sites from much simpler markdown, and with less grunt work and code duplication, allowing you to just focus on the content.
   It does all this fancy work in a "pre-process" step, before you view the site.
   When you make a change, Jekyll compiles everything together into the final product which can then be viewed or uploaded.
@@ -31,7 +26,17 @@ However, the template tries to make things as simple as possible, and if you're 
 - **[Liquid](https://shopify.github.io/liquid/)** is a [templating language](https://en.wikipedia.org/wiki/Template_processor) built-in to Jekyll that allows you to insert repetitive chunks of content automatically and define logic for how your site is built by Jekyll.
   For example, you could provide Jekyll with a simple list of items, then use Liquid to sort them and [automatically](https://shopify.github.io/liquid/tags/iteration/) put each one in their own formatted table row.
   You can almost think of Liquid as (a much more limited) JavaScript for Jekyll, except that it still results in a static file at the end.
+
+And here are some "nice-to-know" things:
+
+- **[Sass](https://sass-lang.com/)** (a superset of [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)) is how you get a web page to look the way you want.
+  You can set [positions, margins, colors, fonts, etc.](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference#Keyword_index), and apply them to certain elements (tables, images, etc.) in the HTML with [selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors).
+  You only need to know this if you want to significantly change the way the template looks.
+- **[JavaScript](https://developer.mozilla.org/en-US/docs/Glossary/JavaScript)** (or _js_ for short) is a programming language to make web pages more interactive.
+  HTML is static/unchanging, but JavaScript allows the page to change dynamically as the user is viewing it.
+  For example, JavaScript can be used to hide/show certain paragraphs in the HTML based on what the user types into a search box.
+  You only need to know this if you want to modify the behavior of the template's interactive features.
 - **[Ruby](https://www.ruby-lang.org/en/)** is a general-purpose programming language.
   You don't need to know Ruby to use this template, but you'll encounter a few [Ruby-related files](https://www.rubyguides.com/2018/09/ruby-gems-gemfiles-bundler/) in the template, because Jekyll is written in Ruby.
 - **[Python](https://www.python.org/)** is a general-purpose programming language.
-  You don't need to know Python to use this template, unless you want to understand or modify the behavior of the automatic citations.
+  You only need to know this if you want to modify the behavior of the automatic citations.
