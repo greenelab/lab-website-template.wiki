@@ -114,7 +114,7 @@ A supplementary link to show for a paper, with icon and text.
 **`type`**
 
 Determines the icon and default text to show for the link.
-Look in [/_includes/paper-link.html](https://github.com/greenelab/lab-website-template/blob/main/_includes/paper-link.html) to see what types are included or to add your own.
+Look in [`/_includes/paper-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/paper-link.html) to see what types are included or to add your own.
 
 **`text`**
 
