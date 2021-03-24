@@ -95,7 +95,8 @@ Notably used in the [[footer component| Components#footer]] and [[member page la
 Type of the link.
 Determines the icon, tooltip text, and what is prepended to the link.
 Look in [`/_includes/social-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/social-link.html) to see what types are included or to add your own.
-If you add your own, make sure to also change [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html).
+
+If you add your own, you probably also want to update [`/_includes/footer.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/footer.html) and [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html).
 
 **`link`**
 
