@@ -8,9 +8,23 @@ The basic syntax is:
 {% include some-component.html parameter="value" %}
 ```
 
-Unless noted otherwise, all parameters are optional and have graceful fallbacks.
-
 [🧪 Component Demos 🧪](https://greenelab.github.io/lab-website-template/)
+
+## Table of Contents
+
+- [📑 Section](#section)
+- [🏁 Banner](#banner)
+- [🖼️ Figure](#figure)
+- [📷 Gallery](#gallery)
+- [📰 Feature](#feature)
+- [🔗 Big Link](#big-link)
+- [💠 Centerer](#centerer)
+- [🔍 Card Search](#card-search)
+- [🔬 Research List](#research-list)
+- [🧰 Resource List](#resource-list)
+- [👥 Team List](#team-list)
+- [🖊️ Blog List](#blog-list)
+- [▶️ Embeds](#embeds)
 
 ## Section
 
