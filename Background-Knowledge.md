@@ -32,11 +32,11 @@ And here are some nice-to-know things:
 - **[Sass](https://sass-lang.com/)** (a superset of [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)) is how you get a web page to look the way you want.
   You can set [positions, margins, colors, fonts, etc.](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference#Keyword_index), and apply them to certain elements (tables, images, etc.) in the HTML with [selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors).
   You only need to know this if you want to significantly change the way the template looks.
+- **[Python](https://www.python.org/)** is a general-purpose programming language.
+  You only need to know this if you want to modify the behavior of the automatic citations.
 - **[JavaScript](https://developer.mozilla.org/en-US/docs/Glossary/JavaScript)** (or _js_ for short) is a programming language to make web pages more interactive.
   HTML is static/unchanging, but JavaScript allows the page to change dynamically as the user is viewing it.
   For example, JavaScript can be used to hide/show certain paragraphs in the HTML based on what the user types into a search box.
   You only need to know this if you want to modify the behavior of the template's interactive features.
 - **[Ruby](https://www.ruby-lang.org/en/)** is a general-purpose programming language.
   You don't need to know Ruby to use this template, but you'll encounter a few [Ruby-related files](https://www.rubyguides.com/2018/09/ruby-gems-gemfiles-bundler/) in the template, because Jekyll is written in Ruby.
-- **[Python](https://www.python.org/)** is a general-purpose programming language.
-  You only need to know this if you want to modify the behavior of the automatic citations.
