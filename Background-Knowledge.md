@@ -22,7 +22,8 @@ However, the template tries to make things as simple as possible, and if you're 
 - **[Jekyll](https://jekyllrb.com/)** is a tool that can automatically generate large HTML sites from much simpler markdown, and with less grunt work and code duplication, allowing you to just focus on the content.
   It does all this fancy work in a "pre-process" step, before you view the site.
   When you make a change, Jekyll compiles everything together into the final product which can then be viewed or uploaded.
-  Jekyll also integrates very nicely with GitHub Pages, so almost no set up is required.
+  It also integrates very nicely with GitHub Pages, so almost no set up is required.
+  Jekyll is the main technology that makes this template possible.
 - **[Liquid](https://shopify.github.io/liquid/)** is a [templating language](https://en.wikipedia.org/wiki/Template_processor) built-in to Jekyll that allows you to insert repetitive chunks of content automatically and define logic for how your site is built by Jekyll.
   For example, you could provide Jekyll with a simple list of items, then use Liquid to sort them and [automatically](https://shopify.github.io/liquid/tags/iteration/) put each one in their own formatted table row.
   You can almost think of Liquid as (a much more limited) JavaScript for Jekyll, except that it still results in a static file at the end.
