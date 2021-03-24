@@ -4,7 +4,7 @@
 2. Start your copy of this template in one of two ways:
     1. [Create a new repo from this template under your account](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template) with the <img src="https://user-images.githubusercontent.com/8326331/106949308-c4877180-66fa-11eb-9300-9468cb8a6aaa.png" height="20px" alt="Use this template"/> button (leave `Include all branches` unchecked), if you want a fresh copy of the template and a clean break
     2. [Make a fork of this repo under your account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) with the <img src="https://user-images.githubusercontent.com/8326331/106949309-c4877180-66fa-11eb-86fd-d0a2741e49d0.png" height="20px" alt="Fork"/> button, if you want to more easily [update your template version](#update-the-template) and you're okay with having the [the development of this template](https://github.com/greenelab/lab-website-template/commits/main) in your [commit history](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History)
-3. [Name](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository#:~:text=On%20GitHub%2C%20navigate%20to%20the,Click%20Rename.) your repo something like `your-lab-website` to avoid confusion with the template itself.
+3. [Name](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository#:~:text=On%20GitHub%2C%20navigate%20to%20the,Click%20Rename.) your repo something like `your-lab-website` to avoid confusion with the template itself
 4. [Enable GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) on your repo with the default settings (`main` and `/root`) to make your site live
 5. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo to allow automatic citations
 6. In the [[config file | Basic Editing#config-file]], set `baseurl` whatever you named your site repo, e.g. `/your-lab-website`, and [publish the changes](#edit-your-site)
@@ -14,7 +14,7 @@
 When you or someone on your team wants to make changes to your website, you'll likely want a convenient way to 👁️ preview and ✏️ review the changes before publishing them.
 To set this up, follow these one-time steps:
 
-1. [Make a Netlify account](https://app.netlify.com/signup) for your organization
+1. [Make a Netlify account](https://app.netlify.com/signup)
 2. [Hook up Netlify to your website repo](https://www.netlify.com/blog/2016/09/29/a-step-by-step-guide-deploying-on-netlify/)
 3. [Set the deploy notifications you want](https://docs.netlify.com/site-deploys/notifications/).
   A bunch are enabled by default.
@@ -27,7 +27,7 @@ To set this up, follow these one-time steps:
 Now, when you open or update a pull request on GitHub with any of [the workflows below](#edit-your-site), Netlify will post a comment on it with a link to the preview.
 
 It will also put a [check](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/about-required-status-checks)/[status](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-status-checks) on the pull request that shows a big red warning if the changes cause the site to fail to compile for some reason.
-You can also use this to [prevent merging/publishing](https://docs.github.com/en/github/administering-a-repository/managing-a-branch-protection-rule) when the changes fail.
+You can use this to [prevent merging/publishing](https://docs.github.com/en/github/administering-a-repository/managing-a-branch-protection-rule) when the changes fail.
 
 ## Edit your site
 
@@ -45,7 +45,7 @@ This workflow is the easiest and requires no installation, but only allows chang
 
 1. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 2. Decide how you'll be making changes:
-    1. Make changes directly to the `main` branch of your website repo (_publishes changes immediately_).
+    1. Make changes directly to the `main` branch of your website repo (_publishes changes immediately_)
     2. Make changes to another branch (e.g. `add-sarah-bio`) of your website repo (_allows previewing changes before publishing_)
     3. Make changes to a fork of your website repo (_allows previewing changes before publishing_)
 3. If using a fork, **[enable GitHub actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the fork BEFORE opening the pull request** to allow automatic citations
@@ -58,14 +58,15 @@ This approach requires installing and experience with Git, but is usually easier
 
 ## Hook up a custom domain
 
-Having a custom domain, like `greenelab.com`, is good for your brand and a professional look, and is easy and cheap to set up.
+Having a custom domain, like [greenelab.com](https://greenelab.com), looks professional and is good for your brand.
+And, it's easy and cheap to set up:
 
 1. Follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
    In summary:
     1. Purchase a domain name from a reputable service, such as Google Domains, Namecheap, etc.
     2. Point your domain name provider to GitHub Pages using an `A` record.
-       It's slightly different for each company, so they should have their own instructions on how to do this.
-    3. Set the custom domain field in the settings of repo repo.
+       This is slightly different for each company; they should have their own instructions on how to do it.
+    3. Set the `custom domain` field in the settings of your repo.
 2. In the [[config file | Basic Editing#config-file]], set `baseurl` to `""`, and [publish the changes](#edit-your-site).
   This is to make the template assume that the root of your site is at `your-new-domain.com/` instead of, for example, `your-lab.github.io/your-lab-website`.
 
