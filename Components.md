@@ -52,7 +52,7 @@ New section of content that stands out with dark background
 
 Putting `<!-- section background images/some-bg-image.jpg -->` in your markdown will put a background image under the current section (blended in with the solid background color to ensure there is enough contrast for text to be readable).
 
-The image is [scaled to cover](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) the size of the section.
+The image is [scaled to cover](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) the size of the section based on its contents.
 
 ```html
 Plain boring section...
@@ -227,23 +227,29 @@ Text for the link, to the right of the icon.
 
 Url to link to.
 
+**`button`**
+
+Whether or not to make the link look like a button (make it a rounded rectangle with a solid fill).
+Defaults to `false`.
+
 ## Centerer
 
-An alternative method for centering arbitrary items that can't be centered with [`{:.center}`](https://github.com/greenelab/lab-website-template/wiki/Editing#centered-element), such as groups of other components:
+An alternative method for centering arbitrary items that can't be centered with [[{:.center} | Basic Editing#centered-element]], such as groups of other components.
 
 ```markdown
-{% capture html %}
+{% capture contents %}
   {% include some-other-component.html %}
   {% include some-other-component.html %}
   {% include some-other-component.html %}
 {% endcapture %}
 
-{% include centerer.html html=html spaced=true %}
+{% include centerer.html contents=contents spaced=true %}
 ```
 
-**`html`**
+**`contents`**
 
-The string of HTML content to center, most conveniently obtained via [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
+Content (Markdown, HTML, etc.) to center.
+The easiest way to get this content is with [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
 
 **`spaced`**
 
@@ -260,7 +266,8 @@ Search words will be highlighted in the results (if they're longer than 2 charac
 Searching is case insensitive.
 
 On any page where you have this component, you can append `?search=some search terms` to the url to prepopulate the search box and run the search.
-Most notably, this is used on [[team member pages | Basic Editing#team-members]] to link to the research papers that a particular member has written.
+This functionality is used on [[team member | Basic Editing#team-members]] pages.
+Each member has a link below their bio that goes to the "Research" page and automatically searches for papers they contributed to.
 
 ```markdown
 {% include card-search.html subject="papers" %}
@@ -375,9 +382,9 @@ To put these embeds in your site, all you have to do is paste the code they give
 
 ### Latest YouTube Videos
 
-{% capture html %}
+{% capture contents %}
 <iframe width="600" height="400" src="https://www.youtube.com/embed/GMEHQQ7_4Yo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 {% endcapture %}
 
-{% include centerer.html html=html %}
+{% include centerer.html contents=contents %}
 ```
