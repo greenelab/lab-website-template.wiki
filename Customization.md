@@ -1,6 +1,17 @@
 More advanced tasks/files that you might be doing/using if you want to customize the template.
 Make sure you [[know what you're doing | Background Knowledge]]!
 
+## Table of Contents
+
+- [💬 Blog Post Comments](https://github.com/greenelab/lab-website-template/wiki/Customization#blog-post-comments)
+- [🎨 Theme](https://github.com/greenelab/lab-website-template/wiki/Customization#theme)
+- [🎞️ Layouts](https://github.com/greenelab/lab-website-template/wiki/Customization#layouts)
+- [🧱 Includes](https://github.com/greenelab/lab-website-template/wiki/Customization#includes)
+- [🔌 Plugins](https://github.com/greenelab/lab-website-template/wiki/Customization#plugins)
+- [📁 Collection Folders](https://github.com/greenelab/lab-website-template/wiki/Customization#collection-folders)
+- [⬜ Whitespace Quirks](https://github.com/greenelab/lab-website-template/wiki/Customization#whitespace-quirks)
+- [⚙️ Under the Hood](https://github.com/greenelab/lab-website-template/wiki/Customization#under-the-hodo)
+
 ## Blog Post Comments
 
 Having comments on blog posts (or elsewhere) isn't a trivial feature to implement.
