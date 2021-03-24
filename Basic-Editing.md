@@ -21,7 +21,7 @@ For example, if you create a folder named `/awards` and put a [file named `index
 The pages built into this template – `/blog`, `/contact`, `/research`, `/resources`, `/team` – are just a side effect of this behavior.
 If you want to change what pages are on your site, simply create/delete these folders.
 
-## Index files
+## Index Files
 
 "Index" is a naming convention for referring to the "main" page of a particular folder.
 The `index.md` file in the root of the template is the landing/home page for your site.
@@ -65,7 +65,7 @@ Background image for the footer of the page.
 Overrides the site-wide default footer background in the [config file](#config-file).
 Can be set to `none` to display a solid color.
 
-## Basic formatting
+## Basic Formatting
 
 Most of this is just the formatting built into [Markdown](https://commonmark.org/help/).
 Lookup help for Markdown for more thorough documentation.
@@ -186,7 +186,7 @@ popup.innerText = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed 
 ```
 ````
 
-#### In-line code
+#### Inline code
 
 ```markdown
 This sentence has `inline code`, useful for making references to variables, packages, versions, etc. within a sentence.
@@ -208,7 +208,7 @@ Use the same [style](https://fontawesome.com/how-to-use/on-the-web/referencing-i
 See the [styling section](https://fontawesome.com/how-to-use/on-the-web/styling/sizing-icons) of their docs to see some of the easy ways you can modify the look of the icons.
 Several of the [[Components | Components]] use these icons.
 
-## Config file
+## Config File
 
 [`_config.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_config.yaml)
 
@@ -315,7 +315,7 @@ To actually insert images into your site, use components like the [[figure compo
 
 **Note**: `placeholder.svg` is a default fallback for any image that isn't specified or can't be loaded.
 
-## Research papers
+## Research Papers
 
 [`/_data/research.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research.yaml)
 
@@ -441,7 +441,7 @@ Description of the resource.
 
 GitHub repo for the resource that the [[resource list component | Components#resource-list]] will automatically fetch tags (aka "topics") from and display.
 
-## Team members
+## Team Members
 
 [`/_members`](https://github.com/greenelab/lab-website-template/blob/main/_members)
 
@@ -501,7 +501,7 @@ This field is a list of variations of the team member's name to search for that 
 Social media links/handles for the team member, without `@` or any other prefix.
 See the [[social link component | Extra Components#social-link]].
 
-## Blog posts
+## Blog Posts
 
 [`/_posts`](https://github.com/greenelab/lab-website-template/blob/main/_posts)
 
