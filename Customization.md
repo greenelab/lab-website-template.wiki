@@ -52,12 +52,6 @@ Reusable, small snippets of HTML that can take parameters.
 This is where the code for [[components | Components]] are, if you need to edit them.
 See the [[components | Components]] page for which ones you are meant to use or edit.
 
-Basic syntax:
-
-```
-{% include some-component.html parameter="value" %}
-```
-
 ## Plugins
 
 [`/js`](https://github.com/greenelab/lab-website-template/tree/main/js)
