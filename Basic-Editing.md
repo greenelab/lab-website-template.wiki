@@ -1,4 +1,4 @@
-The files and folders you'll most commonly be working with.
+The tasks/files you'll most commonly be doing/using.
 
 Unless noted otherwise, all parameters are optional and have graceful fallbacks.
 
