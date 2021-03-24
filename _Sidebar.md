@@ -17,7 +17,7 @@
 - [🗚 Basic Formatting](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#basic-formatting)
 - [⚙️ Config File](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#config-file)
 - [🖼️ Images](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#images)
-- [📜 Research Papers](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#research)
+- [📜 Research Papers](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#research-papers)
 - [🧰 Resources](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#resources)
 - [👥 Team Members](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#team-members)
 - [🖊️ Blog Posts](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing#blog-posts)
