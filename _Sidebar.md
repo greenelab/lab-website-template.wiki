@@ -13,24 +13,8 @@
 
 [⚙️ Customization](https://github.com/greenelab/lab-website-template/wiki/Customization)
 
-<details>
-<summary><a href="https://github.com/greenelab/lab-website-template/wiki/Components">🧱 Components</a></summary>
+[🧱 Components](https://github.com/greenelab/lab-website-template/wiki/Components)
 
-- [🖼️ Figure](https://github.com/greenelab/lab-website-template/wiki/Components#figure)
-- [📷 Gallery](https://github.com/greenelab/lab-website-template/wiki/Components#gallery)
-- [📰 Feature](https://github.com/greenelab/lab-website-template/wiki/Components#feature)
-- [🔗 Big Link](https://github.com/greenelab/lab-website-template/wiki/Components#big-link)
-- [💠 Centerer](https://github.com/greenelab/lab-website-template/wiki/Components#centerer)
-- [🔍 Card Search](https://github.com/greenelab/lab-website-template/wiki/Components#card-search)
-- [🔬 Research List](https://github.com/greenelab/lab-website-template/wiki/Components#research-list)
-- [🧰 Resource List](https://github.com/greenelab/lab-website-template/wiki/Components#resource-list)
-- [👥 Team List](https://github.com/greenelab/lab-website-template/wiki/Components#team-list)
-- [🖊️ Blog List](https://github.com/greenelab/lab-website-template/wiki/Components#blog-list)
-- [▶️ Embeds](https://github.com/greenelab/lab-website-template/wiki/Components#embeds)
-
-</details>
-
-<details>
 <summary><a href="https://github.com/greenelab/lab-website-template/wiki/Extra-Components">🧱 Extra Components</a></summary>
 
 - [🃏 Card](https://github.com/greenelab/lab-website-template/wiki/Extra-Components#card)
