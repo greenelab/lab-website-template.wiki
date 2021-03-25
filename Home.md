@@ -1,17 +1,29 @@
+<h1 align="center">Lab Website Template</h1>
+<p align="center">
 <img height="200" src="https://raw.githubusercontent.com/greenelab/lab-website-template/main/favicons/share-thumbnail.jpg?raw=true" alt="Lab Website Template">
+</p>
+An easy-to-use, flexible website template for labs, including automatic citations, GitHub tag imports, pre-built components, and more.
+Spend less time reinventing the wheel and more time running your lab.
 
-# Lab Website Template  &nbsp;–&nbsp;  documentation
+#### 🔔 Still in pre-release/preview. We need testers! 🔔
 
-[Lab Website Template](https://github.com/greenelab/lab-website-template) is an easy-to-use, flexible website template for [labs](https://greenelab.com), with automatic citations, GitHub tag imports, pre-built components, and more.
-Spend less time reinventing the wheel, and more time running your lab.
+Please help us out!
+How easy is the template to use?
+How flexible is it?
+How's our documentation?
 
 ## Demos
 
 The template is flexible and can accommodate a wide variety of designs.
-Here are some of the sites made with the template.
+Here are some screenshots and sites made with the template.
 
 <table>
   <tr>
+    <td align="center">
+      <a href="https://user-images.githubusercontent.com/8326331/111819766-1e14bb80-88b7-11eb-8d9f-967de4739086.png">
+        <img src="https://user-images.githubusercontent.com/8326331/111819766-1e14bb80-88b7-11eb-8d9f-967de4739086.png" height="100px" />
+      </a>
+    </td>
     <td align="center">
       <a href="https://greenelab.github.io/lab-website-template/">
         <img src="https://raw.githubusercontent.com/greenelab/lab-website-template/main/favicons/share-thumbnail.jpg?raw=true" height="100px" /><br>
