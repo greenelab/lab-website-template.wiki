@@ -12,28 +12,23 @@ How easy is the template to use?
 How flexible is it?
 How's our documentation?
 
-## Demos
-
-The template is flexible and can accommodate a wide variety of designs.
-Here are some screenshots and sites made with the template.
+## Gallery
 
 <table>
   <tr>
     <td align="center">
-      <a href="https://user-images.githubusercontent.com/8326331/111819766-1e14bb80-88b7-11eb-8d9f-967de4739086.png">
-        <img src="https://user-images.githubusercontent.com/8326331/111819766-1e14bb80-88b7-11eb-8d9f-967de4739086.png" height="100px" />
+      <a href="https://user-images.githubusercontent.com/8326331/112500343-acc58480-8d5e-11eb-9795-9592625872fc.png">
+        <img src="https://user-images.githubusercontent.com/8326331/112500343-acc58480-8d5e-11eb-9795-9592625872fc.png" height="200px" alt="Screenshot" />
       </a>
     </td>
     <td align="center">
       <a href="https://greenelab.github.io/lab-website-template/">
-        <img src="https://raw.githubusercontent.com/greenelab/lab-website-template/main/favicons/share-thumbnail.jpg?raw=true" height="100px" /><br>
-        Lab Website Template
+        <img src="https://raw.githubusercontent.com/greenelab/lab-website-template/main/favicons/share-thumbnail.jpg?raw=true" height="200px" alt="Lab Website Template" />
       </a>
     </td>
     <td align="center">
       <a href="https://greenelab.com/">
-        <img src="https://greenelab.com/favicons/share-thumbnail.jpg" height="100px" /><br>
-        GreeneLab.com
+        <img src="https://greenelab.com/favicons/share-thumbnail.jpg" height="200px" alt="GreeneLab.com" />        
       </a>
     </td>
     <td>more coming soon...</td>
