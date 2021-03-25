@@ -31,6 +31,8 @@ How's our documentation?
         <img src="https://greenelab.com/favicons/share-thumbnail.jpg" height="200px" alt="GreeneLab.com" />        
       </a>
     </td>
+  </tr>
+  <tr>
     <td>more coming soon...</td>
   </tr>
 </table>
