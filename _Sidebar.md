@@ -4,7 +4,7 @@
 
 [📝 Basic Editing](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing)
 
-[⚙️ Customization](https://github.com/greenelab/lab-website-template/wiki/Customization)
+[⚙️ Advanced Editing](https://github.com/greenelab/lab-website-template/wiki/Advanced-Editing)
 
 [🧱 Components](https://github.com/greenelab/lab-website-template/wiki/Components)
 
