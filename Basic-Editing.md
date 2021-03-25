@@ -459,7 +459,7 @@ title: Tim Member
 image: images/team/some-image.jpg
 role: programmer
 group: current
-variations:
+aliases:
   - T Member
   - T. Member
   - Timothy Member
@@ -491,10 +491,10 @@ See the [[role component | Extra Components#role]].
 
 Arbitrary group (e.g. "new", "alumni", etc.) that the [[team list component | Components#team-list]] can filter by.
 
-**`variations`**
+**`aliases`**
 
 Team member pages have a link at the bottom that goes to the "Research" page and [[searches | Components#card-search]] for any papers with the team member's name.
-This field is a list of variations of the team member's name to search for that might be cited in papers.
+This field is a list of aliases or variations of the team member's name to search for that might be cited in papers.
 
 **`website` / `email` / `twitter` / etc.**
 
