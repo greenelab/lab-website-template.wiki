@@ -1,4 +1,4 @@
-More advanced tasks/files that you might be doing/using if you want to customize the template.
+More advanced tasks/files that you might be doing/using if you want to really customize the template further.
 Make sure you [[know what you're doing | Background Knowledge]]!
 
 ## Table of Contents
