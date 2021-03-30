@@ -78,4 +78,4 @@ If your repo says `generated from greenelab/lab-website-template`, see [this pos
 **Requires manually resolving merge conflicts**.
 
 If your repo says `forked from greenelab/lab-website-template`, see [this article](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) about syncing a fork.
-**Allows automatic merging, with occasional lines needing to be resolved manually**.
+**Allows automatic merging**, though occasionally a few items will still need to be resolved manually.
