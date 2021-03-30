@@ -43,6 +43,8 @@ Can be `large`, `medium`, or `small`.
 
 Url to an image for the card.
 
+For `large` and `medium` sized cards, the image is fit to a 3:2 aspect ratio.
+
 **`link`**
 
 Url to link to when clicking the image or the title of the card.
