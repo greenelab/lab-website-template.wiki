@@ -136,7 +136,7 @@ If your logo already contains the title of your lab, `<!-- comment out -->` [thi
 
 **`description`**
 
-Default description [for pages](#index-files).
+Default `description` [for pages](#index-files).
 
 **`header` / `footer`**
 
