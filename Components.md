@@ -249,7 +249,7 @@ Defaults to `false`.
 
 ## Centerer
 
-An alternative method for centering arbitrary items that can't be centered with [[{:.center} | Basic Editing#centered-element]], such as groups of other components.
+An alternative method for centering arbitrary items that can't be centered with [[{:.center} | Basic Formatting#centered-element]], such as groups of other components.
 
 ```markdown
 {% capture contents %}
