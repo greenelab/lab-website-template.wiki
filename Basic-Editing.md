@@ -38,6 +38,8 @@ title: Awards
 description: Description for this page
 header: images/header-for-this-page.jpg
 footer: images/footer-for-this-page.jpg
+header-dark: false
+footer-dark: false
 ---
 
 Some text written in Markdown for the Awards page.
@@ -53,17 +55,20 @@ Shown in the tab name along with your [site title](#config-file), e.g. `Your Lab
 Description of the page that will show under search engine results.
 Overrides the site-wide default description in the [config file](#config-file).
 
-**`header`**
+**`header` / `footer`**
 
-Background image for the header of the page.
-Overrides the site-wide default header background in the [config file](#config-file).
+Background image for the header/footer of the page.
+Overrides the site-wide default header/footer background in the [config file](#config-file).
 Can be set to `none` to display a solid color.
 
-**`footer`**
+**`header-dark` / `footer-dark`**
 
-Background image for the footer of the page.
-Overrides the site-wide default footer background in the [config file](#config-file).
-Can be set to `none` to display a solid color.
+Whether to make the header/footer solid background color dark or light.
+Overrides the site-wide default header/footer dark setting in the [config file](#config-file).
+Defaults to `true`.
+
+We recommend you leave headers/footers dark to make them stand out from the main content of the page, which is light by default.
+Set to false if you only have a dark version of your logo.
 
 ## Basic Formatting
 
@@ -273,13 +278,14 @@ A square version of your logo without text and with tight cropping (small or no 
 
 If your logo already contains the title of your lab, `<!-- comment out -->` [this line in `/_includes/header.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L12).
 
-**`header`**
+**`header` / `footer`**
 
-Default background image for the header on each page.
+Default background image for the header/footer on each page.
 
-**`footer`**
+**`header-dark` / `footer-dark`**
 
-Default background image for the footer on each page.
+Default solid background color for the header/footer on each page, `true` or `false`.
+Defaults to `true`.
 
 **`nav`**
 
