@@ -124,7 +124,7 @@ baseurl: /lab-website-template
 Title of your site.
 Appears in various spots in the template, but most notably, in the name of the tab and the header.
 
-If your title is longer/wider than "Lab Website Template", make sure to check [these lines in the header styles](https://github.com/greenelab/lab-website-template/blob/main/css/header.scss#L66).
+If your title is longer/wider than "Lab Website Template", make sure to check the `@media` lines in [the header styles](https://github.com/greenelab/lab-website-template/blob/main/css/header.scss).
 
 **`logo`**
 
@@ -132,7 +132,7 @@ Logo image for the site, in `.svg`, `.png`, or `.jpg` format.
 We strongly recommend you use `.svg`.
 A square version of your logo without text and with tight cropping (small or no margins) will look the best.
 
-If your logo already contains the title of your lab, `<!-- comment out -->` [this line in `/_includes/header.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html#L12).
+If your logo already contains the title of your lab, `<!-- comment out -->` the `logo_text` line in [`/_includes/header.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html).
 
 **`description`**
 
@@ -153,7 +153,7 @@ Navigation links to show in the header of every page.
 `link`: The page/folder to link to and the link text  
 `tooltip`: Some text to show when hovering over the link
 
-If your nav bar ends up being longer/wider than default one, make sure to check [these lines in the header styles](https://github.com/greenelab/lab-website-template/blob/main/css/header.scss#L66).
+If your nav bar ends up being longer/wider than default one, make sure to check the `@media` lines in [the header styles](https://github.com/greenelab/lab-website-template/blob/main/css/header.scss).
 
 **`email` / `google-scholar` / `github` / etc.**
 
