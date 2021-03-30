@@ -133,7 +133,6 @@ Defaults to some generic text that matches `type`.
 **`link`**
 
 Url to link to.
-Defaults to the url that [[Manubot | Basic Editing#generate-citations]] returns for the citation.
 
 ## Role
 
