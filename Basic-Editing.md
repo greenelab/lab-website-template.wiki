@@ -52,18 +52,18 @@ Shown in the tab name along with your [site title](#config-file), e.g. `Your Lab
 **`description`**
 
 Description of the page that will show under search engine results.
-Overrides the site-wide default description in the [config file](#config-file).
+Overrides the site-wide default in the [config file](#config-file).
 
 **`header` / `footer`**
 
 Background image for the header/footer of the page.
-Overrides the site-wide default header/footer background in the [config file](#config-file).
+Overrides the site-wide default in the [config file](#config-file).
 Can be set to `none` to display a solid color.
 
 **`header-dark` / `footer-dark`**
 
 Whether to make the header/footer solid background color dark or light.
-Overrides the site-wide default header/footer dark setting in the [config file](#config-file).
+Overrides the site-wide default in the [config file](#config-file).
 Defaults to `true`.
 
 We recommend you leave headers/footers dark to make them stand out from the main content of the page, which is light by default.
