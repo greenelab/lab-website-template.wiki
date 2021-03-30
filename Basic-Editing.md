@@ -140,11 +140,11 @@ Default `description` [for pages](#index-files).
 
 **`header` / `footer`**
 
-Default `header` / `footer` [for pages](#index-files)
+Default `header` / `footer` [for pages](#index-files).
 
 **`header-dark` / `footer-dark`**
 
-Default `header-dark` / `footer-dark` [for pages](#index-files)
+Default `header-dark` / `footer-dark` [for pages](#index-files).
 
 **`nav`**
 
