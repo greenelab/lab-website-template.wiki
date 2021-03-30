@@ -229,6 +229,8 @@ description: An easy-to-use, flexible website template for labs, with automatic 
 logo: images/logo.svg
 header: images/header.jpg
 footer: images/footer.jpg
+header-dark: false
+footer-dark: false
 
 # site nav bar
 nav:
