@@ -43,6 +43,10 @@ Others just give you a plugin and the tools you need to run your own server, giv
 
 [`/css/theme.scss`](https://github.com/greenelab/lab-website-template/blob/main/css/variables.scss) has a few overarching "theme" variables/settings you can change to make your site look a bit different from other sites made with the template.
 
+If changing fonts, make sure to also update [`/includes/fonts.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/fonts.html) if you're using online fonts like [Google Fonts](https://fonts.google.com/) (recommended).
+The template makes use of font weights from `regular` to `bold`, so include every weight between _Regular 400_ and _Bold 700 italic_ as long as loading time isn't an issue.
+Always include at least _Regular 400_.
+
 If you need to add your own custom styles, make a new `.scss` file here and add it to the list in [`/_includes/styles.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/styles.html).
 
 ## Layouts
