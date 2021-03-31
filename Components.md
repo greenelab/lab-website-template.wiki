@@ -122,7 +122,6 @@ An image, a caption, and a link.
   link="team"
   width="100%"
   height="300px"
-  flat="true"
 %}
 ```
 
@@ -144,12 +143,6 @@ Url to link to when clicking on the image.
 Explicitly set the width and/or height of the image, in percent or pixels like `75%` or `300px`.
 Defaults to `100%` width if neither are specified.
 Most often you'll want to set only the width or only the height, to leave the other dimension unset/automatic and preserve the aspect ratio of the original image.
-
-**`flat`**
-
-Whether or not to remove the visual effects from the image, such as the shadow and zoom on hover.
-Useful for transparent images that you want to blend in with the background.
-Defaults to `false`.
 
 ## Gallery
 
