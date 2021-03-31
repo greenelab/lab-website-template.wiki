@@ -8,8 +8,6 @@ The basic syntax is:
 {% include some-component.html parameter="value" %}
 ```
 
-[🧪 Component Demos 🧪](https://greenelab.github.io/lab-website-template/)
-
 ## Table of Contents
 
 - [📑 Section](#section)
