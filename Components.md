@@ -118,8 +118,7 @@ An image, a caption, and a link.
   image="images/group-photo.jpg"
   caption="The team at our annual Christmas party, 2025"
   link="team"
-  width="100%"
-  height="300px"
+  width="400px"
 %}
 ```
 
