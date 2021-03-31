@@ -251,18 +251,13 @@ An alternative method for centering arbitrary items that can't be centered with 
   {% include some-other-component.html %}
 {% endcapture %}
 
-{% include centerer.html contents=contents spaced=true %}
+{% include centerer.html contents=contents %}
 ```
 
 **`contents`**
 
 Content (Markdown, HTML, etc.) to center.
 The easiest way to get this content is with [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
-
-**`spaced`**
-
-Whether or not to add a bit of space between the items being centered.
-Defaults to `false`.
 
 ## Card Search
 
