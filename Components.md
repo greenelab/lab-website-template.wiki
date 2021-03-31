@@ -138,9 +138,11 @@ Url to link to when clicking on the image.
 
 **`width` / `height`**
 
-Explicitly set the width and/or height of the image, in percent or pixels like `75%` or `300px`.
-Defaults to `100%` width if neither are specified.
-Most often you'll want to set only the width or only the height, to leave the other dimension unset/automatic and preserve the aspect ratio of the original image.
+Explicitly set the width OR height of the image.
+`width` accepts percent or pixels, like `75%` or `300px`.
+`height` accepts pixels.
+If neither are specified, defaults to the image's natural dimensions.
+If both are specified, `width` takes priority to preserve the aspect ratio of the original image.
 
 ## Gallery
 
