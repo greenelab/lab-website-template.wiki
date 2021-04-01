@@ -294,7 +294,7 @@ Uses the [[card component | Extra Components#card]] (small).
 
 ## Resource List
 
-All of your tools, software, datasets, etc. in [[resources.yaml | Basic Editing#resources]], in order, and filtered by `type`.
+All of your tools, software, datasets, etc. in [[resources.yaml | Basic Editing#resources]], in order, and filtered by `group`.
 
 Uses the [[card component | Extra Components#card]].
 
@@ -318,7 +318,7 @@ What size of [[card component | Extra Components#card]] to use.
 
 All of your team members in [[/_members | Basic Editing#team-members]], in order, and filtered by `role` or `group`.
 
-Uses the [[portrait component | Extra Components#portrait]]
+Uses the [[portrait component | Extra Components#portrait]].
 
 ```markdown
 {% capture html %}
