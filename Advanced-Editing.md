@@ -32,7 +32,7 @@ Research the options [carefully](https://replyable.com/2017/03/disqus-is-your-da
 
 Some are full services that take care of the plugin and server for you.
 Usually for these, you just create an account the paste the code snippet they give you anywhere you want a comment section to appear, e.g. at the bottom of [`/_layouts/post.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/post.html).
-If the code snippet requires a unique page identifier, use "{{ page.url | absolute_url }}", with the quotes.
+If the code snippet requires a unique page identifier, use `{{ page.url | absolute_url }}`.
 
 Others just give you a plugin and the tools you need to run your own server, giving you greater privacy and security, but requiring more work to set up.
 
