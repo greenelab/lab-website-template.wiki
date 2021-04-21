@@ -199,27 +199,63 @@ Can contain Markdown.
 
 A link with icon and/or text.
 
+The template has many common link types built-in.
+To see the built-in types or to add your own, see [`/_data/links.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/links.yaml).
+
 ```markdown
-{% include link.html %}
+{%
+  include link.html
+  type="twitter"
+  link="some_twitter_handle"
+  icon="fab fa-twitter-square"
+  text="Follow us on Twitter"
+  tooltip="Follow us on Twitter for cool tweets about nothing"
+  style="button"
+%}
 ```
+
+**`type`** (required)
+
+The "type" of the link (see above).
+Determines default icon/text/etc, and determines the full url to link to.
+
+If not specified, the link is not shown at all.
+
+**`link`** (required)
+
+Where to link to, _without_ any prefixes like `@`, `www.`, etc.
+This is inserted into the fully formatted url as specified in the link `type` (see above).
+
+If not specified, the link is not shown at all.
 
 **`icon`**
 
-The [Font Awesome Free](https://fontawesome.com/icons?m=free) icon class to use in the link.
+The [Font Awesome Free](https://fontawesome.com/icons?m=free) icon class to use, or the filename of a custom (preferably SVG) icon in `/_includes`.
+
+If not specified, no icon is shown.
+If set to `""`, defaults to the fallback icon for the link type.
 
 **`text`**
 
 Text for the link, to the right of the icon.
 
-**`link`**
+If not specified, no text is shown.
+If set to `""`, defaults to the fallback text for the link type.
 
-Url to link to.
+**`tooltip`**
 
-**`button`**
+Text to show when hovering over the link.
 
-Whether or not to make the link look like a button (make it a rounded rectangle with a solid fill).
+If not specified, no tooltip is shown.
+If set to `""`, defaults to the fallback tooltip for the link type.
 
-Defaults to `false`.
+**`style`**
+
+The style variation of the link.
+
+Set to `button` to make the link look like a button (rounded rectangle with a solid fill).
+
+Defaults to a plain style.
 
 ## Card Search
 
