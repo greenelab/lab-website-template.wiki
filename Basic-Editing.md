@@ -376,7 +376,7 @@ There are two main ways to create and maintain large sets of items:
 If you want to have a large set of structured or nested items in a single file, use [data files](https://jekyllrb.com/docs/datafiles/).
 Put a `.yaml` file in the `/_data` folder with any name and any arbitrary structure.
 
-This data can then be displayed and formatted in one spot automatically and flexibly with the [[list component | Components#list]].
+This data can then be displayed on a page with flexible formatting with the [[list component | Components#list]].
 
 _Example:_
 
@@ -400,7 +400,7 @@ The template already includes two collections: `/_members` and `/_posts`.
 Any sub-folder prefixed with a `_` will become a collection.
 To also generate a page for each item in the collection, set `output: true` [as described here](https://jekyllrb.com/docs/collections).
 
-These items can also be displayed and formatted in one spot automatically and flexibly with the [[list component | Components#list]].
+This data can also be displayed on a page with flexible formatting with the [[list component | Components#list]].
 
 _Example:_
 
