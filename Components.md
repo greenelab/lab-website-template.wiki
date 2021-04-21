@@ -257,6 +257,59 @@ Set to `button` to make the link look like a button (rounded rectangle with a so
 
 Defaults to a plain style.
 
+
+## Card
+
+A multi-size, flexible card with an image, link, text, and tags.
+
+```markdown
+{% capture other_component %}
+{% include some-other-component.html %}
+{% endcapture %}
+
+{%
+  include card.html
+  image="images/space.jpg"
+  link="https://nasa.gov/"
+  name="Large Card"
+  description="A cool description"
+  tooltip="A cool tooltip"
+  tags="tag A, tag B, tag C"
+  repo="greenelab/lab-website-template"
+  style="small"
+%}
+```
+
+**`image`**
+
+Url to an image for the card.
+
+**`link`**
+
+Url to link to when clicking the image or the title of the card.
+
+**`name`**
+
+Heading/title for the card.
+
+**`description`**
+
+Paragraph of text or Markdown to show under the card name.
+
+**`tooltip`**
+
+Text to show when hovering over the card.
+
+**`tags`**
+
+Tags to show at the bottom of the card, along with any tags fetched from repo.
+
+See the [tags component](#tags).
+
+**`repo`**
+
+GitHub repo to automatically fetch tags (aka "topics") from.
+
 ## Card Search
 
 A search box to find all [[card components | Extra Components#card]] (like the ones used in the list components below) on the page that contain certain words/names.
@@ -391,59 +444,6 @@ To put these embeds in your site, all you have to do is paste the code they give
 {% include centerer.html contents=contents %}
 ```
 
-
-## Card
-
-A multi-size, flexible card with an image, a title link, text, and extra rows for special items such as tags.
-
-```markdown
-{% capture other_component %}
-{% include some-other-component.html %}
-{% endcapture %}
-
-{%
-  include card.html
-  size="large"
-  image="images/space.jpg"
-  link="https://nasa.gov/"
-  title="Large card"
-  truncate=2
-  row1="A row of text"
-  row2="Another row of text"
-  row3=other_component
-%}
-```
-
-**`size`**
-
-Size and design of the card.
-Can be `large`, `medium`, or `small`.
-
-`large` and `medium` arrange the card vertically, image at the top, then title, then rows.
-`small` arranges the card with the image on the left, and the title and rows on the right.
-
-**`image`**
-
-Url to an image for the card.
-
-For `large` and `medium` sized cards, the image is fit to a 3:2 aspect ratio.
-
-**`link`**
-
-Url to link to when clicking the image or the title of the card.
-
-**`title`**
-
-Heading for the card.
-
-**`truncate`**
-
-How many first rows (not including the title) to truncate with an ellipsis `...` if too wide to fit in the card.
-
-**`rowX`**
-
-Row to put under the card image and title.
-Can be text or another component obtained via [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
 
 ## Tags
 
