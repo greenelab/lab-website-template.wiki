@@ -219,8 +219,6 @@ To see the built-in types or to add your own, see [`/_data/links.yaml`](https://
 The "type" of the link (see above).
 Determines default icon/text/etc, and determines the full url to link to.
 
-If not specified, the link is not shown at all.
-
 **`link`**
 
 Where to link to, _without_ any prefixes like `@`, `www.`, etc.
