@@ -10,6 +10,8 @@ Make sure you [[know what you're doing | Background Knowledge]]!
 - [🔌 Plugins](#plugins)
 - [📁 Collection Folders](#collection-folders)
 - [⬜ Whitespace Quirks](#whitespace-quirks)
+- [🚧 Build Site Locally](#build-site-locally)
+- [📇 Build Citations Locally](#build-citations-locally)
 - [⚙️ Under the Hood](#under-the-hood)
 
 ## Blog Post Comments
@@ -102,7 +104,8 @@ prefer this:
 
 ## Build Site Locally
 
-If you want to preview changes to your site before pushing them to your GitHub repo for all to see, you can follow these steps to build and run the site on your computer.
+Normally your site is built automatically on GitHub if you're using [one of the standard workflows](Get-Started#edit-your-site).
+But if you want to preview changes to your site before pushing them to your GitHub repo for all to see, you can follow these steps to build and run the site on your computer.
 Most people wont need or want to do this.
 
 1. [Install Ruby](https://www.ruby-lang.org/en/documentation/installation/) (on Windows, use the [installer](https://rubyinstaller.org/downloads/) and the recommended version with the Devkit)
@@ -118,7 +121,8 @@ The site should automatically open in a browser. Any changes you make should aut
 
 ## Build Citations Locally
 
-If you want to preview changes to your citations before pushing them to your GitHub repo for all to see, you can follow these steps to run the automatic citation process on your computer.
+Normally your citations are built automatically on GitHub if you're using [one of the standard workflows](Get-Started#edit-your-site).
+But if you want to preview changes to your citations before pushing them to your GitHub repo for all to see, or GitHub is having problems generating the citations, you can follow these steps to run the automatic citation process on your computer.
 Most people wont need or want to do this.
 
 1. [Install Python](https://www.python.org/downloads/)
