@@ -80,10 +80,10 @@ Defaults to `false`.
 ## Banner
 
 A basic, full-width image.
-If used in combination with a [`full` section](#section), it spans the entire width of the page.
+If used in combination with a `full` [section component](#section), it spans the entire width of the page.
 
-Similar to using a [section](#section) with a `background`, except that the image isn't altered to maintain contrast for text readability (because no content can be put on top of this component).
-Also, with [section](#section), you may not see the full image.
+Similar to using a [section component](#section) with a `background`, except that the image isn't altered to maintain contrast for text readability (because no content can be put on top of this component).
+Also, with the former, you may not see the full image.
 With this, you will always see the full image, in the original aspect ratio.
 
 ```markdown
@@ -126,6 +126,7 @@ Url to link to when clicking on the image.
 Explicitly set the width OR height of the image.
 `width` accepts percent or pixels, like `75%` or `300px`.
 `height` accepts pixels.
+
 If neither are specified, defaults to the image's natural dimensions.
 If both are specified, `width` takes priority to preserve the aspect ratio of the original image.
 
@@ -217,6 +218,7 @@ Url to link to.
 **`button`**
 
 Whether or not to make the link look like a button (make it a rounded rectangle with a solid fill).
+
 Defaults to `false`.
 
 ## Card Search
@@ -312,6 +314,7 @@ Delete field entirely to list all groups.
 
 Whether or not to make the portrait mini.
 Useful for larger lists of people, such as past team members.
+
 Defaults to `false`.
 
 <!--
@@ -449,6 +452,7 @@ If you add your own, you probably also want to update [`/_includes/footer.html`]
 
 Url, email, or social media handle to link to.
 Automatically prepended with the appropriate url based on `type`, e.g. `link="some_twitter_handle"` links to `https://twitter.com/some_twitter_handle`.
+
 Defaults to the [[config file social media site-wide variables | Basic Editing#config-file]].
 
 ## Paper Link
@@ -472,6 +476,7 @@ Look in [`/_includes/paper-link.html`](https://github.com/greenelab/lab-website-
 **`text`**
 
 Text to show next to the icon.
+
 Defaults to some generic text that matches `type`.
 
 **`link`**
@@ -499,6 +504,7 @@ Look in [`/_includes/role.html`](https://github.com/greenelab/lab-website-templa
 **`text`**
 
 Whether or not to show text next to the icon.
+
 Defaults to `false`.
 
 ## Portrait
