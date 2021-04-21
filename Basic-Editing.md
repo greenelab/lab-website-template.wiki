@@ -28,12 +28,12 @@ _Example:_
 
 ```markdown
 ---
-# front matter
 title: Awards
 description: Description for this page
 nav:
   order: 1
   tooltip: Praise and laurels
+
 header: images/header-for-this-page.jpg
 footer: images/footer-for-this-page.jpg
 header-dark: false
@@ -53,20 +53,34 @@ Shown in the tab name along with your [site title](#config-file), e.g. `Your Lab
 Description of the page that will show under search engine results.
 Overrides the site-wide default in the [config file](#config-file).
 
+**`nav`**
+
+If this field is present, the page will appear in the header navigation bar, with the same name as the page's folder.
+
+If your nav bar ends up being longer/wider than default one, make sure to check the `@media` lines in [the header styles](https://github.com/greenelab/lab-website-template/blob/main/css/header.scss).
+
+**`nav`**: **`order`**
+
+How the page should be ordered in the nav bar.
+The nav bar links are sorted by this field, lowest to highest, and left to right.
+
+**`nav`**: **`tooltip`**
+
+Text to show when hovering over the page's nav bar link.
+
 **`header` / `footer`**
 
 Background image for the header/footer of the page.
-Overrides the site-wide default in the [config file](#config-file).
 Can be set to `none` to display a solid color.
+
+Overrides the site-wide default in the [config file](#config-file).
 
 **`header-dark` / `footer-dark`**
 
 Whether to make the header/footer solid background color dark or light.
-Overrides the site-wide default in the [config file](#config-file).
 Defaults to `true`.
 
-We recommend you leave headers/footers dark to make them stand out from the main content of the page, which is light by default.
-Set to false if you only have a dark version of your logo.
+Overrides the site-wide default in the [config file](#config-file).
 
 ## Config File
 
@@ -78,52 +92,40 @@ Contains important site-wide settings and variables.
 _Example:_
 
 ```markdown
-# site settings
+### basic settings
+
+# site properties and page defaults
 title: Lab Website Template
-logo: images/logo.svg
-
-# page defaults
 description: An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.
-header: images/header.jpg
-footer: images/footer.jpg
-header-dark: false
-footer-dark: false
-
-# site nav bar
-nav:
-  - link: research
-    tooltip: Published works
-  - link: resources
-    tooltip: Tools, datasets, and more
-  - link: team
-    tooltip: About our team
-  - link: blog
-    tooltip: Musings and miscellany
-  - link: contact
-    tooltip: Email, address, and location
-
-# site social media
-email: jane.smith@your-lab.com
-google-scholar: Jane Smith
-github: your-lab
-twitter: YourLabHandle
-instagram: YourLabHandle
-youtube: YourLabChannel
-rss: feed.xml
-
-# base directory where site is hosted
+logo: images/logo.svg
+  text: true
+header: images/background.jpg
+footer: images/background.jpg
 baseurl: /lab-website-template
 
-# other stuff to ignore
+# site social media and other links
+links:
+  email: jane.smith@your-lab.com
+  google-scholar: Jane Smith
+  github: your-lab
+  twitter: YourLabHandle
+  instagram: YourLabHandle
+  youtube: YourLabChannel
+
+# advanced settings to ignore
 ...
 ```
 
 **`title`**
 
 Title of your site.
-Appears in various spots in the template, but most notably, in the name of the tab and the header.
+Appears in the tab title, in the header (if logo `text` is not set to `false`), and in metadata.
 
 If your title is longer/wider than "Lab Website Template", make sure to check the `@media` lines in [the header styles](https://github.com/greenelab/lab-website-template/blob/main/css/header.scss).
+
+**`description`**
+
+Default description of pages that will show under search engine results.
 
 **`logo`**
 
@@ -131,33 +133,20 @@ Logo image for the site, in `.svg`, `.png`, or `.jpg` format.
 We strongly recommend you use `.svg`.
 A square version of your logo without text and with tight cropping (small or no margins) will look the best.
 
-If your logo already contains the title of your lab, `<!-- comment out -->` the `logo_text` line in [`/_includes/header.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/header.html).
+**`logo`**: **`text`**
 
-**`description`**
-
-Default `description` [for pages](#index-files).
+If your logo already contains the title of your lab and you have no version of without text, set this field to false
+Defaults to `true`.
 
 **`header` / `footer`**
 
-Default `header` / `footer` [for pages](#index-files).
+Default background image for the header/footer of pages.
+Can be set to `none` to display a solid color.
 
 **`header-dark` / `footer-dark`**
 
-Default `header-dark` / `footer-dark` [for pages](#index-files).
-
-**`nav`**
-
-Navigation links to show in the header of every page.
-
-`link`: The page/folder to link to and the link text  
-`tooltip`: Some text to show when hovering over the link
-
-If your nav bar ends up being longer/wider than default one, make sure to check the `@media` lines in [the header styles](https://github.com/greenelab/lab-website-template/blob/main/css/header.scss).
-
-**`email` / `google-scholar` / `github` / etc.**
-
-Social media links to show in the footer of every page, without `@` or other prefixes.
-See the [[social link component | Extra Components#social-link]].
+Whether to make the default header/footer solid background color for pages dark or light.
+Defaults to `true`.
 
 **`baseurl`**
 
@@ -166,6 +155,11 @@ This is necessary for links between different pages on your site to work.
 
 To start, you should set this to whatever you named your repo, because by default your site [[will be published | Get Started#publish-your-site]] at a url like `https://your-lab.github.io/your-lab-website/`.
 If you're [[hooking up a custom domain | Get Started#hook-up-a-custom-domain]] or otherwise hosting your site from the root directory, set this to `""`.
+
+**`links`**
+
+Links to show in the footer of every page, without `@` or other prefixes.
+See the [[link types | Advanced Editing#types]].
 
 ## Images
 
