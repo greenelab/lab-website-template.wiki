@@ -10,8 +10,6 @@
 
 [🧱 Components](https://github.com/greenelab/lab-website-template/wiki/Components)
 
-[🧱 Extra Components](https://github.com/greenelab/lab-website-template/wiki/Extra-Components)
-
 [🧠 Background Knowledge](https://github.com/greenelab/lab-website-template/wiki/Background-Knowledge)
 
 [💡 Tips](https://github.com/greenelab/lab-website-template/wiki/Tips)
