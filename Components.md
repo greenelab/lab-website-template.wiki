@@ -40,8 +40,8 @@ Previous section of content
 
 {%
   include section.html
-  background="images/some-bg-image.jpg"
   break=false
+  background="images/some-bg-image.jpg"
   dark=true
   full=true
 %}
@@ -49,19 +49,19 @@ Previous section of content
 Next section of content
 ```
 
-**`background`**
-
-Background image to show under the current section (blended in with the solid background color to ensure there is enough contrast for text to be readable).
-The image is [scaled to cover](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) the size of the section based on its contents.
-
-Defaults to no image.
-
 **`break`**
 
 Whether to make a section break, or to just style the current section.
 This parameter is only really needed when you want to style the first section on a page.
 
 Defaults to `true`.
+
+**`background`**
+
+Background image to show under the current section (blended in with the solid background color to ensure there is enough contrast for text to be readable).
+The image is [scaled to cover](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) the size of the section based on its contents.
+
+Defaults to no image.
 
 **`dark`**
 
