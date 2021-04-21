@@ -98,7 +98,7 @@ _Example:_
 title: Lab Website Template
 description: An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.
 logo: images/logo.svg
-  text: true
+logo-text: false
 header: images/background.jpg
 footer: images/background.jpg
 baseurl: /lab-website-template
@@ -131,10 +131,12 @@ Default description of pages that will show under search engine results.
 
 Logo image for the site, in `.svg`, `.png`, or `.jpg` format.
 
-**`logo`**: **`text`**
+**`logo-text`**
 
-If your logo already contains the title of your lab and you have no version of without text, set this field to false
-Defaults to `true`.
+What text to put next to your logo in the header.
+Defaults to the `title` of your site.
+
+If your logo already contains the title of your lab and you have no version of without text, you can also set this field to `false` or `""` to show no text.
 
 **`header` / `footer`**
 
