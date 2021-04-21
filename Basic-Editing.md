@@ -233,13 +233,13 @@ Url to a striking image for the source.
 
 **`tags`**
 
-List of tags for the source, along with any tags fetched from `repo`.
+List of tags for the source.
 
 See the [[tags component | Components#tags]].
 
 **`repo`**
 
-GitHub repo for the source to automatically fetch tags (aka "topics") from.
+GitHub repo for the source to automatically fetch additional tags (aka "topics") from.
 
 **`extra-links`**
 
