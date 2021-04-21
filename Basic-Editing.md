@@ -369,7 +369,7 @@ Can be a comma-separated string or an array.
 
 ## Data and Collections
 
-There are two main ways to create and maintain large sets of items:
+There are two main ways to create and maintain large sets of items.
 
 #### Data
 
@@ -377,7 +377,7 @@ If you want to have a large set of structured or nested items in a single file, 
 Put a `.yaml` file in the `/_data` folder with any name, and fill it with data.
 The structure of the data can be arbitrary, except that the top level must be a list/array so it can be looped through.
 
-This data can then be displayed on a page with flexible formatting with the [[list component | Components#list]].
+These items can then be displayed in one spot with flexible formatting with the [[list component | Components#list]].
 
 _Example:_
 
@@ -401,7 +401,7 @@ The template already includes two collections: `/_members` and `/_posts`.
 Any sub-folder prefixed with a `_` will become a collection.
 To also generate a page for each item in the collection, set `output: true` [as described here](https://jekyllrb.com/docs/collections).
 
-This data can also be displayed on a page with flexible formatting with the [[list component | Components#list]].
+These items can then be displayed in one spot with flexible formatting with the [[list component | Components#list]].
 
 _Example:_
 
