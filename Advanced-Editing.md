@@ -98,11 +98,10 @@ But if you want to preview changes to your citations before pushing them to your
 Most people wont need or want to do this.
 
 1. [Install Python](https://www.python.org/downloads/)
-2. [Install pip](https://pip.pypa.io/en/stable/installing/)
-3. [Install Manubot](https://github.com/manubot/manubot#installation)
-4. Go to the folder where you cloned your site, e.g. `cd your-lab-website`
-5. Add or change the desired papers in `/_data/sources.yaml`
-6. Generate citations by running `python auto-cite.py`
+2. [Install Manubot](https://github.com/manubot/manubot#installation)
+3. Go to the folder where you cloned your site, e.g. `cd your-lab-website`
+4. Add or change the desired papers in `/_data/sources.yaml`
+5. Generate citations by running `python auto-cite.py`
 
 Citations should be automatically generated and output to `/_data/citations.yaml`.
 
