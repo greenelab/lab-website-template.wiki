@@ -48,8 +48,6 @@ If changing fonts, make sure to also update [`/includes/fonts.html`](https://git
 The template makes use of font weights from `regular` to `bold`, so include every weight between _Regular 400_ and _Bold 700 italic_ as long as loading time isn't an issue.
 Always include at least _Regular 400_.
 
-If you need to add your own custom styles, make a new `.scss` file here and add it to the list in [`/_includes/styles.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/styles.html).
-
 ## Layouts
 
 [`/_layouts`](https://github.com/greenelab/lab-website-template/tree/main/_layouts)
@@ -65,8 +63,7 @@ Team member pages and blog post pages have their own layouts in `member.html` an
 [`/_includes`](https://github.com/greenelab/lab-website-template/tree/main/_includes)
 
 Reusable, small snippets of HTML that can take parameters.
-This is where the code for [[components | Components]] are, if you need to edit them.
-See the [[components | Components]] page for which ones you are meant to use or edit.
+This is where the code for [[components | Components]] are, if you need to modify them.
 
 ## Plugins
 
@@ -74,11 +71,6 @@ See the [[components | Components]] page for which ones you are meant to use or 
 
 JavaScript files that add interactive features to the site, such as tooltips.
 These plugins have some configuration options, but edit with care.
-
-## Collection Folders
-
-Any sub-folder prefixed with a `_` will become a [collection](https://jekyllrb.com/docs/collections/).
-You only need to make your own if you need a collection of items other than the ones already included in the template (`/_members` and `/_posts`).
 
 ## Whitespace Quirks
 
