@@ -119,7 +119,7 @@ links:
 **`title`**
 
 Title of your site.
-Appears in the tab title, in the header (if logo `text` is not set to `false`), and in metadata.
+Appears in the tab title, in the header, and in metadata.
 
 If your title is longer/wider than "Lab Website Template", make sure to check the `@media` lines in [the header styles](https://github.com/greenelab/lab-website-template/blob/main/css/header.scss).
 
@@ -130,8 +130,6 @@ Default description of pages that will show under search engine results.
 **`logo`**
 
 Logo image for the site, in `.svg`, `.png`, or `.jpg` format.
-We strongly recommend you use `.svg`.
-A square version of your logo without text and with tight cropping (small or no margins) will look the best.
 
 **`logo`**: **`text`**
 
