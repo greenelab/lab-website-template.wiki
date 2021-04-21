@@ -40,7 +40,7 @@ Then, choose the workflow that best suits you:
 1. [Edit an item through the GitHub website interface](https://docs.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository)
 2. Choose _"Commit directly to the `main` branch"_ to publish your changes immediately, **OR** choose _"create a new branch and start a pull request"_ to preview your changes before merging and publishing them
 
-This workflow is the easiest and requires no installation, but only allows changing 1 file at a time and usually isn't as nice as editing in a good [text editor](https://code.visualstudio.com/) that has image previews, syntax highlighting, etc.
+This workflow is the easiest and requires no installation, but only allows changing 1 file at a time and usually isn't as nice as working in a good [text editor](https://code.visualstudio.com/) that has syntax highlighting, more advanced controls, etc.
 
 #### On your computer
 
