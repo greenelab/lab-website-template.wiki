@@ -214,14 +214,14 @@ To see the built-in types or to add your own, see [`/_data/links.yaml`](https://
 %}
 ```
 
-**`type`** (required)
+**`type`**
 
 The "type" of the link (see above).
 Determines default icon/text/etc, and determines the full url to link to.
 
 If not specified, the link is not shown at all.
 
-**`link`** (required)
+**`link`**
 
 Where to link to, _without_ any prefixes like `@`, `www.`, etc.
 This field gets inserted into a fully prefixed/formatted url based on the link `type` (see above).
