@@ -100,6 +100,36 @@ prefer this:
 </a>
 ```
 
+## Build Site Locally
+
+If you want to preview changes to your site before pushing them to your GitHub repo for all to see, you can follow these steps to build and run the site on your computer.
+Most people wont need or want to do this.
+
+1. [Install Ruby](https://www.ruby-lang.org/en/documentation/installation/) (on Windows, use the [installer](https://rubyinstaller.org/downloads/) and the recommended version with the Devkit)
+2. [Install Bundler](https://bundler.io/) by running `gem install bundler`
+3. [Install Jekyll](https://jekyllrb.com/) by running `gem install bundler jekyll`
+4. Go to the folder where you cloned your site, e.g. `cd your-lab-website`
+5. Bundle the site by running `bundle`
+6. Start the site by running `bundle exec jekyll serve --open-url --livereload --trace`
+
+If you're on Windows and getting errors, [see this thread](https://github.com/oneclick/rubyinstaller2/issues/96).
+
+The site should automatically open in a browser. Any changes you make should automatically rebuild the site and refresh the page, except for changes to `_config.yaml` which require re-running the start command.
+
+## Build Citations Locally
+
+If you want to preview changes to your citations before pushing them to your GitHub repo for all to see, you can follow these steps to run the automatic citation process on your computer.
+Most people wont need or want to do this.
+
+1. [Install Python](https://www.python.org/downloads/)
+2. [Install pip](https://pip.pypa.io/en/stable/installing/)
+3. [Install Manubot](https://github.com/manubot/manubot#installation)
+4. Go to the folder where you cloned your site, e.g. `cd your-lab-website`
+5. Add or change the desired papers in `/_data/sources.yaml`
+6. Generate citations by running `python auto-cite.py`
+
+Citations should be automatically generated and output to `/_data/citations.yaml`.
+
 ## Under the Hood
 
 Files and folders used internally by Jekyll or other tools in the setup.
