@@ -374,7 +374,8 @@ There are two main ways to create and maintain large sets of items:
 #### Data
 
 If you want to have a large set of structured or nested items in a single file, use [data files](https://jekyllrb.com/docs/datafiles/).
-Put a `.yaml` file in the `/_data` folder with any name and any arbitrary structure.
+Put a `.yaml` file in the `/_data` folder with any name, and fill it with data.
+The structure of the data can be arbitrary, except that the top level must be a list/array so it can be looped through.
 
 This data can then be displayed on a page with flexible formatting with the [[list component | Components#list]].
 
