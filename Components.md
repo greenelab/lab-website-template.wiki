@@ -295,13 +295,13 @@ Text to show when hovering over the card.
 
 **`tags`**
 
-Tags to show at the bottom of the card, along with any tags fetched from repo.
+Tags to show at the bottom of the card.
 
 See the [tags component](#tags).
 
 **`repo`**
 
-GitHub repo to automatically fetch tags (aka "topics") from.
+GitHub repo to automatically fetch additional tags (aka "topics") from.
 
 **`style`**
 
@@ -355,7 +355,7 @@ Can be a comma-separated string (such as when using this component in standalone
 
 **`repo`**
 
-GitHub repo to automatically fetch tags (aka "topics") from.
+GitHub repo to automatically fetch additional tags (aka "topics") from.
 
 ## Card Search
 
