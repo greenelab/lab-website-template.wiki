@@ -232,7 +232,7 @@ Url to a striking image for the source.
 
 **`tags`**
 
-List of tags for the source, along with any tags fetched from `repo`, that the [[citation component | Components#citation]] and other components can display.
+List of tags for the source, along with any tags fetched from `repo`, that various [[components | Components]] can display.
 
 See the [[tags component | Components#tags]].
 
@@ -242,7 +242,7 @@ GitHub repo for the source to automatically fetch tags (aka "topics") from that 
 
 **`extra-links`**
 
-List of additional links for the source - aside from the one Manubot generates for the citation - that the [[citation component | Components#citation]] and other components can display.
+List of additional links for the source - aside from the one Manubot generates for the citation - that various [[components | Components]] can display.
 
 See the [[link component | Components#link]].
 
