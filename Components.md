@@ -224,7 +224,7 @@ If not specified, the link is not shown at all.
 **`link`** (required)
 
 Where to link to, _without_ any prefixes like `@`, `www.`, etc.
-This is inserted into the fully formatted url as specified in the link `type` (see above).
+This field gets inserted into a fully prefixed/formatted url based on the link `type` (see above).
 
 If not specified, the link is not shown at all.
 
