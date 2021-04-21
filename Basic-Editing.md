@@ -158,7 +158,7 @@ If you're [[hooking up a custom domain | Get Started#hook-up-a-custom-domain]] o
 
 **`links`**
 
-Links to show in the footer of every page, without `www.twitter.com`, `@`, or any other prefixes.
+Links to show in the footer of every page, _without_ any prefixes like `@`, `https://www.something.com/`, etc.
 See the [[link component | Components#link]].
 
 ## Images
@@ -316,7 +316,7 @@ This field is a list of aliases or variations of the team member's name to searc
 
 **`links`**
 
-Social media links/handles for the team member, without `www.twitter.com`, `@`, or any other prefixes.
+Social media links/handles for the team member, _without_ any prefixes like `@`, `https://www.something.com/`, etc.
 See the [[link component | Components#link]].
 
 ## Blog Posts
