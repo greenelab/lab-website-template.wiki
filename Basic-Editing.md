@@ -240,6 +240,7 @@ See the [[tags component | Components#tags]].
 **`repo`**
 
 GitHub repo for the source to automatically fetch tags (aka "topics") from.
+
 **`extra-links`**
 
 List of additional links for the source, aside from the one Manubot generates for the citation.
