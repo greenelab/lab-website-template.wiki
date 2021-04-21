@@ -140,3 +140,16 @@ This template has [Font Awesome Free](https://fontawesome.com/) built-in, a larg
 Use the same [style](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use) of icon across your site to maintain a consistent look.
 See the [styling section](https://fontawesome.com/how-to-use/on-the-web/styling/sizing-icons) of their docs to see some of the easy ways you can modify the look of the icons.
 Several of the [[Components | Components]] use these icons.
+
+#### Front matter
+
+Markdown files can also have a section at the top called the "[front matter](https://assemble.io/docs/YAML-front-matter.html)" to hold metadata about the page in YAML format.
+
+```markdown
+---
+title: A nice page title
+description: A nice description of the page
+---
+
+Regular markdown
+```
