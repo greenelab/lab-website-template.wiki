@@ -5,10 +5,11 @@ The tasks/files you'll most commonly be doing/using.
 - [📃 Pages](#pages)
 - [⚙️ Config File](#config-file)
 - [🖼️ Images](#images)
+- [🎭 Favicons](#favicons)
 - [🤖 Automatic Citations](#automatic-citations)
 - [👥 Team Members](#team-members)
 - [🖊️ Blog Posts](#blog-posts)
-- [🎭 Favicons](#favicons)
+- [📊 Data and Collections](#data-and-collections)
 
 ## Pages
 
@@ -171,6 +172,20 @@ For example, you could put photos of your team in `/team/photos/` and just refer
 To actually insert images into your site, use components like the [[figure component | Components#figure]] or the [[gallery component | Components#gallery]].
 
 **Note**: `placeholder.svg` is a default fallback for any image that isn't specified or can't be loaded.
+
+## Favicons
+
+[`/favicons`](https://github.com/greenelab/lab-website-template/blob/main/favicons)
+
+A special folder for icons for when your site is bookmarked in a browser, added as an app shortcut on a phone, and shared on social media.
+**These are important for your branding!**
+Replace these images with variations of your own logo, taking care to match the size and cropping.
+They can be transparent, but make sure they can be distinguished on any background, dark or light.
+
+[realfavicongenerator.net](https://realfavicongenerator.net/) can help you generate all the necessary icon variations, but it goes overboard with its support for unused legacy browsers like Internet Explorer. 
+What's included in this template is a simplified subset that should work fine on all modern browsers.
+
+**Note:** [`/_includes/favicons.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/favicons.html) and [`/favicons/site.webmanifest`](https://github.com/greenelab/lab-website-template/blob/main/favicons/site.webmanifest) assume this folder is called `/favicons`.
 
 ## Automatic Citations
 
@@ -352,16 +367,55 @@ Filename of the author's team member page (without `.md`) to link to.
 List of topics/themes for the blog post.
 Can be a comma-separated string or an array.
 
-## Favicons
+## Data and Collections
 
-[`/favicons`](https://github.com/greenelab/lab-website-template/blob/main/favicons)
+There are two main ways to create and maintain large sets of items:
 
-A special folder for icons for when your site is bookmarked in a browser, added as an app shortcut on a phone, and shared on social media.
-**These are important for your branding!**
-Replace these images with variations of your own logo, taking care to match the size and cropping.
-They can be transparent, but make sure they can be distinguished on any background, dark or light.
+#### Data
 
-[realfavicongenerator.net](https://realfavicongenerator.net/) can help you generate all the necessary icon variations, but it goes overboard with its support for unused legacy browsers like Internet Explorer. 
-What's included in this template is a simplified subset that should work fine on all modern browsers.
+If you want to have a large set of structured or nested data in a single file, use [data files](https://jekyllrb.com/docs/datafiles/).
+Put a `.yaml` file in the `/_data` folder with any name and any arbitrary structure.
 
-**Note:** [`/_includes/favicons.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/favicons.html) and [`/favicons/site.webmanifest`](https://github.com/greenelab/lab-website-template/blob/main/favicons/site.webmanifest) assume this folder is called `/favicons`.
+This data can then be displayed and formatted in one spot automatically and flexibly with the [[list component | Components#list]].
+
+_Example:_
+
+```yaml
+# some item
+- title: Some name
+  tags:
+    - tag A
+    - tag B
+  description: Some description
+
+# another item
+...
+```
+
+#### Collections
+
+If you want to have a large set of items in separate files, that can also generate their own separate pages on your site, use [collections](https://jekyllrb.com/docs/collections).
+The template already includes two collections: `/_members` and `/_posts`.
+
+Any sub-folder prefixed with a `_` will become a collection.
+To also generate a page for each item in the collection, set `output: true` [as described here](https://jekyllrb.com/docs/collections).
+
+These items can also be displayed and formatted in one spot automatically and flexibly with the [[list component | Components#list]].
+
+_Example:_
+
+```markdown
+---
+title: Some item in one file
+---
+
+Some Markdown content
+```
+
+```markdown
+---
+title: Another item in a different file
+---
+
+Some Markdown content
+```
