@@ -41,9 +41,9 @@ Previous section of content
 {%
   include section.html
   background="images/some-bg-image.jpg"
-  break=true
-  dark=false
-  full=false
+  break=false
+  dark=true
+  full=true
 %}
 
 Next section of content
