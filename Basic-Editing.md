@@ -2,8 +2,7 @@ The tasks/files you'll most commonly be doing/using.
 
 ## Table of contents
 
-- [📁 Folders](#folders)
-- [📝 Index Files](#index-files)
+- [📃 Pages](#pages)
 - [⚙️ Config File](#config-file)
 - [🖼️ Images](#images)
 - [📜 Research Papers](#research-papers)
@@ -12,21 +11,18 @@ The tasks/files you'll most commonly be doing/using.
 - [🖊️ Blog Posts](#blog-posts)
 - [🎭 Favicons](#favicons)
 
-## Folders
+## Pages
 
-Any sub-folder you create in your repo will create a page in the resulting site.
-For example, if you create a folder named `/awards` and put a [file named `index.md`](#index-files) in it, you'll have a page at `yoursite.com/awards`.
-
-The pages built into this template – `/blog`, `/contact`, `/research`, `/resources`, `/team` – are just a side effect of this behavior.
-If you want to change what pages are on your site, simply create/delete these folders.
-
-## Index Files
+To create a new page on your site, simply create a new folder, create a file in it named `index.md`, and fill it with content.
+The folder name is what will appear in the url, and `index.md` will be the main page for that folder.
+For example, to create a page at `yoursite.com/awards`, create a folder named `awards`.
 
 "Index" is a naming convention for referring to the "main" page of a particular folder.
-The `index.md` file in the root of the template is the landing/home page for your site.
+Navigating to `yoursite.com/awards` would actually take you to `yoursite.com/awards/index.html` (generated from `/awards/index.md`).
+Likewise, the `index.md` file in the root of the template is the landing/home page for your site.
 
-Likewise, an `index.md` file in a sub-folder is the main page for that sub-folder.
-Navigating to `yoursite.com/awards`, for example, would actually take you to `yoursite.com/awards/index.html`, generated from `/awards/index.md`.
+The pages built into this template – `/blog`, `/contact`, etc – are just a side effect of this behavior.
+You can delete/change/add them at will to change what pages are on your site.
 
 _Example:_
 
@@ -35,6 +31,9 @@ _Example:_
 # front matter
 title: Awards
 description: Description for this page
+nav:
+  order: 1
+  tooltip: Praise and laurels
 header: images/header-for-this-page.jpg
 footer: images/footer-for-this-page.jpg
 header-dark: false
