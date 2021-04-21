@@ -262,10 +262,6 @@ Defaults to a plain style.
 A multi-size, flexible card with an image, link, text, and tags.
 
 ```markdown
-{% capture other_component %}
-{% include some-other-component.html %}
-{% endcapture %}
-
 {%
   include card.html
   image="images/space.jpg"
