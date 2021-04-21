@@ -9,9 +9,9 @@ Make sure you [[know what you're doing | Background Knowledge]]!
 - [🧱 Includes](#includes)
 - [🔌 Plugins](#plugins)
 - [📁 Collection Folders](#collection-folders)
-- [⬜ Whitespace Quirks](#whitespace-quirks)
 - [🚧 Build Site Locally](#build-site-locally)
 - [📇 Build Citations Locally](#build-citations-locally)
+- [⬜ Whitespace Quirks](#whitespace-quirks)
 - [⚙️ Under the Hood](#under-the-hood)
 
 ## Blog Post Comments
@@ -74,34 +74,6 @@ This is where the code for [[components | Components]] are, if you need to modif
 JavaScript files that add interactive features to the site, such as tooltips.
 These plugins have some configuration options, but edit with care.
 
-## Whitespace Quirks
-
-If you're customizing this template, you might run into whitespace quirks with Liquid and Markdown.
-
-Liquid has [special syntax to trim whitespace](https://shopify.github.io/liquid/basics/whitespace/) on either side of Liquid tags.
-Sometimes this matters, like when you have expressions on separate lines that might evaluate to blank, leading markdown to insert blank paragraphs, messing up layout.
-We recommend only adding the trim syntax when you observe unwanted whitespace/paragraphs in your resulting site.
-
-When putting HTML in Markdown, prefer putting opening and closing tags on one line to avoid confusing the Markdown parser.
-Instead of this:
-
-```html
-<a
-  href="https://some-site.com/"
-  data-tooltip="Some Site"
->
-  Some Site
-</a>
-```
-
-prefer this:
-
-```html
-<a href="https://some-site.com/" data-tooltip="Some Site">
-  Some Site
-</a>
-```
-
 ## Build Site Locally
 
 Normally your site is built automatically on GitHub if you're using [one of the standard workflows](Get-Started#edit-your-site).
@@ -133,6 +105,34 @@ Most people wont need or want to do this.
 6. Generate citations by running `python auto-cite.py`
 
 Citations should be automatically generated and output to `/_data/citations.yaml`.
+
+## Whitespace Quirks
+
+If you're customizing this template, you might run into whitespace quirks with Liquid and Markdown.
+
+Liquid has [special syntax to trim whitespace](https://shopify.github.io/liquid/basics/whitespace/) on either side of Liquid tags.
+Sometimes this matters, like when you have expressions on separate lines that might evaluate to blank, leading markdown to insert blank paragraphs, messing up layout.
+We recommend only adding the trim syntax when you observe unwanted whitespace/paragraphs in your resulting site.
+
+When putting HTML in Markdown, prefer putting opening and closing tags on one line to avoid confusing the Markdown parser.
+Instead of this:
+
+```html
+<a
+  href="https://some-site.com/"
+  data-tooltip="Some Site"
+>
+  Some Site
+</a>
+```
+
+prefer this:
+
+```html
+<a href="https://some-site.com/" data-tooltip="Some Site">
+  Some Site
+</a>
+```
 
 ## Under the Hood
 
