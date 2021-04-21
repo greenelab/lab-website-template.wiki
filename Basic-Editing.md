@@ -6,7 +6,6 @@ The tasks/files you'll most commonly be doing/using.
 - [⚙️ Config File](#config-file)
 - [🖼️ Images](#images)
 - [🤖 Automatic Citations](#automatic-citations)
-- [🧰 Resources](#resources)
 - [👥 Team Members](#team-members)
 - [🖊️ Blog Posts](#blog-posts)
 - [🎭 Favicons](#favicons)
@@ -159,7 +158,7 @@ If you're [[hooking up a custom domain | Get Started#hook-up-a-custom-domain]] o
 **`links`**
 
 Links to show in the footer of every page, without `@` or other prefixes.
-See the [[link types | Advanced Editing#types]].
+See the [[link component | Component#link]].
 
 ## Images
 
@@ -249,62 +248,15 @@ Or if you want to re-generate the citation for a particular source, find its ent
 
 **Note:** Even if a source is skipped, any field you manually put in the input will still be copied over.
 
-## Resources
-
-[`/_data/resources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/resources.yaml)
-
-Where you input your tools, software, datasets, etc.
-Displayed by the [[resource list component | Components#resource-list]].
-
-_Example:_
-
-```yaml
-# a resource
-- title: Some tool
-  group: featured
-  image: images/some-image.jpg
-  link: https://some-link.org/
-  description: A description of the tool.
-  repo: your-lab/some-repo
-
-# another resource
-...
-```
-
-**`title`**
-
-Heading to show for the resource.
-
-**`group`**
-
-Arbitrary group (e.g. "new", "featured", "legacy", etc.) that the [[resource list component | Components#resource-list]] can filter by.
-
-**`image`**
-
-Url to a striking image for the resource.
-
-**`link`**
-
-Url to link to for the resource.
-The image and title become clickable links to this url.
-
-**`description`**
-
-Description of the resource.
-
-**`repo`**
-
-GitHub repo for the resource that the [[resource list component | Components#resource-list]] will automatically fetch tags (aka "topics") from and display.
-
 ## Team Members
 
 [`/_members`](https://github.com/greenelab/lab-website-template/blob/main/_members)
 
 Where your team member bios go.
-Displayed by the [[team list component | Components#team-list]].
-
 Each file will automatically generate its own page according to its filename.
 For example, a file with the name `tim-member.md` will generate a page at `yoursite.com/members/tim-member`.
+
+You can also list all of your team members in one spot with the [[list component| Components#list]].
 
 _Example:_
 
@@ -312,16 +264,16 @@ _Example:_
 ---
 title: Tim Member
 image: images/team/some-image.jpg
+description: Senior Programmer
 role: programmer
-group: current
 aliases:
   - T Member
   - T. Member
   - Timothy Member
-website: https://tims-website.com/
-email: tim-member@email.com
-twitter: tims_twitter
-
+links:
+  home-page: https://tims-website.com/
+  email: tim-member@email.com
+  twitter: tims_twitter
 ---
 
 A bio for Tim, written in Markdown.
@@ -340,32 +292,27 @@ Url to a portrait photo of the team member.
 **`role`**
 
 Role (e.g. "programmer", "undergrad", "phd", etc.) to assign to the team member.
-See the [[role component | Extra Components#role]].
-
-**`group`**
-
-Arbitrary group (e.g. "new", "alumni", etc.) that the [[team list component | Components#team-list]] can filter by.
+See the [[role component | Components#role]].
 
 **`aliases`**
 
-Team member pages have a link at the bottom that goes to the "Research" page and [[searches | Components#card-search]] for any papers with the team member's name.
+Team member pages have a link at the bottom that goes to the "Research" page and searches for any papers with the team member's name.
 This field is a list of aliases or variations of the team member's name to search for that might be cited in papers.
 
-**`website` / `email` / `twitter` / etc.**
+**`links`**
 
 Social media links/handles for the team member, without `@` or any other prefix.
-See the [[social link component | Extra Components#social-link]].
+See the [[link component | Components#link]].
 
 ## Blog Posts
 
 [`/_posts`](https://github.com/greenelab/lab-website-template/blob/main/_posts)
 
 Where your blog posts go.
-Displayed by the [[blog list component | Components#blog-list]].
-
 Each file will automatically generate its own page according to its filename.
-Name your post files in the format `YYYY-MM-DD-your-post-title.md`.
-For example, a file with the name `2020-04-26-intro-to-deep-learning` will generate a page at `yoursite.com/2020/04/26/intro-to-deep-learning`.
+Name your post files in the format `YYYY-MM-DD-your-post-title.md`, and pages will be generated at urls in the format `yoursite.com/YYYY/MM/DD/your-post-title`.
+
+You can also list all of your blog posts in one spot with the [[list component| Components#list]].
 
 _Example:_
 
@@ -398,13 +345,12 @@ Author for the blog post.
 
 **`member`**
 
-Filename of the author's team member page (without `.md`).
+Filename of the author's team member page (without `.md`) to link to.
 
 **`tags`**
 
 List of topics/themes for the blog post.
 Can be a comma-separated string or an array.
-Shows up on the post page and in the [[blog list component | Components#blog-list]].
 
 ## Favicons
 
