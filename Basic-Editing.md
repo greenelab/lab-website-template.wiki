@@ -202,11 +202,11 @@ _Example:_
 # a source
 - id: doi:10.12345
   image: https://image-database.com/some-image
-  repo: your-lab/some-repo
   tags:
     - biology
     - big data
     - medicine
+  repo: your-lab/some-repo
   extra-links:
     - type: source
       link: https://github.com/your-lab/some-repo
@@ -230,21 +230,19 @@ An identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv
 
 Url to a striking image for the source.
 
-**`repo`**
-
-GitHub repo for the source that the template will automatically fetch tags (aka "topics") from.
-
 **`tags`**
 
-List of tags for the source, along with any tags fetched from `repo`.
-Can be a comma-separated string or an array.
-Tags should generally be key topics/themes representing the source.
+List of tags for the source, along with any tags fetched from `repo`, that the [[citation component | Components#citation]] and other components can display.
+
+See the [[tags component | Components#tags]].
+
+**`repo`**
+
+GitHub repo for the source to automatically fetch tags (aka "topics") from that the [[citation component | Components#citation]] and other components can display.
 
 **`extra-links`**
 
-List of additional links for the source, aside from the one Manubot generates for the citation.
-
-**`type` / `text` / `link`**
+List of additional links for the source - aside from the one Manubot generates for the citation - that the [[citation component | Components#citation]] and other components can display.
 
 See the [[link component | Components#link]].
 
