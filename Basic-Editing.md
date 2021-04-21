@@ -239,8 +239,7 @@ See the [[tags component | Components#tags]].
 
 **`repo`**
 
-GitHub repo for the source to automatically fetch tags (aka "topics") from that the [[citation component | Components#citation]] and other components can display.
-
+GitHub repo for the source to automatically fetch tags (aka "topics") from.
 **`extra-links`**
 
 List of additional links for the source, aside from the one Manubot generates for the citation.
@@ -371,7 +370,8 @@ Filename of the author's team member page (without `.md`) to link to.
 **`tags`**
 
 List of topics/themes for the blog post.
-Can be a comma-separated string or an array.
+
+See the [[tags component | Components#tags]].
 
 ## Data and Collections
 
