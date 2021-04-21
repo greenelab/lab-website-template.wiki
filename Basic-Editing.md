@@ -5,7 +5,7 @@ The tasks/files you'll most commonly be doing/using.
 - [📃 Pages](#pages)
 - [⚙️ Config File](#config-file)
 - [🖼️ Images](#images)
-- [📜 Research Papers](#research-papers)
+- [🤖 Automatic Citations](#automatic-citations)
 - [🧰 Resources](#resources)
 - [👥 Team Members](#team-members)
 - [🖊️ Blog Posts](#blog-posts)
@@ -136,7 +136,7 @@ Logo image for the site, in `.svg`, `.png`, or `.jpg` format.
 What text to put next to your logo in the header.
 Defaults to the `title` of your site.
 
-If your logo already contains the title of your lab and you have no version of without text, you can also set this field to `false` or `""` to show no text.
+If your logo already contains the title of your lab and you have no version of it without text, you can also set this field to `false` or `""` to show no text.
 
 **`header` / `footer`**
 
@@ -173,19 +173,19 @@ To actually insert images into your site, use components like the [[figure compo
 
 **Note**: `placeholder.svg` is a default fallback for any image that isn't specified or can't be loaded.
 
-## Research Papers
+## Automatic Citations
 
-[`/_data/research.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research.yaml)
+The template makes citing papers and other publications much easier than before.
+Just provide an id for the paper (and some additional metadata if you want), and the template will fill in the authors, publisher, date, etc. using [Manubot](https://manubot.org/).
 
-Where you input your papers for automatic citation.
+Input the sources you want to cite in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml), and citations will be automatically generated and saved to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml)
 
-Provide an id for the paper (and some additional metadata if you want), and the template will fill in the authors, publisher, date, etc. using [Manubot](https://manubot.org/).
-Those details get saved to [`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml) which the [[research list component | Components#research-list]] displays.
+The citations then can be displayed in a [[variety of ways | Components]].
 
 _Example:_
 
 ```yaml
-# a paper
+# a source
 - id: doi:10.12345
   image: https://image-database.com/some-image
   repo: your-lab/some-repo
@@ -200,7 +200,7 @@ _Example:_
       text: My Personal Website
       link: http://some-website.com/
 
-# another paper
+# another source
 ...
 ```
 
@@ -214,43 +214,40 @@ An identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv
 
 **`image`**
 
-Url to a striking image for the paper.
-Use a figure from the paper, or if there are none, a journal logo or issue cover.
-[Here are some best practices for making a good thumbnail image](https://github.com/manubot/catalog#thumbnail-guidelines).
+Url to a striking image for the source.
 
 **`repo`**
 
-GitHub repo for the paper that the [[research list component | Components#research-list]] will automatically fetch tags (aka "topics") from and display.
+GitHub repo for the source that the template will automatically fetch tags (aka "topics") from.
 
 **`tags`**
 
-List of tags for the paper that the [[research list component | Components#research-list]] will display, along with any tags fetched from `repo`.
+List of tags for the source, along with any tags fetched from `repo`.
 Can be a comma-separated string or an array.
-Tags should generally be key topics/themes representing the paper.
+Tags should generally be key topics/themes representing the source.
 
 **`extra-links`**
 
-List of additional links for the paper, aside from the one Manubot generates for the citation, that the [[research list component | Components#research-list]] will display.
+List of additional links for the source, aside from the one Manubot generates for the citation.
 
 **`type` / `text` / `link`**
 
-See the [[paper link component | Extra Components#paper-link]].
+See the [[link component | Components#link]].
 
 **`date` / `authors` / `publisher` / other**
 
 In rare cases, you may want to override information that Manubot generates for the citation.
 Any field you manually put in the input will be passed through untouched to the output.
-If you do this, use [`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml) as a reference for what format the template expects certain fields to be in.
-Most notably, dates should be `YYYY-MM-DD`.
+Dates should be `YYYY-MM-DD`.
 
-#### Citation cache
+#### Cache
 
-If you have [hundreds of papers](https://greenelab.com/research/), generating the citations for all of them can take a while.
-To save time, when going through the list of papers, the template skips ones that are already in [`/_data/research-output.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/research-output.yml) (that have the same `id` field).
+If you have [hundreds of sources](https://greenelab.com/research/), generating the citations for all of them can take a while.
+To save time, when going through the list of source, the template skips ones that are already in [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml) (that have the same `id` field).
 To clear this "cache", simply delete the output file.
-Or if you want to re-generate the citation for a particular paper, find its entry in the output file and delete it.
+Or if you want to re-generate the citation for a particular source, find its entry in `citations.yaml` and delete it.
 
-**Note:** Even if a paper is skipped, any field you manually put in the input will still be copied over.
+**Note:** Even if a source is skipped, any field you manually put in the input will still be copied over.
 
 ## Resources
 
