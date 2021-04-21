@@ -257,7 +257,6 @@ Set to `button` to make the link look like a button (rounded rectangle with a so
 
 Defaults to a plain style.
 
-
 ## Card
 
 A multi-size, flexible card with an image, link, text, and tags.
@@ -309,6 +308,39 @@ See the [tags component](#tags).
 **`repo`**
 
 GitHub repo to automatically fetch tags (aka "topics") from.
+
+**`style`**
+
+The style variation of the card.
+
+Set to `small` to make the card a bit smaller.
+
+Defaults to a larger card.
+
+## Citation
+
+A citation for a particular source, with publication title, authors, publisher, date, thumbnail, tags, and extra links.
+
+```markdown
+{%
+  include citation.html
+  id="doi:10.7554/eLife.32822"
+  style="rich"
+%}
+```
+
+**`id`**
+
+Identifier for the source you want to cite.
+The component finds this id in `/_data/citations.yaml` and automatically displays the rest.
+
+**`style`**
+
+The style variation of the citation.
+
+Set to `rich` to include [[thumbnail, tags, and extra links | Basic-Editing#automatic-citations]].
+
+Defaults to a plain card with publication title, authors, publisher, and date.
 
 ## Card Search
 
