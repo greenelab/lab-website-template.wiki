@@ -275,7 +275,7 @@ _Example:_
 
 ```markdown
 ---
-title: Tim Member
+name: Tim Member
 image: images/team/some-image.jpg
 description: Senior Programmer
 role: programmer
@@ -294,13 +294,18 @@ A descriptions of his academic studies, his recent accomplishments, his goals fo
 One or two paragraphs is probably best.
 ```
 
-**`title`**
+**`name`**
 
 Name to show on the team member's page.
 
 **`image`**
 
 Url to a portrait photo of the team member.
+
+**`description`**
+
+Description to show under the team member's name and role.
+Usually you'd put the team member's job title/position here.
 
 **`role`**
 
