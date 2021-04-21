@@ -98,7 +98,7 @@ Some previous section content
 A basic, full-width image.
 If used in combination with `<!-- section full -->`, it spans the entire width of the page.
 
-Similar to using `<!-- section background -->`, except that the image isn't altered to maintain contrast for text readability, because no content is put on top of this component.
+Similar to using `<!-- section background -->`, except that the image isn't altered to maintain contrast for text readability (because no content can be put on top of this component).
 Also, with `<!-- section background -->`, you may not see the full image.
 With this, you will always see the full image, in the original aspect ratio.
 
@@ -210,18 +210,12 @@ A few words work best.
 Text to show below the heading.
 Can contain Markdown.
 
-## Big Link
+## Link
 
-A big link with icon and text.
-Useful for emphasizing important links, such as other key pages on your site that aren’t in the top nav bar.
+A link with icon and/or text.
 
 ```markdown
-{% capture html %}
-  {% include big-link.html icon="fas fa-hands-helping" text="Join the team" link="join" %}
-  {% include big-link.html icon="fas fa-user-friends" text="Collaborators" link="collaborators" %}
-{% endcapture %}
-
-{% include centerer.html html=html spaced=true %}
+{% include link.html %}
 ```
 
 **`icon`**
@@ -240,25 +234,6 @@ Url to link to.
 
 Whether or not to make the link look like a button (make it a rounded rectangle with a solid fill).
 Defaults to `false`.
-
-## Centerer
-
-An alternative method for centering arbitrary items that can't be centered with [[{:.center} | Basic Formatting#centered-element]], such as groups of other components.
-
-```markdown
-{% capture contents %}
-  {% include some-other-component.html %}
-  {% include some-other-component.html %}
-  {% include some-other-component.html %}
-{% endcapture %}
-
-{% include centerer.html contents=contents %}
-```
-
-**`contents`**
-
-Content (Markdown, HTML, etc.) to center.
-The easiest way to get this content is with [Liquid's capture function](https://shopify.github.io/liquid/tags/variable#capture).
 
 ## Card Search
 
