@@ -336,6 +336,27 @@ Set to `rich` to include [[thumbnail, tags, and extra links | Basic-Editing#auto
 
 Defaults to a plain card with publication title, authors, publisher, and date.
 
+## Tags
+
+A list of tags as "chips" (colored pill shapes).
+
+```markdown
+{%
+  include tags.html
+  tags="ovarian cancer, dataset, gene expression"
+  repo="your-lab/some-repo"
+%}
+```
+
+**`tags`**
+
+List of tags to display, along with any tags fetched from `repo`.
+Can be a comma-separated string (such as when using this component in standalone) or an array (such as in the front-matter of a blog post which uses this component).
+
+**`repo`**
+
+GitHub repo to automatically fetch tags (aka "topics") from.
+
 ## Card Search
 
 A search box to find all [[card components | Extra Components#card]] (like the ones used in the list components below) on the page that contain certain words/names.
@@ -459,63 +480,11 @@ To put these embeds in your site, all you have to do is paste the code they give
 ### Latest Tweets
 
 <a class="twitter-timeline" data-width="400" data-height="400" href="https://twitter.com/GreeneScientist?ref_src=twsrc%5Etfw">Tweets by GreeneScientist</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-{:.center}
 
 ### Latest YouTube Videos
 
-{% capture contents %}
 <iframe width="600" height="400" src="https://www.youtube.com/embed/GMEHQQ7_4Yo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-{% endcapture %}
-
-{% include centerer.html contents=contents %}
 ```
-
-
-## Tags
-
-A list of tags as "chips" (colored pill shapes).
-
-```markdown
-{%
-  include tags.html
-  tags="ovarian cancer, dataset, gene expression"
-  repo="your-lab/some-repo"
-%}
-```
-
-**`tags`**
-
-List of tags to display, along with any tags fetched from `repo`.
-Can be a comma-separated string or an array.
-
-**`repo`**
-
-GitHub repo to automatically fetch tags (aka "topics") from and display.
-
-## Social Link
-
-A social link icon.
-
-```markdown
-{% include social-link.html type="email" link="specific-email@email.com" %}
-{% include social-link.html type="twitter" link="specific_twitter_handle" %}
-{% include social-link.html type="instagram" %}
-```
-
-**`type`**
-
-Type of the link.
-Determines the icon, tooltip text, and what is prepended to the link.
-Look in [`/_includes/social-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/social-link.html) to see what types are included or to add your own.
-
-If you add your own, you probably also want to update [`/_includes/footer.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/footer.html) and [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html).
-
-**`link`**
-
-Url, email, or social media handle to link to.
-Automatically prepended with the appropriate url based on `type`, e.g. `link="some_twitter_handle"` links to `https://twitter.com/some_twitter_handle`.
-
-Defaults to the [[config file social media site-wide variables | Basic Editing#config-file]].
 
 ## Paper Link
 
