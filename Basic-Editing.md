@@ -305,15 +305,13 @@ Url to a portrait photo of the team member.
 
 **`role`**
 
-Role (e.g. "programmer", "undergrad", "phd", etc.) to assign to the team member.
+Team member's general role (e.g. "programmer", "undergrad", "phd", etc.) in your organization.
 
 See the [[role component | Components#role]].
 
 **`description`**
 
-The team member's job title/position.
-
-See the [[role component | Components#role]].
+Team member's job title/position.
 
 **`aliases`**
 
