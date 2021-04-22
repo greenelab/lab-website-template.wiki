@@ -489,7 +489,7 @@ List students first, then programmers, then members with no specified `role` fie
 {% include list.html data="events" component="card" filters="date: ~2020" %}
 ```
 
-Show a list events in `/_data/events.yaml` with the [card component](#card), only showing ones whose `date` fields contain `2020`, effectively only showing the events in the year 2020.
+Show a list of events in `/_data/events.yaml` with the [card component](#card), only showing ones whose `date` fields contain "2020", effectively only showing the events from the year 2020.
 
 ## Search
 
