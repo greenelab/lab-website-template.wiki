@@ -455,7 +455,7 @@ For example, the [card component](#card) will look for `image`, `name`, `tags`, 
 
 **`filters`**
 
-Allows you to filter the list by any field, only displaying a "sub-list".
+Allows you to split your list into groups by any field, only displaying a "sub-list".
 This is useful for splitting or sorting your list by certain traits, like displaying your students before your programmers.
 
 Split separate filters by `,`.
@@ -480,10 +480,10 @@ List all team members who have `role` equal to `programmer` AND `status` equal t
 ```markdown
 {% include list.html data="members" component="portrait" filters="role: student" %}
 {% include list.html data="members" component="portrait" filters="role: programmer" %}
-{% include list.html data="members" component="portrait" filters="role: " %}
+{% include list.html data="members" component="portrait" filters="role: " style="small" %}
 ```
 
-List students first, then programmers, then members with no specified `role` field at all.
+List students first, then programmers, then members with no specified `role` field at all, displaying a smaller portrait for the last group.
 
 ```markdown
 {% include list.html data="events" component="card" filters="date: ~2020" %}
