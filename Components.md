@@ -367,6 +367,8 @@ GitHub repo to automatically fetch additional tags (aka "topics") from.
 What page to go to when clicking on a tag.
 The template will go to this page and [search](#search) for items that have that tag.
 
+Defaults to the current page (i.e. the page that the component is on).
+
 ## Role
 
 A team member role, with icon, text, and description.
@@ -521,25 +523,40 @@ Show a list of events in `/_data/events.yaml` with the [card component](#card), 
 
 ## Search
 
-A search box to find all [[card components | Extra Components#card]] (like the ones used in the list components below) on the page that contain certain words/names.
+Any page can be dynamically searched.
 
-The user can type in "terms" (single words) or "phrases" (quoted multiple words), like `term1 term2 "full phrase 1" "full phrase 2"`.
-Cards that contain **all of the terms** and **at least one of the phrases** will be considered a match.
+You can search for terms, phrases, and tags, like `term1 term2 "full phrase 1" "full phrase 2" "tag: some tag" "tag: another tag"`.
+Items that contain **all of the terms**, **at least one of the phrases**, and **at least one of the tags**  will be considered a match.
 Search words will be highlighted in the results (if they're longer than 2 characters).
 Searching is case insensitive.
 
-On any page where you have this component, you can append `?search=some search terms` to the url to prepopulate the search box and run the search.
-This functionality is used on [[team member | Basic Editing#team-members]] pages.
-Each member has a link below their bio that goes to the "Research" page and automatically searches for papers they contributed to.
+You can perform a search in a few different ways:
+
+#### Search Box
+
+Allows the user to type in their own search:
 
 ```markdown
-{% include card-search.html subject="papers" %}
+{% include search-box.html %}
 ```
 
-**`subject`**
+#### Search Info
 
-What the search is being used for, e.g. "papers".
-Appears in the `Showing X of N papers` text underneath the component.
+Shows info about what items are being filtered, e.g. `Showing 12 of 60, with tag "medicine"`:
+
+```markdown
+{% include search-info.html %}
+```
+
+#### Tags
+
+Clicking on tags in the [tags component](#tags) automatically shows items on a particular page that contain that tag.
+
+#### Permalink
+
+On any page, you can append `?search=some search` to the url to run a search.
+This functionality is used on [[team member | Basic Editing#team-members]] pages.
+Each member has a link below their bio that goes to the "Research" page and automatically searches for citations of publications they contributed to.
 
 ## Embeds
 
