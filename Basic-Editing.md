@@ -243,7 +243,7 @@ GitHub repo for the source to automatically fetch additional tags (aka "topics")
 
 **`extra-links`**
 
-List of additional links for the source, aside from the one Manubot generates for the citation.
+List of supplementary links for the source, aside from the one Manubot generates for the citation.
 
 See the [[link component | Components#link]].
 
@@ -278,8 +278,8 @@ _Example:_
 ---
 name: Tim Member
 image: images/team/some-image.jpg
-description: Senior Programmer
 role: programmer
+description: Senior Programmer
 aliases:
   - T Member
   - T. Member
@@ -303,14 +303,15 @@ Name to show on the team member's page.
 
 Url to a portrait photo of the team member.
 
-**`description`**
-
-Description to show under the team member's name and role.
-Usually you'd put the team member's job title/position here.
-
 **`role`**
 
 Role (e.g. "programmer", "undergrad", "phd", etc.) to assign to the team member.
+
+See the [[role component | Components#role]].
+
+**`description`**
+
+The team member's job title/position.
 
 See the [[role component | Components#role]].
 
