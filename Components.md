@@ -351,7 +351,10 @@ A list of tags as "chips" (colored pill shapes).
 **`tags`**
 
 List of tags to display, along with any tags fetched from `repo`.
-Can be a comma-separated string (such as when using this component in standalone) or an array (such as in the front-matter of a blog post which uses this component).
+Can be a comma-separated string  or an array.
+
+When using this component in standalone, it's usually easier to pass a comma-separated list.
+But this component is also used in other parts of the template by default, where inputting as an array may be easier, such as in the front-matter of a blog post.
 
 **`repo`**
 
