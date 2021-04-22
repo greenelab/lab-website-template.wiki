@@ -23,6 +23,7 @@ The basic syntax is:
 - [🏷️ Tags](#tags)
 - [🎓 Role](#role)
 - [👤 Portrait](#portrait)
+- [📎 Post Excerpt](#post-excerpt)
 - [📃 List](#list)
 - [🔍 Search](#search)
 - [▶️ Embeds](#embeds)
@@ -426,6 +427,15 @@ Url to link to when clicking on the image or name.
 Role type icon to show above the iamge.
 
 See the [role component](#role).
+
+## Post Excerpt
+
+Excerpt and some metadata from a blog post.
+You shouldn't use this component standalone, but rather with the [list component](#list).
+
+```markdown
+{% include list.html data="posts" component="post-excerpt" %}
+```
 
 ## List
 
