@@ -427,6 +427,70 @@ Role type icon to show above the iamge.
 
 See the [[role component | Extra Components#role]].
 
+## List
+
+A generic and flexible way to automatically list large sets of items.
+
+```markdown
+{%
+  include list.html
+  data="tools"
+  component="card"
+  filters="group: featured"
+  style="small"
+%}
+```
+
+**`data`**
+
+The name of the [[set of items | Basic Editing#Data and Collections]] to loop through.
+Can be the name of a file in `/_data` (without the extension), or a collection (e.g. "posts" or "members").
+
+**`component`**
+
+The component to use for each item in the list, such as a [card](#card), [portrait](#portrait), etc.
+
+Whichever component you use will expect each item in the list to have fields that match the component's parameters (except for the `style` parameter, see below).
+For example, the [card component](#card) will look for `image`, `name`, `tags`, etc. on the item.
+
+**`filters`**
+
+Allows you to filter the list by any field, only displaying a "sub-list".
+This is useful for splitting or sorting your list by certain traits, like displaying your students before your programmers.
+
+Split separate filters by `,` like 
+Leave a value blank to select all items who don't have that key specified.
+Prefix a value with a `~` to look for partial matches instead of exact/full matches.
+
+**`style`**
+
+A `style` parameter to set on all of the components in the sub-list, so you don't have to set it manually on every item (see above).
+This is the only field that works this way, because all other fields are likely to be different for each item, but you'll likely always want the `style` parameter to be the same for an entire sub-list.
+
+#### Examples
+
+This component is probably the most complex one, so here are some more examples:
+
+```markdown
+{% include list.html data="members" component="portrait" filters="role: programmer, status: alumni" %}
+```
+
+List all team members who have `role` equal to `programmer` AND `status` equal to `alumni`.
+
+```markdown
+{% include list.html data="members" component="portrait" filters="role: student" %}
+{% include list.html data="members" component="portrait" filters="role: programmer" %}
+{% include list.html data="members" component="portrait" filters="role: " %}
+```
+
+List students first, then programmers, then members with no specified `role` field at all.
+
+```markdown
+{% include list.html data="events" component="card" filters="date: ~2020" %}
+```
+
+Show a list events in `/_data/events.yaml` with the [card component](#card), only showing ones whose `date` fields contain `2020`, effectively only showing the events in the year 2020.
+
 ## Search
 
 A search box to find all [[card components | Extra Components#card]] (like the ones used in the list components below) on the page that contain certain words/names.
