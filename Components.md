@@ -217,7 +217,7 @@ To see the built-in types or to add your own, see [`/_data/links.yaml`](https://
 **`type`**
 
 The "type" of the link (see above).
-Determines default icon/text/etc, and determines the full url to link to.
+Determines fallback icon/text/etc, and determines the full url to link to.
 
 **`link`**
 
@@ -359,7 +359,75 @@ Can be a comma-separated string or an array.
 
 GitHub repo to automatically fetch additional tags (aka "topics") from.
 
-## Card Search
+## Role
+
+A team member role, with icon, text, and description.
+
+The template has a few common role types built-in.
+To see the built-in types or to add your own, see [`/_data/links.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/roles.yaml).
+
+```markdown
+{%
+  include role.html
+  type="phd"
+  description="Senior Researcher"
+  text=true
+%}
+```
+
+**`type`**
+
+The "type" of the role (see above).
+Determines the icon and text to show.
+
+**`description`**
+
+Team member's job title/position to show under the role text.
+
+**`text`**
+
+Whether to show text next to the icon, or in a tooltip when hovering over the icon.
+
+Defaults to `false`.
+
+## Portrait
+
+A portrait for a team member, with image, link, name, and role.
+
+```markdown
+{%
+  include portrait.html
+  name="Tim Member"
+  description="Junior Tim"
+  image="images/team/tim.jpg"
+  link="members/tim-member"
+  role="programmer"
+%}
+```
+
+**`name`**
+
+Name of the team member to show under the image.
+
+**`description`**
+
+Team member's job title/position to show under the name.
+
+**`image`**
+
+Url to an image for the portrait.
+
+**`link`**
+
+Url to link to when clicking on the image or name.
+
+**`role`**
+
+Role type icon to show above the iamge.
+
+See the [[role component | Extra Components#role]].
+
+## Search
 
 A search box to find all [[card components | Extra Components#card]] (like the ones used in the list components below) on the page that contain certain words/names.
 
@@ -487,85 +555,3 @@ To put these embeds in your site, all you have to do is paste the code they give
 
 <iframe width="600" height="400" src="https://www.youtube.com/embed/GMEHQQ7_4Yo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 ```
-
-## Paper Link
-
-A supplementary link to show for a paper, with icon and text.
-
-```markdown
-{%
-  include paper-link.html
-  type="preprint"
-  text="Preprint Version"
-  link="https://greenelab.com/"
-%}
-```
-
-**`type`**
-
-Determines the icon and default text to show for the link.
-Look in [`/_includes/paper-link.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/paper-link.html) to see what types are included or to add your own.
-
-**`text`**
-
-Text to show next to the icon.
-
-Defaults to some generic text that matches `type`.
-
-**`link`**
-
-Url to link to.
-
-## Role
-
-A team member role, with icon and text.
-
-```markdown
-{%
-  include role.html
-  type="phd"
-  text=true
-%}
-```
-
-**`type`**
-
-Type of role.
-Determines the icon, text, and tooltip text.
-Look in [`/_includes/role.html`](https://github.com/greenelab/lab-website-template/blob/main/_includes/role.html) to see what types are included or to add your own.
-
-**`text`**
-
-Whether or not to show text next to the icon.
-
-Defaults to `false`.
-
-## Portrait
-
-A portrait for a team member, with image, link, name, and role.
-
-```markdown
-{%
-  include portrait.html
-  name="Tim Member"
-  image="images/team/tim.jpg"
-  link="members/tim-member"
-  role="programmer"
-%}
-```
-
-**`name`**
-
-Name of the team member to show under the image.
-
-**`image`**
-
-Url to an image for the portrait.
-
-**`link`**
-
-Url to link to when clicking on the image or name.
-
-**`role`**
-
-See the [[role component | Extra Components#role]].
