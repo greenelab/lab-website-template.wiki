@@ -339,7 +339,7 @@ Defaults to a plain card with publication title, authors, publisher, and date.
 
 ## Tags
 
-A list of tags as "chips" (colored pill shapes).
+A list of clickable tags.
 
 This component is used in other components such as the [card](#card) and [citation](#citation) components, and in other places in the template.
 
@@ -348,6 +348,7 @@ This component is used in other components such as the [card](#card) and [citati
   include tags.html
   tags="ovarian cancer, dataset, gene expression"
   repo="your-lab/some-repo"
+  link="blog"
 %}
 ```
 
@@ -359,6 +360,11 @@ Can be a comma-separated string or an array.
 **`repo`**
 
 GitHub repo to automatically fetch additional tags (aka "topics") from.
+
+**`link`**
+
+What page to go to when clicking on a tag.
+The template will go to this page and [search](#search) for items that have that tag.
 
 ## Role
 
@@ -431,11 +437,18 @@ See the [role component](#role).
 ## Post Excerpt
 
 Excerpt and some metadata from a [[blog post | Basic Editing#blog-posts]].
-You shouldn't use this component standalone, but rather with the [list component](#list).
+You probably won't want to use this component standalone, but rather with the [list component](#list).
 
 ```markdown
-{% include list.html data="posts" component="post-excerpt" %}
+{%
+ include post-excerpt.html
+ ...
+%}
 ```
+
+**`...`**
+
+Same parameters as [[listed here | Basic Editing#blog-posts]].
 
 ## List
 
