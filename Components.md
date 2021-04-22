@@ -425,7 +425,7 @@ Url to link to when clicking on the image or name.
 
 Role type icon to show above the iamge.
 
-See the [[role component | Extra Components#role]].
+See the [role component](#role).
 
 ## List
 
