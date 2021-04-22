@@ -444,14 +444,41 @@ You probably won't want to use this component standalone, but rather with the [l
 
 ```markdown
 {%
- include post-excerpt.html
- ...
+  include post-excerpt.html
+  title="An ordinary day in the life of me"
+  author="Tim Member"
+  member="tim-member"
+  tags="biology, big data, medicine"
+  date="2021-20-04"
+  content="blah blah blah"
 %}
 ```
 
-**`...`**
+**`title`**
 
-Same parameters as [[described here | Basic Editing#blog-posts]].
+Title for the blog post.
+
+**`author`**
+
+Author for the blog post.
+
+**`member`**
+
+Filename of the author's team member page (without .md) to link to.
+
+**`tags`**
+
+List of topics/themes for the blog post.
+
+See the [tags component](#tags).
+
+**`date`**
+
+Date of the blog post, in the format `YYYY-MM-DD`.
+
+**`content`**
+
+Markdown content of the blog post.
 
 ## List
 
