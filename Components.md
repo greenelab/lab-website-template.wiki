@@ -340,6 +340,8 @@ Defaults to a plain card with publication title, authors, publisher, and date.
 
 A list of tags as "chips" (colored pill shapes).
 
+This component is used in other components such as the [card](#card) and [citation](#citation) components, and in other places in the template.
+
 ```markdown
 {%
   include tags.html
@@ -351,10 +353,7 @@ A list of tags as "chips" (colored pill shapes).
 **`tags`**
 
 List of tags to display, along with any tags fetched from `repo`.
-Can be a comma-separated string  or an array.
-
-When using this component in standalone, it's usually easier to pass a comma-separated list.
-But this component is also used in other parts of the template by default, where inputting as an array may be easier, such as in the front-matter of a blog post.
+Can be a comma-separated string or an array.
 
 **`repo`**
 
