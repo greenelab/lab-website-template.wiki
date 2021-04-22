@@ -338,10 +338,6 @@ Set to `rich` to include [[thumbnail, tags, and extra links | Basic-Editing#auto
 
 Defaults to a plain card with publication title, authors, publisher, and date.
 
-**`...`**
-
-Same parameters as [[described here | Basic Editing#blog-posts]].
-
 ## Tags
 
 A list of clickable tags.
