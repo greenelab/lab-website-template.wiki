@@ -430,7 +430,7 @@ See the [role component](#role).
 
 ## Post Excerpt
 
-Excerpt and some metadata from a blog post.
+Excerpt and some metadata from a [[blog post | Basic Editing#blog-posts]].
 You shouldn't use this component standalone, but rather with the [list component](#list).
 
 ```markdown
