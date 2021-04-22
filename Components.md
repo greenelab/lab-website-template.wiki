@@ -321,6 +321,7 @@ A citation for a particular source, with publication title, authors, publisher, 
   include citation.html
   id="doi:10.7554/eLife.32822"
   style="rich"
+  ...
 %}
 ```
 
@@ -336,6 +337,10 @@ The style variation of the citation.
 Set to `rich` to include [[thumbnail, tags, and extra links | Basic-Editing#automatic-citations]].
 
 Defaults to a plain card with publication title, authors, publisher, and date.
+
+**`...`**
+
+Same parameters as [[described here | Basic Editing#blog-posts]].
 
 ## Tags
 
@@ -448,7 +453,7 @@ You probably won't want to use this component standalone, but rather with the [l
 
 **`...`**
 
-Same parameters as [[listed here | Basic Editing#blog-posts]].
+Same parameters as [[described here | Basic Editing#blog-posts]].
 
 ## List
 
@@ -497,18 +502,20 @@ This is the only field that works this way, because all other fields are likely 
 This component is probably the most complex one, so here are some more examples:
 
 ```markdown
-{% include list.html data="members" component="portrait" filters="role: programmer, status: alumni" %}
+{% include list.html data="members" component="portrait" filters="role: programmer, status: current" %}
+{% include list.html data="members" component="portrait" filters="role: programmer, status: alumni" style="small" %}
 ```
 
-List all team members who have `role` equal to `programmer` AND `status` equal to `alumni`.
+Show a list of team members who have `role` equal to `programmer` AND `status` equal to `current`.
+Then show a list of former team members with smaller portraits.
 
 ```markdown
-{% include list.html data="members" component="portrait" filters="role: student" %}
-{% include list.html data="members" component="portrait" filters="role: programmer" %}
-{% include list.html data="members" component="portrait" filters="role: " style="small" %}
+{% include list.html data="posts" component="post-excerpt" filters="category: story" %}
+{% include list.html data="posts" component="post-excerpt" filters="category: workshop" %}
+{% include list.html data="posts" component="post-excerpt" filters="category: " %}
 ```
 
-List students first, then programmers, then members with no specified `role` field at all, displaying a smaller portrait for the last group.
+Show blog posts with the category `story`, then ones with `workshop`, then finally ones with no specified `category` at all.
 
 ```markdown
 {% include list.html data="events" component="card" filters="date: ~2020" %}
