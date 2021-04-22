@@ -458,8 +458,8 @@ For example, the [card component](#card) will look for `image`, `name`, `tags`, 
 Allows you to filter the list by any field, only displaying a "sub-list".
 This is useful for splitting or sorting your list by certain traits, like displaying your students before your programmers.
 
-Split separate filters by `,` like 
-Leave a value blank to select all items who don't have that key specified.
+Split separate filters by `,`.
+Leave a value blank to select all items that don't have that key specified.
 Prefix a value with a `~` to look for partial matches instead of exact/full matches.
 
 **`style`**
