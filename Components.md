@@ -24,7 +24,7 @@ The basic syntax is:
 - [🎓 Role](#role)
 - [👤 Portrait](#portrait)
 - [📃 List](#list)
-- [🔍 Search](#card-search)
+- [🔍 Search](#search)
 - [▶️ Embeds](#embeds)
 
 ## Section
