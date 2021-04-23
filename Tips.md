@@ -1,7 +1,7 @@
 Tips/suggestions for creating a better site!
 
-- If you're trying to link to an image in a GitHub repo, make sure to link to the actual raw image, not the GitHub page for the image file in the repo.
-That is, use e.g. `https://raw.githubusercontent.com/greenelab/ponyo/master/logo.png` instead of `https://github.com/greenelab/ponyo/blob/master/logo.png`.
+- If you're trying to link to an image in a GitHub repo, make sure to link to the actual **raw image**, not the GitHub page for the image file in the repo.
+For example, use `https://raw.githubusercontent.com/greenelab/ponyo/master/logo.png` instead of `https://github.com/greenelab/ponyo/blob/master/logo.png`.
 - Use [SVGs](https://vincerubinetti.github.io/intro-to-svgs/#benefits-of-vector-graphics) for images whenever possible, especially for your logo!
 - Always provide a good thumbnail for your publications.
   Use a figure from the source, or if there are none, a journal logo or issue cover.
