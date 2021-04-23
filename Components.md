@@ -133,7 +133,7 @@ If both are specified, `width` takes priority to preserve the aspect ratio of th
 
 ## Gallery
 
-A gallery of images, with links and tooltips.
+A gallery of image tiles, with links and tooltips.
 
 ```markdown
 {%
@@ -147,6 +147,7 @@ A gallery of images, with links and tooltips.
   image3="images/cell.jpg"
   image4="images/virus.jpg"
   image5="images/bacteria.jpg"
+  style="square"
 %}
 ```
 
@@ -161,6 +162,14 @@ Url to link to when clicking the image.
 **`tooltipX`**
 
 Tooltip to show when hovering over the image.
+
+**`style`**
+
+The style variation of the gallery.
+
+Set to `square` to make the tiles square and to [cover-fit]() the images inside them.
+
+Defaults to keeping the image tiles at their natural aspect ratio.
 
 ## Feature
 
