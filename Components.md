@@ -583,6 +583,8 @@ Shows info about what items are being filtered, e.g. `Showing 12 of 60, with tag
 {% include search-info.html %}
 ```
 
+Only visible if some items are being filtered or tags are being searched.
+
 #### Tags
 
 Clicking on tags in the [tags component](#tags) automatically shows items on a particular page that contain that tag.
