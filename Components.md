@@ -330,7 +330,6 @@ A citation for a particular source, with publication title, authors, publisher, 
   include citation.html
   id="doi:10.7554/eLife.32822"
   style="rich"
-  ...
 %}
 ```
 
