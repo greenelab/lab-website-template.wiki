@@ -16,7 +16,7 @@ To set this up, follow these one-time steps:
 
 1. [Make a Netlify account](https://app.netlify.com/signup)
 2. [Hook up Netlify to your website repo](https://www.netlify.com/blog/2016/09/29/a-step-by-step-guide-deploying-on-netlify/)
-3. If Netlify has not already done it for you, set the site's `Publish directory` to `_site/`
+3. Set the site's `Publish directory` to `_site/`
 4. Set the site's `Build command` to `sed -i 's/baseurl:.*/baseurl: ""/' _config.yaml && jekyll build`
 5. [Set the deploy notifications you want](https://docs.netlify.com/site-deploys/notifications/).
   A bunch are enabled by default.
