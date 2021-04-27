@@ -37,12 +37,18 @@ A comment in Liquid
 {% endcomment %}
 ```
 
-#### List
+#### Lists
 
 ```markdown
-- list item 1
-- list item 2
-- list item 3
+- list item a
+- list item b
+- list item c
+```
+
+```markdown
+1. ordered list item 1
+2. ordered list item 2
+3. ordered list item 3
 ```
 
 #### Link
@@ -67,9 +73,9 @@ Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliqu
 {:.center}
 ```
 
-The easiest way to center something.
-Works for most elements.
-Always try this first, then fall back to [[centerer component | Components#centerer]] if it doesn't work.
+Most things are centered by default, where appropriate.
+But sometimes you may need to attach this `center` utility class to an element to center it.
+Depending on what you're trying to center, the `{:.center}` tag may have to go on the same line or the next line.
 
 #### Headings
 
