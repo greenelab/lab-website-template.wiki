@@ -402,83 +402,37 @@ Defaults to `false`.
 
 ## Portrait
 
-A portrait for a team member, with image, link, name, and role.
+A portrait for a [[team member | Basic Editing#team-members]], with image, link, name, and role.
+You probably won't need to use this component standalone, but rather with the [list component](#list) to list groups of members in your organization.
+If you want to show a single team member on a particular page, use the following example:
 
 ```markdown
 {%
   include portrait.html
-  name="Tim Member"
-  description="Junior Tim"
-  image="images/team/tim.jpg"
-  link="members/tim-member"
-  role="programmer"
+  id="tim-member"
 %}
 ```
 
-**`name`**
+**`id`**
 
-Name of the team member to show under the image.
-
-**`description`**
-
-Team member's job title/position to show under the name.
-
-**`image`**
-
-Url to an image for the portrait.
-
-**`link`**
-
-Url to link to when clicking on the image or name.
-
-**`role`**
-
-Role type icon to show above the iamge.
-
-See the [role component](#role).
+Filename of the team member page (without `.md` extenion).
 
 ## Post Excerpt
 
 Excerpt and some metadata from a [[blog post | Basic Editing#blog-posts]].
-You probably won't want to use this component standalone, but rather with the [list component](#list).
+You probably won't need to use this component standalone, but rather with the [list component](#list) to list groups of members in your organization.
+If you want to show a single post excerpt on a particular page, use the following example:
 
 ```markdown
 {%
   include post-excerpt.html
-  title="An ordinary day in the life of me"
-  author="Tim Member"
-  member="tim-member"
-  tags="biology, big data, medicine"
-  date="2021-20-04"
-  content="blah blah blah"
+  id="example-blog-post-1"
 %}
 ```
 
-**`title`**
+**`id`**
 
-Title for the blog post.
-
-**`author`**
-
-Author for the blog post.
-
-**`member`**
-
-Filename of the author's team member page (without .md) to link to.
-
-**`tags`**
-
-List of topics/themes for the blog post.
-
-See the [tags component](#tags).
-
-**`date`**
-
-Date of the blog post, in the format `YYYY-MM-DD`.
-
-**`content`**
-
-Markdown content of the blog post.
+Filename of the blog post (without `YYYY-MM-DD` date prefix or `.md` extension).
 
 ## List
 
