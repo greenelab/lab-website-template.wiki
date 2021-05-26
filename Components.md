@@ -330,10 +330,11 @@ Or you can give it markdown, other components, or any other arbitrary content us
 {% capture col2 %}
 {% include figure.html ... endcapture %}
 {% endcapture %}
+
 {% include two-col.html col1=col1 col2=col2 %}
 ```
 
-**`col1` / `col2` **
+**`col1` / `col2`**
 
 Left/right column content.
 
