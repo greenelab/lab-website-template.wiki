@@ -41,7 +41,6 @@ Previous section of content
 
 {%
   include section.html
-  break=false
   background="images/some-bg-image.jpg"
   dark=true
   full=true
@@ -49,13 +48,6 @@ Previous section of content
 
 Next section of content
 ```
-
-**`break`**
-
-Whether to make a section break, or to just style the current section.
-This parameter is only really needed when you want to style the first section on a page.
-
-Defaults to `true`.
 
 **`background`**
 
