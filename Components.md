@@ -19,6 +19,7 @@ The basic syntax is:
 - [📰 Feature](#feature)
 - [🔗 Link](#link)
 - [🃏 Card](#card)
+- [🏛️ Two Col](#two-col)
 - [📇 Citation](#citation)
 - [🏷️ Tags](#tags)
 - [🎓 Role](#role)
@@ -314,6 +315,27 @@ The style variation of the card.
 Set to `small` to make the card a bit smaller.
 
 Defaults to a larger card.
+
+## Two Col
+
+A generic two-column layout (that collapses into a single column when the screen is smaller).
+A good use of this is to put two [figure components](#figure) side by side.
+
+You can give it plain text like `col1="Some text"`.
+Or you can give it markdown, other components, or any other arbitrary content using [Liquid's `capture` function](https://shopify.github.io/liquid/tags/variable/#capture).
+
+```markdown
+{% capture col1 %}
+{% include figure.html ... endcapture %}
+{% capture col2 %}
+{% include figure.html ... endcapture %}
+{% endcapture %}
+{% include two-col.html col1=col1 col2=col2 %}
+```
+
+**`col1` / `col2` **
+
+Left/right column content.
 
 ## Citation
 
