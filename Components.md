@@ -51,21 +51,21 @@ Next section of content
 
 **`background`**
 
-Background image to show under the current section (blended in with the solid background color to ensure there is enough contrast for text to be readable).
+Background image to show beneath the next section (blended in with the solid background color to ensure there is enough contrast for text to be readable).
 The image is [scaled to cover](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) the size of the section based on its contents.
 
 Defaults to no image.
 
 **`dark`**
 
-Whether the current section should have a dark background color, instead of the default light background.
+Whether the next section should have a dark background color, instead of the default light background.
 All of your text content in the section will switch from dark to light to stay readable.
 
 Defaults to `false`
 
 **`full`**
 
-Whether to make the current section's content take up the full width of the page.
+Whether to make the next section's content take up the full width of the page.
 This is useful if you have a very detailed [figure](#figure) you want to show, or in combination with a [banner](#banner).
 
 Defaults to `false`.
