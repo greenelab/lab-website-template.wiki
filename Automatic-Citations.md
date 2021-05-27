@@ -90,17 +90,16 @@ It may seem a bit complicated, but the most important thing to know is that you 
 The pipeline works via plugins so it can be extended to support more types of metasources in the future.
 Currently the only metasource plugin we provide is for [ORCID](https://orcid.org/) numbers.
 In the future, we plan to add others, like NCBI and Google Scholar.
-
 If you know a bit about programming in Python, you can write your own plugin.
 For example, perhaps you want to automatically get Professors' publications from a University database.
 
-In more detail:
+In more detail, the basic steps of the pipeline are:
 
 1. You create as many source and metasource `.yaml` input files as you need under `/_data`.
    For example, you might want to split up your sources by year, like `sources-2020.yaml`, `sources-2021.yaml`, etc.
    Or you may want to split up your metasources by type, like `orcid-current-members.yaml` and `orcid-alumni.yaml`.
 2. In `/auto-cite/config.yaml`, you specify the names of the input files and which plugins they get passed to.
-   By default, the auto-cite process 
+   By default, the template just reads regular sources as [described in the basic use section above](#basic-use).
 3. The template uses the plugins compile all of your inputs into a master list of sources
 4. The process continues in the same way as [mentioned above](#basic-use)
 
