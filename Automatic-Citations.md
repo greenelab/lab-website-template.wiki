@@ -1,5 +1,24 @@
 The "main event" of this template is automatic citations.
-It makes citing and maintaining large lists of publications much easier.
+It makes citing and maintaining large lists of publications easy.
+
+## Basics
+
+To make things easier to explain, here are some definitions:
+
+- **source** - a book, article, web page, film, or any other published item you want to cite
+- **metasource** - a single item that lists multiple sources, like how an author's [ORCID number](https://orcid.org/) can be used to get a list of their published works
+- **citation** - a reference to a source, usually containing detailed information about it, like author(s), publisher, publish date, url, issue number, journal, etc.
+
+## Workflow
+
+The diagram below explains how automatic citations work in the template.
+It may seem a bit complicated, but the most important thing to know is that you provide the input (on the left), the template automatically processes the input (in the middle), and outputs complete citations (on the right).
+
+![](https://user-images.githubusercontent.com/8326331/119867215-a765f100-beeb-11eb-8698-2ad4fa337f91.png)
+
+## `sources.yaml`
+
+The easiest and most straightforward way to input sources.
 
 Just provide an id for the paper (and some additional metadata if you want), and the template will fill in the authors, publisher, date, etc. using [Manubot](https://manubot.org/).
 
