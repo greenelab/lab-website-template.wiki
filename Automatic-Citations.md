@@ -75,14 +75,25 @@ To make things easier to explain, here are some definitions:
 - **metasource** - a single item that lists multiple sources, like how an author's [ORCID number](https://orcid.org/) can be used to get a list of their published works
 - **citation** - a reference to a source, usually containing detailed information about it, like author(s), publisher, publish date, url, issue number, journal, etc.
 
-The diagram below explains how automatic citations work in the template.
-It may seem a bit complicated, but the most important thing to know is that you provide the input (on the left), the template automatically processes the input (in the middle), and outputs complete citations (on the right).
+This diagram explains how automatic citations work in the template.
 
 ![](https://user-images.githubusercontent.com/8326331/119867215-a765f100-beeb-11eb-8698-2ad4fa337f91.png)
 
-The automatic citations are constructed with plugins such that they can be extended to include other types of metasources.
-In the future, we plan to add other metasources besides ORCID, like NCBI and Google Scholar.
-If you know a bit about programming in Python, you can write your own plugin, say to get Professors' publications automatically from a University database.
+It may seem a bit complicated, but the most important thing to know is that you provide the input (on the left), the template automatically processes the input (in the middle), and outputs complete citations (on the right).
+
+In more detail:
+
+1. You create as many source and metasource `.yaml` input files as you need under `/_data`.
+   For example, you might want to split up your sources by year, like `sources-2020.yaml`, `sources-2021.yaml`, etc.
+   Or you may want to split up your metasources by type, like `orcid-current-members.yaml` and `orcid-alumni.yaml`.
+2. In `/auto-cite/config.yaml`, you specify the names of the input files and which plugins they get passed to.
+   You can also specify the name of the output file, though beware that the [[citation component | Components#citation ]] assumes it is named `citations.yaml`.
+3. The template uses the plugins compile all of your inputs into a master list of sources
+4. The process continues in the same way as [mentioned above](#basic-use)
+
+Currently the only metasource plugin we provide is for [ORCID](https://orcid.org/) numbers.
+In the future, we plan to add others, like NCBI and Google Scholar.
+If you know a bit about programming in Python, you can write your own plugin. For example, perhaps you want to automatically get Professors' publications from a University database.
 
 #### Cache
 
