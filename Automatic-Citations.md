@@ -11,6 +11,8 @@ If you just want to get started as quickly as possible, follow these instruction
 3. The template will automatically fill in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and save the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml)
 4. The citations can then be displayed in a [[variety of ways | Components]] anywhere on your site
 
+#### `sources.yaml`
+
 _Example:_
 
 ```yaml
@@ -69,11 +71,15 @@ Dates should be in the format `YYYY-MM-DD`.
 
 ## Advanced Use
 
+#### Definitions
+
 To make things easier to explain, here are some definitions:
 
 - **source** - a book, article, web page, film, or any other published item you want to cite
 - **metasource** - a single item that lists multiple sources, like how an author's [ORCID number](https://orcid.org/) can be used to get a list of their published works
 - **citation** - a reference to a source, usually containing detailed information about it, like author(s), publisher, publish date, url, issue number, journal, etc.
+
+#### Pipeline
 
 This diagram explains how automatic citations work in the template.
 
@@ -94,6 +100,36 @@ In more detail:
 Currently the only metasource plugin we provide is for [ORCID](https://orcid.org/) numbers.
 In the future, we plan to add others, like NCBI and Google Scholar.
 If you know a bit about programming in Python, you can write your own plugin. For example, perhaps you want to automatically get Professors' publications from a University database.
+
+#### `orcid.yaml`
+
+_Example:_
+
+```yaml
+# an author
+- orcid: 0000-0002-0208-3730
+  page: tim-member
+
+# another author
+...
+```
+
+**`orcid`**
+
+An [ORCID number](https://orcid.org/) for an author.
+The plugin fetches all known sources associated with the author in the ORCID database.
+
+**`page` or any other field**
+
+You can provide any other field after the `orcid` field, and it will be copied over to the metadata of all the sources returned from that metasource.
+
+One good use of this is to show certain citations on certain pages using the [[list component | Components#list]].
+For example:
+
+You have a list of only your lab's most important papers in `sources.yaml`.
+You also put each lab member's ORCID in `orcid.yaml`, along with their bio page filename, like `page: tim-member`.
+Then, on your research page, you display only citations without a `page` field like `{% include list.html data="citations" component="citation" filter="page: " %}`
+Then, on another page, you display all ORCID citations from a specific team member like `{% include list.html data="citations" component="citation" filter="page: tim-member" %}`.
 
 #### Cache
 
