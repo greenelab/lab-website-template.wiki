@@ -6,10 +6,10 @@ It makes citing and maintaining large lists of publications easy.
 The template comes with a basic setup for automatic citations that should meet the needs of most people.
 If you just want to get started as quickly as possible, follow these instructions.
 
-Input the sources you want to cite in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml), [push the new file to GitHub](Get-Started#edit-your-site), and citations will be automatically generated and saved to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml).
-The citations can then be displayed in a [[variety of ways | Components]] anywhere on your site.
-
-In `sources.yaml`, just provide an id for the paper (and some additional metadata if you want), and the template will fill in the authors, publisher, date, etc. using [Manubot](https://manubot.org/).
+1. For each source you want to cite, just provide an id (and some extra metadata if you want) in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml)
+2. [Push the new file to GitHub](Get-Started#edit-your-site)
+3. The template will automatically fill in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and save the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml)
+4. The citations can then be displayed in a [[variety of ways | Components]] anywhere on your site
 
 _Example:_
 
@@ -43,7 +43,7 @@ An identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv
 
 **`image`**
 
-Url to a striking image for the source.
+Url to a [[striking image | Tips]] for the source.
 
 **`tags`**
 
@@ -65,7 +65,7 @@ See the [[link component | Components#link]].
 
 In rare cases, you may want to override information that Manubot generates for the citation.
 Any field you manually put in the input will be passed through untouched to the output.
-Dates should be `YYYY-MM-DD`.
+Dates should be in the format `YYYY-MM-DD`.
 
 ## Advanced Use
 
