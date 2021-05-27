@@ -1,30 +1,15 @@
 The "main event" of this template is automatic citations.
 It makes citing and maintaining large lists of publications easy.
 
-## Basics
+## Basic Use
 
-To make things easier to explain, here are some definitions:
-
-- **source** - a book, article, web page, film, or any other published item you want to cite
-- **metasource** - a single item that lists multiple sources, like how an author's [ORCID number](https://orcid.org/) can be used to get a list of their published works
-- **citation** - a reference to a source, usually containing detailed information about it, like author(s), publisher, publish date, url, issue number, journal, etc.
-
-## Workflow
-
-The diagram below explains how automatic citations work in the template.
-It may seem a bit complicated, but the most important thing to know is that you provide the input (on the left), the template automatically processes the input (in the middle), and outputs complete citations (on the right).
-
-![](https://user-images.githubusercontent.com/8326331/119867215-a765f100-beeb-11eb-8698-2ad4fa337f91.png)
-
-## `sources.yaml`
-
-The easiest and most straightforward way to input sources.
-
-Just provide an id for the paper (and some additional metadata if you want), and the template will fill in the authors, publisher, date, etc. using [Manubot](https://manubot.org/).
+The template comes with a basic setup for automatic citations that should meet the needs of most people.
+If you just want to get started as quickly as possible, follow these instructions.
 
 Input the sources you want to cite in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml), [push the new file to GitHub](Get-Started#edit-your-site), and citations will be automatically generated and saved to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml).
+The citations can then be displayed in a [[variety of ways | Components]] anywhere on your site.
 
-The citations then can be displayed in a [[variety of ways | Components]].
+In `sources.yaml`, just provide an id for the paper (and some additional metadata if you want), and the template will fill in the authors, publisher, date, etc. using [Manubot](https://manubot.org/).
 
 _Example:_
 
@@ -82,7 +67,24 @@ In rare cases, you may want to override information that Manubot generates for t
 Any field you manually put in the input will be passed through untouched to the output.
 Dates should be `YYYY-MM-DD`.
 
-## Cache
+## Advanced Use
+
+To make things easier to explain, here are some definitions:
+
+- **source** - a book, article, web page, film, or any other published item you want to cite
+- **metasource** - a single item that lists multiple sources, like how an author's [ORCID number](https://orcid.org/) can be used to get a list of their published works
+- **citation** - a reference to a source, usually containing detailed information about it, like author(s), publisher, publish date, url, issue number, journal, etc.
+
+The diagram below explains how automatic citations work in the template.
+It may seem a bit complicated, but the most important thing to know is that you provide the input (on the left), the template automatically processes the input (in the middle), and outputs complete citations (on the right).
+
+![](https://user-images.githubusercontent.com/8326331/119867215-a765f100-beeb-11eb-8698-2ad4fa337f91.png)
+
+The automatic citations are constructed with plugins such that they can be extended to include other types of metasources.
+In the future, we plan to add other metasources besides ORCID, like NCBI and Google Scholar.
+If you know a bit about programming in Python, you can write your own plugin, say to get Professors' publications automatically from a University database.
+
+#### Cache
 
 If you have [hundreds of sources](https://greenelab.com/research/), generating the citations for all of them can take a while.
 To save time, when going through the list of source, the template skips ones that are already in [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml) (that have the same `id` field).
