@@ -87,19 +87,38 @@ This diagram explains how automatic citations work in the template.
 
 It may seem a bit complicated, but the most important thing to know is that you provide the input (on the left), the template automatically processes the input (in the middle), and outputs complete citations (on the right).
 
+The pipeline works via plugins so it can be extended to support more types of metasources in the future.
+Currently the only metasource plugin we provide is for [ORCID](https://orcid.org/) numbers.
+In the future, we plan to add others, like NCBI and Google Scholar.
+
+If you know a bit about programming in Python, you can write your own plugin.
+For example, perhaps you want to automatically get Professors' publications from a University database.
+
 In more detail:
 
 1. You create as many source and metasource `.yaml` input files as you need under `/_data`.
    For example, you might want to split up your sources by year, like `sources-2020.yaml`, `sources-2021.yaml`, etc.
    Or you may want to split up your metasources by type, like `orcid-current-members.yaml` and `orcid-alumni.yaml`.
 2. In `/auto-cite/config.yaml`, you specify the names of the input files and which plugins they get passed to.
-   You can also specify the name of the output file, though beware that the [[citation component | Components#citation ]] assumes it is named `citations.yaml`.
+   By default, the auto-cite process 
 3. The template uses the plugins compile all of your inputs into a master list of sources
 4. The process continues in the same way as [mentioned above](#basic-use)
 
-Currently the only metasource plugin we provide is for [ORCID](https://orcid.org/) numbers.
-In the future, we plan to add others, like NCBI and Google Scholar.
-If you know a bit about programming in Python, you can write your own plugin. For example, perhaps you want to automatically get Professors' publications from a University database.
+#### `config.yaml`
+
+_Example:_
+
+```yaml
+plugins:
+  - name: orcid
+    input:
+      - ../_data/orcid.yaml
+  - name: sources
+    input:
+      - ../_data/sources.yaml
+
+output: ../_data/citations.yaml
+```
 
 #### `orcid.yaml`
 
@@ -121,7 +140,7 @@ The plugin fetches all known sources associated with the author in the ORCID dat
 
 **`page` or any other field**
 
-You can provide any other field after the `orcid` field, and it will be copied over to the metadata of all the sources returned from that metasource.
+You can provide any other field besides the `orcid` field, and it will be attached to each citation generated from that metasource.
 
 One good use of this is to show certain citations on certain pages using the [[list component | Components#list]].
 For example:
