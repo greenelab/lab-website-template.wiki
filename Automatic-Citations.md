@@ -1,4 +1,4 @@
-The "main event" of this template is probably the automatic citations.
+The "main event" of this template is automatic citations.
 It makes citing and maintaining large lists of publications much easier.
 
 Just provide an id for the paper (and some additional metadata if you want), and the template will fill in the authors, publisher, date, etc. using [Manubot](https://manubot.org/).
