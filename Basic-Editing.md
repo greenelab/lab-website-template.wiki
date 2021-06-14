@@ -155,7 +155,7 @@ This field needs to be set correctly for your website to appear correctly, and f
 
 Examples:
 
-- If you named your repo [[normally | Get Started#set-up-your-site]], like `https://your-lab.github.io/your-lab-website`, set this to whatever you named your repo, with a preceding forward slash, like `/your-lab-website`.
+- If you set up your site [[normally | Get Started#set-up-your-site]], like `https://your-lab.github.io/your-lab-website`, set this to whatever you named your repo, with a preceding forward slash, like `/your-lab-website`.
 - If you are making a [GitHub user site](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites), like `https://your-lab.github.io/`, set this to `""`, and make sure you've [named your repo accordingly](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites).
 -  If your site has a custom domain, like `https://your-lab.com/`, set this to `""`.
 
