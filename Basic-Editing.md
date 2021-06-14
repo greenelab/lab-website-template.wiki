@@ -150,12 +150,14 @@ Defaults to `true`.
 **`baseurl`**
 
 Tells Jekyll what directory, relative to the root, your site is being hosted from.
-If your site is being hosted at the root — like `https://some-custom-domain.com/` or `https://your-lab.github.io/` — set this to blank like `""`.
-If your site is being hosted in some sub-folder — like `https//your-lab.github.io/your-lab-website` — set this to the name of the folder with a preceding forward slash like `/your-lab-website`.
-
-To start, you should set this to whatever you named your repo, because by default your site [[will be published | Get Started#publish-your-site]] at a url like `https://your-lab.github.io/your-lab-website/`.
-
+Basically, this is the part of the url that is _after_ the domain but _before_ the sub-pages on your site, like `https://some-domain.com/BASEURL/about-page`.
 This field needs to be set correctly for your website to appear correctly, and for links between different pages on your site to work.
+
+Examples:
+
+- If you named your repo [[normally | Get Started#set-up-your-site]], set this to whatever you named your repo, with a preceding forward slash, like `/your-lab-website`.
+- If you are making a [GitHub user site](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites), set this to `""`, and make sure you've [named your repo accordingly](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites).
+-  If your site has a custom domain, like `https://your-lab.com/`, set this to `""`.
 
 **`links`**
 
