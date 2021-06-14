@@ -71,7 +71,6 @@ And, it's easy and cheap to set up:
        This is slightly different for each company; they should have their own instructions on how to do it.
     3. Set the `custom domain` field in the settings of your repo.
 2. In the [[config file | Basic Editing#config-file]], set `baseurl` to `""`, and [publish the changes](#edit-your-site).
-  This is to make the template assume that the root of your site is at `your-new-domain.com/` instead of, for example, `your-lab.github.io/your-lab-website`.
 
 ## Update the template
 
