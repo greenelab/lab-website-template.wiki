@@ -149,11 +149,13 @@ Defaults to `true`.
 
 **`baseurl`**
 
-Tells Jekyll what directory your site is being hosted from, e.g. `some-domain.com/` vs `some-domain.com/some-folder`.
-This is necessary for links between different pages on your site to work.
+Tells Jekyll what directory, relative to the root, your site is being hosted from.
+If your site is being hosted at the root — like `https://some-custom-domain.com/` or `https://your-lab.github.io/` — set this to blank like `""`.
+If your site is being hosted in some sub-folder — like `https//your-lab.github.io/your-lab-website` — set this to the name of the folder with a preceding forward slash like `/your-lab-website`.
 
 To start, you should set this to whatever you named your repo, because by default your site [[will be published | Get Started#publish-your-site]] at a url like `https://your-lab.github.io/your-lab-website/`.
-If you're [[hooking up a custom domain | Get Started#hook-up-a-custom-domain]] or otherwise hosting your site from the root directory, set this to `""`.
+
+This field needs to be set correctly for your website to appear correctly, and for links between different pages on your site to work.
 
 **`links`**
 
