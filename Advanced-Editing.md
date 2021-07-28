@@ -8,7 +8,6 @@ Make sure you [[know what you're doing | Background Knowledge]]!
 - [🎞️ Layouts](#layouts)
 - [🧱 Includes](#includes)
 - [🔌 Plugins](#plugins)
-- [📁 Collection Folders](#collection-folders)
 - [🚧 Build Site Locally](#build-site-locally)
 - [📇 Build Citations Locally](#build-citations-locally)
 - [⬜ Whitespace Quirks](#whitespace-quirks)
