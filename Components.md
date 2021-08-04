@@ -341,7 +341,7 @@ Left/right column content.
 ## Citation
 
 A citation for a particular source, with publication title, authors, publisher, date, thumbnail, tags, and extra links.
-See [[Automatic Citations | Automatic-Citations]].
+See [[Automatic Citations | Automatic Citations]].
 
 ```markdown
 {%
@@ -360,7 +360,7 @@ The component finds this id in `/_data/citations.yaml` and automatically display
 
 The style variation of the citation.
 
-Set to `rich` to include [[thumbnail, tags, and extra links | Automatic-Citations]].
+Set to `rich` to include [[thumbnail, tags, and extra links | Automatic Citations]].
 
 Defaults to a plain card with publication title, authors, publisher, and date.
 
@@ -468,17 +468,17 @@ Takes any list, filters it, and displays each item with as a component of your c
 ```markdown
 {%
   include list.html
-  data="tools"
-  component="card"
+  data="citations"
+  component="citation"
   filters="group: featured"
-  style="small"
+  style="rich"
 %}
 ```
 
 **`data`**
 
-The name of the [[set of items | Basic Editing#Data and Collections]] to loop through.
-Can be the name of a file in `/_data` (without the extension), or a collection (e.g. "posts" or "members").
+The name of the [[set of items | Basic Editing#data-and-collections]] to loop through.
+Can be the name of a file in `/_data` without the extension (such as `citations`), or a collection (such as `posts` or `members`).
 
 If your list has `date` fields, it is also sorted from newest to oldest, and grouped into [sections](#section) by year.
 
