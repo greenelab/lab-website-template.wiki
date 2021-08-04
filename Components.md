@@ -462,6 +462,7 @@ Filename of the blog post (without `YYYY-MM-DD` date prefix or `.md` extension).
 ## List
 
 A generic and flexible way to automatically list large sets of items.
+Takes any list, filters it, and displays each item with as a component of your choice.
 
 ```markdown
 {%
@@ -482,7 +483,7 @@ If your list has `date` fields, it is also sorted from newest to oldest, and gro
 
 **`component`**
 
-The component to use for each item in the list, such as a [card](#card), [portrait](#portrait), etc.
+The component to show for each item in the list, such as a [card](#card), [portrait](#portrait), etc.
 
 Whichever component you use will expect each item in the list to have fields that match the component's parameters (except for the `style` parameter, see below).
 For example, the [card component](#card) will look for `image`, `name`, `tags`, etc. on the item.
@@ -519,7 +520,7 @@ Then show a list of former team members with smaller portraits.
 {% include list.html data="posts" component="post-excerpt" filters="category: " %}
 ```
 
-Show blog posts with the category `story`, then ones with `workshop`, then finally ones with no specified `category` at all.
+Show blog posts with the category `story`, then ones with `workshop`, then finally ones with no specified `category` at all (that is, all the rest).
 
 ```markdown
 {% include list.html data="events" component="card" filters="date: ~2020" %}
