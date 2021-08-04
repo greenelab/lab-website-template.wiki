@@ -341,6 +341,7 @@ Left/right column content.
 ## Citation
 
 A citation for a particular source, with publication title, authors, publisher, date, thumbnail, tags, and extra links.
+See [[Automatic Citations | Automatic-Citations]].
 
 ```markdown
 {%
@@ -359,7 +360,7 @@ The component finds this id in `/_data/citations.yaml` and automatically display
 
 The style variation of the citation.
 
-Set to `rich` to include [[thumbnail, tags, and extra links | Basic-Editing#automatic-citations]].
+Set to `rich` to include [[thumbnail, tags, and extra links | Automatic-Citations]].
 
 Defaults to a plain card with publication title, authors, publisher, and date.
 
