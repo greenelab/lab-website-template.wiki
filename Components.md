@@ -68,7 +68,7 @@ Defaults to `false`
 
 **`full`**
 
-Whether to make the next section's content take up the full width of the page.
+Whether to make the next section's content take up the full width of the page and full height of the section (i.e. no padding/margins).
 This is useful if you have a very detailed [figure](#figure) you want to show, or in combination with a [banner](#banner).
 
 Defaults to `false`.
@@ -79,7 +79,7 @@ A basic, full-width image.
 If used in combination with a `full` [section component](#section), it spans the entire width of the page.
 
 Similar to using a [section component](#section) with a `background`, except that the image isn't altered to maintain contrast for text readability (because no content can be put on top of this component).
-Also, with the former, you may not see the full image.
+Also, with the former, you may not always see the full image.
 With this, you will always see the full image, in the original aspect ratio.
 
 ```markdown
