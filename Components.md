@@ -36,7 +36,7 @@ The sections span the entire width of the page, and have alternating white and l
 
 Use this component to create a section break (i.e. end the previous section and start a new one) and style the next section.
 
-Empty sections are removed, so if you want to style the first section on a page, just put this component before any other content.
+Empty sections are automatically removed, so if you want to style the first section on a page, just put this component before any other content.
 
 ```markdown
 
