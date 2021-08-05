@@ -7,6 +7,7 @@ However, the template tries to make things as simple as possible, and if you're 
 - **[Git](https://try.github.io/)** is a way of tracking and making changes to code and other content in repos using a [command line](https://en.wikipedia.org/wiki/Command-line_interface).
 - **[GitHub](https://github.com/)** is an online place to store, view, track, share, and collaborate on code and other content in repos.
   You can make simple changes to your code on the GitHub website itself, but for other changes you'll need to use [Git](https://git-scm.com/).
+  [Here is a handy guide](https://guides.github.com/introduction/flow/) that explains the basics of how Git and GitHub are typically used together in a workflow.
 - **[GitHub Pages](https://pages.github.com/)** (or _gh-pages_ for short) is a service built-in to GitHub that can host a website for you, for free.
   No need to buy monthly hosting from GoDaddy!
   Put the source code for your website in a repo, turn on GitHub Pages, and the site will go live.
