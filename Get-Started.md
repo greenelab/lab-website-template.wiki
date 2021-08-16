@@ -43,9 +43,11 @@ There are a few choices you have for what url your site appears at.
 
 Choose which url above you like best, set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] accordingly, and [publish the changes](#edit-your-site).
 
-If you're doing a **user/organization site**, you'll also have to rename your repo `your-lab.github.io` (where `your-lab` is your GitHub user or organization name) [per GitHub requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites).
+If you're doing a **project site**, `your-lab-website` just refers to whatever you named the repo for your site.
 
-If you're doing a **custom url/domain**, you'll also have to follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
+If you're doing a **user/organization site**, you have to specifically rename your repo `your-lab.github.io` (where `your-lab` is your GitHub user or organization name) [per GitHub requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites).
+
+If you're doing a **custom url/domain**, you also have to follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
 In summary:
   1. Purchase a domain name from a reputable service, such as Google Domains, Namecheap, etc.
   2. Point your domain name provider to GitHub Pages using an `A` record.
