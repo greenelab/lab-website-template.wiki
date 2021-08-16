@@ -30,7 +30,7 @@ This is what you'll have by default after enabling GitHub Pages (if you didn't c
 A cleaner url, but requires you to name your repo specifically.
 
 1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) to `your-lab.github.io` (where `your-lab` is your GitHub user or organization name) [per GitHub requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)
-2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] to `/` or `""`
+2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] to `""`
 3. [Publish the changes](#edit-your-site).
 
 **`https://your-lab.com/`** (a custom url/domain)
@@ -44,7 +44,7 @@ In summary:
     2. Point your domain name provider to GitHub Pages using an `A` record.
        This is slightly different for each company; they should have their own instructions on how to do it.
     3. Set the `custom domain` field in the settings of your repo (creates a `CNAME` file)
-2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] to `/` or `""`
+2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] to `""`
 3. [Publish the changes](#edit-your-site).
 
 ## Set up previews
