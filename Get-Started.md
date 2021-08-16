@@ -9,25 +9,25 @@ To set up the basics of your site, follow these one-time instructions.
 3. [Name your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) something like `your-lab-website` to avoid confusion with the template itself
 4. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo to allow automatic citations
 5. [Enable GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) on your repo with the default settings (`main` and `/root`)
-6. Your site should be live at something like `https://your-lab.github.io/your-lab-website` (GitHub should [say exactly where](https://docs.github.com/assets/images/help/pages/click-pages-url-to-preview.png))
-7. [Set up your site's url](#set-up-your-url)
+6. [Set up your site's url](#set-up-your-url)
+7. Your site should be live!
 
 ## Set up your url
 
-There are a few choices you have for what url your site appears at.
-Choose which one you like best below, and follow the given one-time instructions.
+There are a few choices you have for where your live site appears.
+Choose which example url below you like best and follow the given one-time instructions.
 
 **`https://your-lab.github.io/your-lab-website`** (a "GitHub project site")
 
 The simplest option.
-If you just followed the [basic setup](#set-up-your-site) above, this is what you'll have by default after enabling GitHub Pages.
+This is what you'll have by default after enabling GitHub Pages (if you didn't configure anything else).
 
 1. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] to `/your-lab-website` (where `your-lab-website` is what you named your repo)
 2. [Publish the changes](#edit-your-site).
 
 **`https://your-lab.github.io/`** (a "GitHub user/organization site")
 
-A cleaner url, but requires you name your repo specifically.
+A cleaner url, but requires you to name your repo specifically.
 
 1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) to `your-lab.github.io` (where `your-lab` is your GitHub user or organization name) [per GitHub requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)
 2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] to `/` or `""`
