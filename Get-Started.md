@@ -7,7 +7,7 @@
 3. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository#:~:text=On%20GitHub%2C%20navigate%20to%20the,Click%20Rename.) to something other than `lab-website-template` to avoid confusion with the template itself
 4. [Enable GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) on your repo with the default settings (`main` and `/root`) to make your site live
 5. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo to allow automatic citations
-6. [Set your `baseurl` appropriately](#set-baseurl) and publish the changes
+6. [Set your url](#set-your-url)
 7. Your site should be live
 
 #### Previewing changes
@@ -41,9 +41,9 @@ Choose which one you prefer below and follow the given steps.
 
 _Example url_: `https://your-lab.github.io/your-lab-website`
 
-If you've just followed the [basic setup steps above](#set-up-your-site), this is where your site will be after enabling GitHub Pages by default, where the latter part of the url is what you named your repo
+If you've just followed the [basic setup steps above](#set-up-your-site), this is where your site will be after enabling GitHub Pages by default, where `your-lab-website` is what you named your repo.
 
-1. In [[your site configuration | Basic Editing#config-file]], set `baseurl` to your repo name, with a forward slash, like `/your-lab-website`, and [publish the changes](#edit-your-site)
+1. In [[your site configuration | Basic Editing#config-file]], set `baseurl` to your repo name with a preceding forward slash, like `/your-lab-website`, and [publish the changes](#edit-your-site)
 
 #### GitHub "user/organization" site
 
@@ -51,15 +51,14 @@ _Example url_: `https://your-lab.github.io/`
 
 A slightly cleaner url than a "project" site, where `your-lab` is your GitHub user or organization name.
 
-1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository#:~:text=On%20GitHub%2C%20navigate%20to%20the,Click%20Rename.) `your-lab.github.io`, [per GitHub requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)
+1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository#:~:text=On%20GitHub%2C%20navigate%20to%20the,Click%20Rename.) [according to GitHub requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites) for a user/organization site
 2. In [[your site configuration | Basic Editing#config-file]], set `baseurl` to `""` and [publish the changes](#edit-your-site)
 
 #### Custom url/domain
 
-_Example url_: `https://your-lab.com`
+_Example url_: `https://your-lab.com/`
 
-Having a custom url/domain, like [greenelab.com](https://greenelab.com), looks professional and is good for your brand.
-And, it's easy and cheap to set up:
+Having a custom url/domain, like [greenelab.com](https://greenelab.com), looks professional, is good for your brand, and is easy and cheap to set up.
 
 1. Follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
    In summary:
