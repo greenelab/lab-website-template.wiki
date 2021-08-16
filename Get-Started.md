@@ -9,7 +9,7 @@
 5. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo to allow automatic citations
 6. In the [[config file | Basic Editing#config-file]], set `baseurl` whatever you named your site repo, e.g. `/your-lab-website`, and [publish the changes](#edit-your-site)
 7. Your site should be live at a url like `https://your-lab.github.io/your-lab-website/`
-8. [Set up a custom url/domain/cname file](#set-up-a-custom-url) if you want
+8. [Set up a custom url/domain file](#set-up-a-custom-url) if you want
 
 #### Previewing changes
 
@@ -70,7 +70,7 @@ And, it's easy and cheap to set up:
     1. Purchase a domain name from a reputable service, such as Google Domains, Namecheap, etc.
     2. Point your domain name provider to GitHub Pages using an `A` record.
        This is slightly different for each company; they should have their own instructions on how to do it.
-    3. Set the `custom domain` field in the settings of your repo.
+    3. Set the `custom domain` field in the settings of your repo (creates a `CNAME` file).
 2. In the [[config file | Basic Editing#config-file]], set `baseurl` to `""`, and [publish the changes](#edit-your-site).
 
 ## Update the template
