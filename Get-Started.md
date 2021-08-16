@@ -4,11 +4,12 @@
 2. Start your copy of this template in one of two ways:
     1. [Create a new repo from this template under your account](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template) with the <img src="https://user-images.githubusercontent.com/8326331/106949308-c4877180-66fa-11eb-9300-9468cb8a6aaa.png" height="20px" alt="Use this template"/> button (leave `Include all branches` unchecked), if you want a fresh copy of the template and a clean break
     2. [Make a fork of this repo under your account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) with the <img src="https://user-images.githubusercontent.com/8326331/106949309-c4877180-66fa-11eb-86fd-d0a2741e49d0.png" height="20px" alt="Fork"/> button, if you want to more easily [update your template version](#update-the-template) and you're okay with having the [the development of this template](https://github.com/greenelab/lab-website-template/commits/main) in your [commit history](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History)
-3. [Name](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository#:~:text=On%20GitHub%2C%20navigate%20to%20the,Click%20Rename.) your repo something like `your-lab-website` to avoid confusion with the template itself
+3. [Name your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository#:~:text=On%20GitHub%2C%20navigate%20to%20the,Click%20Rename.) something like `your-lab-website` to avoid confusion with the template itself
 4. [Enable GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) on your repo with the default settings (`main` and `/root`) to make your site live
 5. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo to allow automatic citations
 6. In the [[config file | Basic Editing#config-file]], set `baseurl` whatever you named your site repo, e.g. `/your-lab-website`, and [publish the changes](#edit-your-site)
 7. Your site should be live at a url like `https://your-lab.github.io/your-lab-website/`
+8. [Set up a custom url/domain/cname file](#set-up-a-custom-url) if you want
 
 #### Previewing changes
 
@@ -59,9 +60,9 @@ This workflow is the easiest and requires no installation, but only allows chang
 
 This approach requires installing and experience with Git, but is usually easier for larger edits.
 
-## Hook up a custom domain
+## Set up a custom url
 
-Having a custom domain, like [greenelab.com](https://greenelab.com), looks professional and is good for your brand.
+Having a custom url/domain, like [greenelab.com](https://greenelab.com), looks professional and is good for your brand.
 And, it's easy and cheap to set up:
 
 1. Follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
