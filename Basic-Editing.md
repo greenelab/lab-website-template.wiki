@@ -153,7 +153,15 @@ Tells Jekyll what directory, relative to the root, your site is being hosted fro
 Basically, this is the part of the url that is _after_ the domain but _before_ the sub-pages on your site, like `https://some-domain.com/BASEURL/about-page`.
 This field needs to be set correctly for your website to appear correctly, and for links between different pages on your site to work.
 
-See [["Set your url" | Get Started#set-your-url]] for more information.
+_Example:_
+
+|                                     | **Url**                                       | `baseurl`           |
+|-------------------------------------|-----------------------------------------------|---------------------|
+| **GitHub "project" site**           | `https://your-lab.github.io/your-lab-website` | `/your-lab-website` |
+| **GitHub "user/organization" site** | `https://your-lab.github.io/`                 | `/` or `""`         |
+| **Custom url/domain**               | `https://your-lab.com/`                       | `/` or `""`         |
+
+[[See here | Get Started#set-up-your-url]] for more information.
 
 **`links`**
 
