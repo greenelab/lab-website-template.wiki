@@ -1,6 +1,6 @@
 ## Set up your site
 
-#### Basic setup
+To set up the basics of your site, follow these one-time instructions.
 
 1. [Make a GitHub account](https://github.com/join)
 2. Start your copy of this template in one of two ways:
@@ -12,42 +12,50 @@
 6. Your site should be live, and [GitHub should say something](https://docs.github.com/assets/images/help/pages/click-pages-url-to-preview.png) like `✔️ Your site is published at https://your-lab.github.io/your-lab-website`
 7. [Change your site's url](#set-up-your-url) if you want to
 
-#### Set up your url
+## Set up your url
 
 There are a few choices you have for what url your site appears at.
+Choose which one you like best below, and follow the given one-time instructions.
 
-|                                     | **Url**                                       | `baseurl`           |
-|-------------------------------------|-----------------------------------------------|---------------------|
-| **GitHub "project" site**           | `https://your-lab.github.io/your-lab-website` | `/your-lab-website` |
-| **GitHub "user/organization" site** | `https://your-lab.github.io/`                 | `/` or `""`         |
-| **Custom url/domain**               | `https://your-lab.com/`                       | `/` or `""`         |
+**GitHub "project" site** 
 
-To set this up, follow these one-time steps:
+_Example:_ `https://your-lab.github.io/your-lab-website`
 
-1. Choose which url above you like best
-2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] accordingly
+If you followed the [basic setup](#basic-setup) above, this is what you'll have by default after enabling GitHub Pages.
+`your-lab-website` just refers to whatever you named your repo.
+
+1. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] to `/your-lab-website`
+2. [Publish the changes](#edit-your-site).
+
+**GitHub "user/organization" site**
+
+_Example:_  `https://your-lab.github.io/`
+
+A cleaner url than a project site, but requires you name your repo specifically.
+
+1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) to `your-lab.github.io` (where `your-lab` is your GitHub user or organization name) [per GitHub requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)
+2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] to `/` or `""`
 3. [Publish the changes](#edit-your-site).
 
-#### Additional steps
+**Custom url/domain** 
 
-If you followed the [basic setup](#basic-setup), you'll have a **project site** by default, where `your-lab-website` just refers to whatever you named your repo.
-No additional steps required.
+_Example:_ `https://your-lab.com/`
 
-If you're doing a **user/organization site**, you have to specifically [rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) to `your-lab.github.io` (where `your-lab` is your GitHub user or organization name) [per GitHub requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites).
+Having a custom url/domain, like [greenelab.com](https://greenelab.com), looks professional, is good for your brand, and is easy and cheap to set up.
 
-If you're doing a **custom url/domain**, you also have to follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
+1. Follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
 In summary:
   1. Purchase a domain name from a reputable service, such as Google Domains, Namecheap, etc.
   2. Point your domain name provider to GitHub Pages using an `A` record.
      This is slightly different for each company; they should have their own instructions on how to do it.
   3. Set the `custom domain` field in the settings of your repo (creates a `CNAME` file)
+2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] to `/` or `""`
+3. [Publish the changes](#edit-your-site).
 
-Having a custom url/domain, like [greenelab.com](https://greenelab.com), looks professional, is good for your brand, and is easy and cheap to set up.
-
-#### Set up previews
+## Set up previews
 
 When you or someone on your team wants to make changes to your website, you'll likely want a convenient way to 👁️ preview and ✏️ review the changes before publishing them.
-To set this up, follow these one-time steps:
+To set this up, follow these one-time instructions:
 
 1. [Make a Netlify account](https://app.netlify.com/signup)
 2. [Hook up Netlify to your website repo](https://www.netlify.com/blog/2016/09/29/a-step-by-step-guide-deploying-on-netlify/)
