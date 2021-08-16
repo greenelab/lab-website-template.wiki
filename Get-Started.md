@@ -36,11 +36,11 @@ A cleaner url, but you must name your repo specifically.
 **`https://your-lab.com/`** (a custom url/domain)
 
 The best option, if you can afford it.
-It looks professional, is good for your brand, and is easy and cheap to set up (`.com`s are usually only about $10 per year).
+It looks professional, it's easier to remember, and it's easy and cheap to set up (`.com`s are usually only about $10 per year).
 
 1. Follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
 In summary:
-    1. Purchase a domain name from a reputable service, such as Google Domains, Namecheap, etc.
+    1. Purchase a domain name from a reputable service
     2. Point your domain name provider to GitHub Pages using an `A` record.
        This is slightly different for each company; they should have their own instructions on how to do it.
     3. Set the `custom domain` field in the settings of your repo (creates a `CNAME` file)
