@@ -35,17 +35,15 @@ You can use this to [prevent merging/publishing](https://docs.github.com/en/gith
 
 There are a few choices you have for what url your site appears at.
 
-|                                     | **Url**                                       | `baseurl`           | **Repo Name**        |
-|-------------------------------------|-----------------------------------------------|---------------------|----------------------|
-| **GitHub "project" site**           | `https://your-lab.github.io/your-lab-website` | `/your-lab-website` | `your-lab-website`   |
-| **GitHub "user/organization" site** | `https://your-lab.github.io/`                 | `/` or `""`         | `your-lab.github.io` |
-| **Custom url/domain**               | `https://your-lab.com/`                       | `/` or `""`         | `your-lab-website`   |
-
-Where `your-lab` is your GitHub user or organization name and `your-lab-website` is an example of a repo name for your site.
+|                                     | **Url**                                       | `baseurl`           |
+|-------------------------------------|-----------------------------------------------|---------------------|
+| **GitHub "project" site**           | `https://your-lab.github.io/your-lab-website` | `/your-lab-website` |
+| **GitHub "user/organization" site** | `https://your-lab.github.io/`                 | `/` or `""`         |
+| **Custom url/domain**               | `https://your-lab.com/`                       | `/` or `""`         |
 
 Choose which url above you like best, set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] accordingly, and [publish the changes](#edit-your-site).
 
-If you're doing a **user/organization site**, you'll also have to rename your repo `your-lab.github.io` [per GitHub requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites).
+If you're doing a **user/organization site**, you'll also have to rename your repo `your-lab.github.io` (where `your-lab` is your GitHub user or organization name) [per GitHub requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites).
 
 If you're doing a **custom url/domain**, you'll also have to follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
 In summary:
