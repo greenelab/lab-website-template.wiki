@@ -36,7 +36,7 @@ A cleaner url, but you must name your repo specifically.
 **`https://your-lab.com/`** (a custom url/domain)
 
 The best option, if you can afford it.
-It looks professional, is good for your brand, and is easy and cheap to set up.
+It looks professional, is good for your brand, and is easy and cheap to set up (`.com`s are usually only about $10 per year).
 
 1. Follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
 In summary:
