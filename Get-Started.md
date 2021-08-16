@@ -27,7 +27,7 @@ This is what you'll have by default after enabling GitHub Pages (if you didn't c
 
 **`https://your-lab.github.io/`** (a "GitHub user/organization site")
 
-A cleaner url, but requires you to name your repo specifically.
+A cleaner url, but you must name your repo specifically.
 
 1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) to `your-lab.github.io` (where `your-lab` is your GitHub user or organization name) [per GitHub requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)
 2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] to `""`
