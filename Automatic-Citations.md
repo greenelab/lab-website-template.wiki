@@ -8,7 +8,7 @@ If you just want to get started as quickly as possible, follow these instruction
 
 1. For each source you want to cite, just provide an id (and some extra metadata if you want) in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml)
 2. [Push the new file to GitHub](Get-Started#edit-your-site).
-   If you're using a fork, **[enable GitHub actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the FORK, BEFORE opening the pull request**, otherwise automatic citations might not work
+   If working from a fork, **[enable GitHub actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the FORK, BEFORE opening the pull request**, otherwise automatic citations might not work
 3. The template will automatically fill in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and save the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml)
 4. The citations can then be displayed in a [[variety of ways | Components]] anywhere on your site
 
