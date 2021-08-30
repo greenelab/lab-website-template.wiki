@@ -78,7 +78,7 @@ To make things easier to explain, here are some definitions:
 
 - **source** - a book, article, web page, film, or any other published item you want to cite
 - **metasource** - a single item that lists multiple sources, like how an author's [ORCID number](https://orcid.org/) can be used to get a list of their published works
-- **citation** - a reference to a source, usually containing detailed information about it, like author(s), publisher, publish date, url, issue number, journal, etc.
+- **citation** - detailed information about a source, like author(s), publisher, publish date, url, issue number, journal, etc.
 
 #### Pipeline
 
