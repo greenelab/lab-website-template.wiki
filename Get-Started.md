@@ -88,7 +88,7 @@ This workflow is the easiest and requires no installation, but only allows chang
     1. Make changes directly to the `main` branch of your website repo (_publishes changes immediately_)
     2. Make changes to another branch (e.g. `add-sarah-bio`) of your website repo (_allows previewing changes before publishing_)
     3. Make changes to a fork of your website repo (_allows previewing changes before publishing_)
-3. If you're using a fork, **[enable GitHub actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the FORK, BEFORE opening the pull request**, otherwise automatic citations may not work
+3. If you're using a fork, **[enable GitHub actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the FORK, BEFORE opening the pull request**, otherwise automatic citations might not work
 4. [Clone](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository) the repo to your computer
 5. Edit the cloned site on your computer with your favorite [text editor](https://code.visualstudio.com/)
 6. [Commit and push the changes with Git](https://docs.github.com/en/github/managing-files-in-a-repository/managing-files-using-the-command-line)
