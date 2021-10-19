@@ -10,7 +10,7 @@ If you just want to get started as quickly as possible, follow these instruction
 2. [Push the new file to GitHub](Get-Started#edit-your-site).
    If working from a fork, **[enable GitHub actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the FORK, BEFORE opening the pull request**, otherwise automatic citations might not work
 3. The template will automatically fill in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and save the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml)
-4. The citations can then be displayed in a [[variety of ways | Components]] anywhere on your site
+4. Citation(s) in this file can then be displayed in a [[variety of ways | Components]] anywhere on your site
 
 #### `sources.yaml`
 
@@ -66,11 +66,12 @@ See the [[link component | Components#link]].
 
 **`date` / `authors` / `publisher` / other**
 
-You can also manually input citations by simply adding fields to a source.
+You can also manually input a citation by simply adding fields to a source.
 In fact, any field you put on a source will be passed through untouched to the output citation.
-You may want to do this if Manubot generates some faulty information for a particular source\*, or if Manubot can't generate any citation info for a source\*\*.
 
-When doing this, just make sure to put information in the format that the template expects.
+You may want to do this if Manubot generates some faulty information for a particular source\* and you want to override it, or if Manubot can't generate any citation info for a source\*\* and you want to fill it in yourself.
+
+When doing this, just make sure to format the info in the way that the template expects.
 See [`citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml) for reference.
 In particular, authors should be an array/list of full names, and dates should be in the format `"YYYY-MM-DD"`.
 
@@ -109,7 +110,8 @@ In more detail, the basic steps of the pipeline are:
 2. In `/auto-cite/config.yaml`, you specify the names of the input files and which plugins they get passed to.
    By default, the template just reads regular sources as [described in the basic use section above](#basic-use).
 3. The template uses the plugins compile all of your inputs into a master list of sources
-4. The process continues in the same way as [mentioned above](#basic-use)
+4. The template automatically fills in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and saves the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml)
+5. The [[component of your choice | Components]] can read the citation(s) and display it on your site
 
 #### `config.yaml`
 
