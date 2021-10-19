@@ -6,7 +6,7 @@ It makes citing and maintaining large lists of publications easy.
 The template comes with a basic setup for automatic citations that should meet the needs of most people.
 If you just want to get started as quickly as possible, follow these instructions.
 
-1. For each source you want to cite, just provide an id (and some extra details like thumnail images and tags, if you want) in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml)
+1. For each source you want to cite, just provide an id (and some extra details like a thumbnail and tags, if you want) in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml)
 2. [Push the new file to GitHub](Get-Started#edit-your-site).
    If working from a fork, **[enable GitHub actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the FORK, BEFORE opening the pull request**, otherwise automatic citations might not work
 3. The template will automatically fill in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and save the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml)
@@ -47,26 +47,31 @@ An identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv
 **`image`**
 
 Url to a [[striking image | Tips]] for the source.
+Optional, but [highly recommended](https://github.com/manubot/catalog#thumbnail-guidelines).
 
 **`tags`**
 
 List of tags for the source.
+Optional.
 
 See the [[tags component | Components#tags]].
 
 **`repo`**
 
 GitHub repo for the source to automatically fetch additional tags (aka "topics") from.
+Optional.
 
 **`extra-links`**
 
 List of supplementary links for the source, aside from the one Manubot generates for the citation.
+Optional.
 
 See the [[link component | Components#link]].
 
 **`date` / `authors` / `publisher` / other**
 
 Any other field you put on a source will be passed through _untouched_ to the output citation.
+Optional.
 
 You may want to do this if Manubot generates some faulty information for a particular source\* and you want to override it, or if Manubot can't generate any citation info for a source\*\* and you need to manually fill it in yourself.
 
