@@ -10,6 +10,8 @@ The basic syntax is:
 {% include some-component.html parameter="value" %}
 ```
 
+Unless noted otherwise, all parameters are optional and have graceful fallbacks if not specified.
+
 ## Table of Contents
 
 - [📑 Section](#section)
@@ -64,7 +66,7 @@ Defaults to no image.
 Whether the next section should have a dark background color, instead of the default light background.
 All of your text content in the section will switch from dark to light to stay readable.
 
-Defaults to `false`
+Defaults to `false`.
 
 **`full`**
 
