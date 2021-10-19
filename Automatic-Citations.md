@@ -69,11 +69,11 @@ See the [[link component | Components#link]].
 You can also manually input a citation by simply adding fields to a source.
 In fact, any field you put on a source will be passed through untouched to the output citation.
 
-You may want to do this if Manubot generates some faulty information for a particular source\* and you want to override it, or if Manubot can't generate any citation info for a source\*\* and you want to fill it in yourself.
-
 When doing this, just make sure to format the info in the way that the template expects.
-See [`citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml) for reference.
+See [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml) for reference.
 In particular, authors should be an array/list of full names, and dates should be in the format `"YYYY-MM-DD"`.
+
+You may want to do this if Manubot generates some faulty information for a particular source\* and you want to override it, or if Manubot can't generate any citation info for a source\*\* and you want to fill it in yourself.
 
 \* Very rare and usually due to upstream issues  
 \*\* Maybe the source is too new or doesn't have readily-accessible metadata (e.g. a PDF)
