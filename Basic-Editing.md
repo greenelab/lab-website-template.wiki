@@ -111,7 +111,7 @@ links:
   instagram: YourLabHandle
   youtube: YourLabChannel
 
-# advanced settings to ignore
+### advanced settings to ignore
 ...
 ```
 
