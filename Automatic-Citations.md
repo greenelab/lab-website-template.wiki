@@ -10,7 +10,7 @@ If you just want to get started as quickly as possible, follow these instruction
 2. [Push the new file to GitHub](Get-Started#edit-your-site).
    If working from a fork, **[enable GitHub actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the FORK, BEFORE opening the pull request**, otherwise automatic citations might not work
 3. The template will automatically fill in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and save the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml)
-4. Citation(s) in this file can then be displayed in a [[variety of ways | Components]] anywhere on your site
+4. Citation(s) in this file can then be displayed with the [[citation or list component | Components]] anywhere on your site
 
 #### `sources.yaml`
 
@@ -114,8 +114,8 @@ In more detail, the basic steps of the pipeline are:
 2. In `config.yaml`, you specify the names of the input files and which plugins they get passed to.
    By default, the template just reads regular sources as [described in the basic use section above](#basic-use).
 3. The template uses the plugins compile all of your inputs into a master list of sources
-4. The template automatically fills in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and saves the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml)
-5. The [[component of your choice | Components]] can read the citation(s) and display it on your site
+4. The template will automatically fill in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and save the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml)
+5. Citation(s) in this file can then be displayed with the [[citation or list component | Components]] anywhere on your site
 
 #### `config.yaml`
 
