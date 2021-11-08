@@ -324,16 +324,17 @@ A generic two-column layout (that collapses into a single column when the screen
 A good use of this is to put two [figure components](#figure) side by side.
 
 You can give it plain text like `col1="Some text"`.
-Or you can give it markdown, other components, or any other arbitrary content using [Liquid's `capture` function](https://shopify.github.io/liquid/tags/variable/#capture).
+Using [Liquid's `capture` function](https://shopify.github.io/liquid/tags/variable/#capture), you can also give it markdown, other components, or any other arbitrary content.
 
 ```markdown
-{% capture col1 %}
-{% include figure.html ... endcapture %}
-{% capture col2 %}
-{% include figure.html ... endcapture %}
+{% capture col1content %}
+{% include figure.html ... %}
+{% endcapture %}
+{% capture col2content %}
+{% include figure.html ... %}
 {% endcapture %}
 
-{% include two-col.html col1=col1 col2=col2 %}
+{% include two-col.html col1=col1content col2=col2content %}
 ```
 
 **`col1` / `col2`**
