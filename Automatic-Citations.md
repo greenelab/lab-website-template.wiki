@@ -111,13 +111,13 @@ In more detail, the basic steps of the pipeline are:
 1. You create as many source and metasource `.yaml` input files as you need under `/_data`.
    For example, you might want to split up your sources by year, like `sources-2020.yaml`, `sources-2021.yaml`, etc.
    Or you may want to split up your metasources by type, like `orcid-current-members.yaml` and `orcid-alumni.yaml`.
-2. In `config.yaml`, you specify the names of the input files and which plugins they get passed to.
+2. In `_config.yaml`, you specify the names of the input files and which plugins they get passed to.
    By default, the template just reads regular sources as [described in the basic use section above](#basic-use).
 3. The template uses the plugins compile all of your inputs into a master list of sources
 4. The template will automatically fill in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and save the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml)
 5. Citation(s) in this file can then be displayed with the [[citation or list component | Components]] anywhere on your site
 
-#### `config.yaml`
+#### `_config.yaml`
 
 _Example:_
 
