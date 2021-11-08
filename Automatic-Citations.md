@@ -96,7 +96,7 @@ To make things easier to explain, here are some definitions:
 
 This diagram explains how automatic citations work in the template.
 
-![](https://user-images.githubusercontent.com/8326331/119867215-a765f100-beeb-11eb-8698-2ad4fa337f91.png)
+![](https://user-images.githubusercontent.com/8326331/140769466-1b381958-cbb0-4be6-9d1f-527245abefee.png)
 
 It may seem a bit complicated, but the most important thing to know is that you provide the input (on the left), the template automatically processes the input (in the middle), and outputs complete citations (on the right).
 
