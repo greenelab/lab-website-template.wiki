@@ -12,6 +12,4 @@ How easy is the template to use?
 How flexible is it?
 How's our documentation?
 
-## Table of Contents
-
-**See panel to the right 👉 (or below 👇 on mobile).**
+**📚 See table of contents panel to the right 👉 (or below 👇 on mobile) 📚**
