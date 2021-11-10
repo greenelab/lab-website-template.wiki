@@ -1,4 +1,4 @@
-<h1 align="center">Lab Website Template</h1>
+<h1 align="center">Lab Website Template Documentation</h1>
 <p align="center">
 <img height="200" src="https://raw.githubusercontent.com/greenelab/lab-website-template/main/favicons/share-thumbnail.jpg?raw=true" alt="Lab Website Template">
 </p>
@@ -11,3 +11,7 @@ Please help us out!
 How easy is the template to use?
 How flexible is it?
 How's our documentation?
+
+## Table of Contents
+
+See panel to the right 👉 (or below 👇 on mobile). 
