@@ -141,8 +141,6 @@ Set to `false` if your logo image already contains the title of your lab.
 
 Defaults to `true`.
 
-If your logo already contains the title of your lab and you have no version of it without text, you can also set this field to `false` or `""` to show no text.
-
 **`header` / `footer`**
 
 Default background image for the header/footer of pages.
