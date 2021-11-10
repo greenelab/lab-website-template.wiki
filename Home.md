@@ -14,4 +14,4 @@ How's our documentation?
 
 ## Table of Contents
 
-See panel to the right 👉 (or below 👇 on mobile). 
+**See panel to the right 👉 (or below 👇 on mobile).**
