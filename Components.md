@@ -84,6 +84,9 @@ Similar to using a [section component](#section) with a `background`, except tha
 Also, with the former, you may not always see the full image.
 With this, you will always see the full image, in the original aspect ratio.
 
+_Use this only for decorative/presentational purposes.
+For images that contain or require important text content, use a figure component with a caption instead._
+
 ```markdown
 {% include banner.html image="images/banner.jpg" %}
 ```
