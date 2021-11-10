@@ -120,6 +120,10 @@ links:
 Title of your site.
 Appears in the tab title, in the header, and in metadata.
 
+Use a short version of your lab's name if you have one so it can fit nicely in these spots.
+Aim for < about 20 characters.
+For example, the [Translational and Integrative Sciences Lab](https://tislab.org/) shortens their name to "TIS Lab", then displays their full name at the top of their home page in bold.
+
 If your title is longer/wider than "Lab Website Template", make sure to check the `@media` lines in [the header styles](https://github.com/greenelab/lab-website-template/blob/main/css/header.scss).
 
 **`description`**
@@ -132,8 +136,10 @@ Logo image for the site, in `.svg`, `.png`, or `.jpg` format.
 
 **`logo-text`**
 
-What text to put next to your logo in the header.
-Defaults to the `title` of your site.
+Whether to show your site's title next to your logo in the header.
+Set to `false` if your logo image already contains the title of your lab.
+
+Defaults to `true`.
 
 If your logo already contains the title of your lab and you have no version of it without text, you can also set this field to `false` or `""` to show no text.
 
