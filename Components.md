@@ -448,6 +448,23 @@ The template will go to this page and [search](#search) for items that have that
 
 Defaults to the current page (i.e. the page that the component is on).
 
+## Portrait
+
+A portrait for a [[team member | Basic Editing#team-members]], with image, link, name, and role.
+You probably won't need to use this component standalone, but rather with the [list component](#list) to list groups of members in your organization.
+If you want to show a single team member on a particular page, use the following example:
+
+```markdown
+{%
+  include portrait.html
+  id="tim-member"
+%}
+```
+
+**`id`**
+
+Filename of the team member page (without `.md` extenion).
+
 ## Role
 
 A team member role, with icon, text, and description.
@@ -480,23 +497,6 @@ Team member's job title/position to show under the role text.
 Whether to show text next to the icon, or in a tooltip when hovering over the icon.
 
 Defaults to `false`.
-
-## Portrait
-
-A portrait for a [[team member | Basic Editing#team-members]], with image, link, name, and role.
-You probably won't need to use this component standalone, but rather with the [list component](#list) to list groups of members in your organization.
-If you want to show a single team member on a particular page, use the following example:
-
-```markdown
-{%
-  include portrait.html
-  id="tim-member"
-%}
-```
-
-**`id`**
-
-Filename of the team member page (without `.md` extenion).
 
 ## Two Col
 
