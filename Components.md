@@ -538,7 +538,7 @@ Show a list of events in `/_data/events.yaml` with the [card component](#card), 
 
 ## Search
 
-The template can automatically, instantaneously hide/filter components and elements on the page based on a search query.
+The template can automatically, instantaneously hide/filter [certain components](https://github.com/greenelab/lab-website-template/blob/main/js/search.js) on the page based on a search query.
 A search can happen in a few different ways:
 
 - **Search box component** - Putting a search box component on a page like `{% include search-box.html %}` lets the user type in their own search.
