@@ -29,6 +29,7 @@ Unless noted otherwise, all parameters are optional and have graceful fallbacks 
 - [📎 Post Excerpt](#post-excerpt)
 - [📃 List](#list)
 - [🔍 Search](#search)
+- [🔍 Site Search](#site-search)
 - [▶️ Embeds](#embeds)
 
 ## Section
@@ -537,42 +538,35 @@ Show a list of events in `/_data/events.yaml` with the [card component](#card), 
 
 ## Search
 
-Any page can be dynamically searched.
+The template can automatically, instantaneously hide/filter components and elements on the page based on a search query.
+A search can happen in a few different ways:
+
+- **Search box component** - Putting a search box component on a page like `{% include search-box.html %}` lets the user type in their own search.
+- **Tags component** - Clicking on a tag in the [tags component](#tags) automatically searches the page for items that contain that tag.
+- **Permalink** - Appending `?search=some search` to the url automatically runs a search on that page (see [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html) for a good use case).
+
+To show info about what items are being filtered, e.g. `Showing 12 of 60, with tag "medicine"`, you can put a search info component on a page like `{% include search-info.html %}` (only visible if some items are being filtered or tags are being searched).
+
+#### Search syntax
 
 You can search for terms, phrases, and tags, like `term1 term2 "full phrase 1" "full phrase 2" "tag: some tag" "tag: another tag"`.
 Items that contain **all of the terms**, **at least one of the phrases**, and **at least one of the tags**  will be considered a match.
 Search words will be highlighted in the results (if they're longer than 2 characters).
 Searching is case insensitive.
 
-You can perform a search in a few different ways:
+## Site Search
 
-#### Search Box
+The regular search box component explained above only searches the current page.
+This site search component searches your _whole site_.
 
-Allows the user to type in their own search:
-
-```markdown
-{% include search-box.html %}
-```
-
-#### Search Info
-
-Shows info about what items are being filtered, e.g. `Showing 12 of 60, with tag "medicine"`:
+This is most notably used on the template's [404 page](https://greenelab.github.io/lab-website-template/non-existent-page)
 
 ```markdown
-{% include search-info.html %}
+{% include site-search.html %}
 ```
 
-Only visible if some items are being filtered or tags are being searched.
-
-#### Tags
-
-Clicking on tags in the [tags component](#tags) automatically shows items on a particular page that contain that tag.
-
-#### Permalink
-
-On any page, you can append `?search=some search` to the url to run a search.
-This functionality is used on [[team member | Basic Editing#team-members]] pages.
-Each member has a link below their bio that goes to the "Research" page and automatically searches for citations of publications they contributed to.
+Note that currently, this is a just a simple search box that _links to_ a Google search of your site.
+In the future it may be expanded to feature instantaneous searching, right on the page, i.e. without having to navigate away to Google to see results.
 
 ## Embeds
 
