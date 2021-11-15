@@ -20,14 +20,14 @@ Unless noted otherwise, all parameters are optional and have graceful fallbacks 
 - [🖼️ Gallery](#gallery)
 - [📰 Feature](#feature)
 - [🔗 Link](#link)
+- [📃 List](#list)
 - [🃏 Card](#card)
-- [🏛️ Two Col](#two-col)
 - [📇 Citation](#citation)
 - [🏷️ Tags](#tags)
-- [🎓 Role](#role)
 - [👤 Portrait](#portrait)
+- [🎓 Role](#role)
+- [🏛️ Two Col](#two-col)
 - [📎 Post Excerpt](#post-excerpt)
-- [📃 List](#list)
 - [🔍 Search](#search)
 - [🔍 Site Search](#site-search)
 - [▶️ Embeds](#embeds)
@@ -266,207 +266,6 @@ Set to `button` to make the link look like a button (rounded rectangle with a so
 
 Defaults to a plain style.
 
-## Card
-
-A multi-size, flexible card with an image, link, text, and tags.
-
-```markdown
-{%
-  include card.html
-  image="images/space.jpg"
-  link="https://nasa.gov/"
-  name="Large Card"
-  description="A cool description"
-  tooltip="A cool tooltip"
-  tags="tag A, tag B, tag C"
-  repo="greenelab/lab-website-template"
-  style="small"
-%}
-```
-
-**`image`**
-
-Url to an image for the card.
-
-**`link`**
-
-Url to link to when clicking the image or the title of the card.
-
-**`name`**
-
-Heading/title for the card.
-
-**`description`**
-
-Paragraph of text or Markdown to show under the card name.
-
-**`tooltip`**
-
-Text to show when hovering over the card.
-
-**`tags`**
-
-Tags to show at the bottom of the card.
-
-See the [tags component](#tags).
-
-**`repo`**
-
-GitHub repo to automatically fetch additional tags (aka "topics") from.
-
-**`style`**
-
-The style variation of the card.
-
-Set to `small` to make the card a bit smaller.
-
-Defaults to a larger card.
-
-## Two Col
-
-A generic two-column layout (that collapses into a single column when the screen is smaller).
-A good use of this is to put two [figure components](#figure) side by side.
-
-You can give it plain text like `col1="Some text"`.
-Using [Liquid's `capture` function](https://shopify.github.io/liquid/tags/variable/#capture), you can also give it markdown, other components, or any other arbitrary content.
-
-```markdown
-{% capture col1content %}
-{% include figure.html ... %}
-{% endcapture %}
-{% capture col2content %}
-{% include figure.html ... %}
-{% endcapture %}
-
-{% include two-col.html col1=col1content col2=col2content %}
-```
-
-**`col1` / `col2`**
-
-Left/right column content.
-
-## Citation
-
-A citation for a particular source, with publication title, authors, publisher, date, thumbnail, tags, and extra links.
-See [[Automatic Citations | Automatic Citations]].
-
-```markdown
-{%
-  include citation.html
-  id="doi:10.7554/eLife.32822"
-  style="rich"
-%}
-```
-
-**`id`**
-
-Identifier for the source you want to cite.
-The component finds this id in `/_data/citations.yaml` and automatically displays the rest.
-
-**`style`**
-
-The style variation of the citation.
-
-Set to `rich` to include [[thumbnail, tags, and extra links | Automatic Citations]].
-
-Defaults to a plain card with publication title, authors, publisher, and date.
-
-## Tags
-
-A list of clickable tags.
-
-This component is used in other components such as the [card](#card) and [citation](#citation) components, and in other places in the template.
-
-```markdown
-{%
-  include tags.html
-  tags="ovarian cancer, dataset, gene expression"
-  repo="your-lab/some-repo"
-  link="blog"
-%}
-```
-
-**`tags`**
-
-List of tags to display, along with any tags fetched from `repo`.
-Can be a comma-separated string or an array.
-
-**`repo`**
-
-GitHub repo to automatically fetch additional tags (aka "topics") from.
-
-**`link`**
-
-What page to go to when clicking on a tag.
-The template will go to this page and [search](#search) for items that have that tag.
-
-Defaults to the current page (i.e. the page that the component is on).
-
-## Role
-
-A team member role, with icon, text, and description.
-
-The template has a few common role types built-in.
-To see the built-in types or to add your own, see [`/_data/links.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/roles.yaml).
-
-```markdown
-{%
-  include role.html
-  type="phd"
-  description="Senior Researcher"
-  text=true
-%}
-```
-
-**`type`**
-
-The "type" of the role (see above).
-Determines the icon and text to show.
-
-**`description`**
-
-Team member's job title/position to show under the role text.
-
-**`text`**
-
-Whether to show text next to the icon, or in a tooltip when hovering over the icon.
-
-Defaults to `false`.
-
-## Portrait
-
-A portrait for a [[team member | Basic Editing#team-members]], with image, link, name, and role.
-You probably won't need to use this component standalone, but rather with the [list component](#list) to list groups of members in your organization.
-If you want to show a single team member on a particular page, use the following example:
-
-```markdown
-{%
-  include portrait.html
-  id="tim-member"
-%}
-```
-
-**`id`**
-
-Filename of the team member page (without `.md` extenion).
-
-## Post Excerpt
-
-Excerpt and some metadata from a [[blog post | Basic Editing#blog-posts]].
-You probably won't need to use this component standalone, but rather with the [list component](#list) to list groups of members in your organization.
-If you want to show a single post excerpt on a particular page, use the following example:
-
-```markdown
-{%
-  include post-excerpt.html
-  id="example-blog-post-1"
-%}
-```
-
-**`id`**
-
-Filename of the blog post (without `YYYY-MM-DD` date prefix or `.md` extension).
-
 ## List
 
 A generic and flexible way to automatically list large sets of items.
@@ -535,6 +334,209 @@ Show blog posts with the category `story`, then ones with `workshop`, then final
 ```
 
 Show a list of events in `/_data/events.yaml` with the [card component](#card), only showing ones whose `date` fields contain "2020", effectively only showing the events from the year 2020.
+
+## Card
+
+A multi-size, flexible card with an image, link, text, and tags.
+
+```markdown
+{%
+  include card.html
+  image="images/space.jpg"
+  link="https://nasa.gov/"
+  name="Large Card"
+  description="A cool description"
+  tooltip="A cool tooltip"
+  tags="tag A, tag B, tag C"
+  repo="greenelab/lab-website-template"
+  style="small"
+%}
+```
+
+**`image`**
+
+Url to an image for the card.
+
+**`link`**
+
+Url to link to when clicking the image or the title of the card.
+
+**`name`**
+
+Heading/title for the card.
+
+**`description`**
+
+Paragraph of text or Markdown to show under the card name.
+
+**`tooltip`**
+
+Text to show when hovering over the card.
+
+**`tags`**
+
+Tags to show at the bottom of the card.
+
+See the [tags component](#tags).
+
+**`repo`**
+
+GitHub repo to automatically fetch additional tags (aka "topics") from.
+
+**`style`**
+
+The style variation of the card.
+
+Set to `small` to make the card a bit smaller.
+
+Defaults to a larger card.
+
+## Citation
+
+A citation for a particular source, with publication title, authors, publisher, date, thumbnail, tags, and extra links.
+See [[Automatic Citations | Automatic Citations]].
+
+```markdown
+{%
+  include citation.html
+  id="doi:10.7554/eLife.32822"
+  style="rich"
+%}
+```
+
+**`id`**
+
+Identifier for the source you want to cite.
+The component finds this id in `/_data/citations.yaml` and automatically displays the rest.
+
+**`style`**
+
+The style variation of the citation.
+
+Set to `rich` to include [[thumbnail, tags, and extra links | Automatic Citations]].
+
+Defaults to a plain card with publication title, authors, publisher, and date.
+
+## Tags
+
+A list of clickable tags.
+
+This component is used in other components such as the [card](#card) and [citation](#citation) components, and in other places in the template.
+
+```markdown
+{%
+  include tags.html
+  tags="ovarian cancer, dataset, gene expression"
+  repo="your-lab/some-repo"
+  link="blog"
+%}
+```
+
+**`tags`**
+
+List of tags to display, along with any tags fetched from `repo`.
+Can be a comma-separated string or an array.
+
+**`repo`**
+
+GitHub repo to automatically fetch additional tags (aka "topics") from.
+
+**`link`**
+
+What page to go to when clicking on a tag.
+The template will go to this page and [search](#search) for items that have that tag.
+
+Defaults to the current page (i.e. the page that the component is on).
+
+## Role
+
+A team member role, with icon, text, and description.
+You probably wont need to use this component directly, as it's already included in the portrait component and on the member pages.
+
+However you may want to extend the types of roles.
+The template has a few common role types built-in.
+To see the built-in types or to add your own, see [`/_data/links.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/roles.yaml).
+
+```markdown
+{%
+  include role.html
+  type="phd"
+  description="Senior Researcher"
+  text=true
+%}
+```
+
+**`type`**
+
+The "type" of the role (see above).
+Determines the icon and text to show.
+
+**`description`**
+
+Team member's job title/position to show under the role text.
+
+**`text`**
+
+Whether to show text next to the icon, or in a tooltip when hovering over the icon.
+
+Defaults to `false`.
+
+## Portrait
+
+A portrait for a [[team member | Basic Editing#team-members]], with image, link, name, and role.
+You probably won't need to use this component standalone, but rather with the [list component](#list) to list groups of members in your organization.
+If you want to show a single team member on a particular page, use the following example:
+
+```markdown
+{%
+  include portrait.html
+  id="tim-member"
+%}
+```
+
+**`id`**
+
+Filename of the team member page (without `.md` extenion).
+
+## Two Col
+
+A generic two-column layout (that collapses into a single column when the screen is smaller).
+A good use of this is to put two [figure components](#figure) side by side.
+
+You can give it plain text like `col1="Some text"`.
+Using [Liquid's `capture` function](https://shopify.github.io/liquid/tags/variable/#capture), you can also give it markdown, other components, or any other arbitrary content.
+
+```markdown
+{% capture col1content %}
+{% include figure.html ... %}
+{% endcapture %}
+{% capture col2content %}
+{% include figure.html ... %}
+{% endcapture %}
+
+{% include two-col.html col1=col1content col2=col2content %}
+```
+
+**`col1` / `col2`**
+
+Left/right column content.
+
+## Post Excerpt
+
+Excerpt and some metadata from a [[blog post | Basic Editing#blog-posts]].
+You probably won't need to use this component standalone, but rather with the [list component](#list) to list groups of members in your organization.
+If you want to show a single post excerpt on a particular page, use the following example:
+
+```markdown
+{%
+  include post-excerpt.html
+  id="example-blog-post-1"
+%}
+```
+
+**`id`**
+
+Filename of the blog post (without `YYYY-MM-DD` date prefix or `.md` extension).
 
 ## Search
 
