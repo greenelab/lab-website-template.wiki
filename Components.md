@@ -559,7 +559,7 @@ Searching is case insensitive.
 The regular search box component explained above only searches the current page.
 This site search component searches your _whole site_.
 
-This is most notably used on the template's [404 page](https://greenelab.github.io/lab-website-template/non-existent-page).
+This is most notably used on the template's [404 page](https://greenelab.github.io/lab-website-template/non-existent-page), but you may find it valuable to put on your home page for your users.
 
 ```markdown
 {% include site-search.html %}
