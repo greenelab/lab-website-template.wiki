@@ -1,6 +1,9 @@
 
 ## Gallery
 
+Some notable labs using the template.
+See what it looks like in action!
+
 <kbd>
   <a href="https://greenelab.github.io/lab-website-template/">
     <img src="https://user-images.githubusercontent.com/8326331/140773232-0c0f0780-a6ae-4fea-838b-b68f117d8ba0.png" height="150px" />
