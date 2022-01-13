@@ -101,7 +101,7 @@ This approach requires installing and experience with Git, but is usually easier
 Here's how to update your site to the latest version of the template.
 
 If your repo says `generated from greenelab/lab-website-template`, see [this post](https://stackoverflow.com/questions/56577184/github-pull-changes-from-a-template-repository) about pulling upstream changes from a template repository.
-**Requires manually resolving merge conflicts**.
+**Requires manually resolving merge conflicts**, because there is no shared commit history between the two repos.
 
 If your repo says `forked from greenelab/lab-website-template`, see [this article](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) about syncing a fork.
-**Allows automatic merging**, though occasionally a few items will still need to be resolved manually.
+**Allows automatic merging**, though some items will still need to be resolved manually.
