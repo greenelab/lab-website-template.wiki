@@ -79,7 +79,7 @@ Normally your site is built automatically on GitHub if you're using [one of the 
 But if you want to preview changes to your site before pushing them to your GitHub repo for all to see, you can follow these steps to build and run the site on your computer.
 Most people wont need or want to do this.
 
-1. [Install Ruby](https://www.ruby-lang.org/en/documentation/installation/) (on Windows, use the [installer](https://rubyinstaller.org/downloads/) and the recommended version with the Devkit)
+1. [Install Ruby](https://www.ruby-lang.org/en/documentation/installation/) v3+ (on Windows, use the [installer](https://rubyinstaller.org/downloads/) and the recommended version with the Devkit)
 2. [Install Bundler](https://bundler.io/) by running `gem install bundler`
 3. [Install Jekyll](https://jekyllrb.com/) by running `gem install jekyll`
 4. Go to the folder where you cloned your site, e.g. `cd your-lab-website`
