@@ -159,12 +159,12 @@ This field needs to be set correctly for your website to appear correctly, and f
 
 _Examples:_
 
-|                                 | **Url**                                                | `baseurl`           |
-|---------------------------------|--------------------------------------------------------|---------------------|
-| GitHub "project" site           | `https://your-lab.github.io/your-lab-website`          | `/your-lab-website` |
-| GitHub "user/organization" site | `https://your-lab.github.io/`                          | `""`                |
-| Custom url/domain               | `https://your-lab.com/`                                | `""`                |
-| Netlify preview                 | `https://deploy-preview--your-lab-website.netlify.app/ | `""`                |
+|                                 | **Url**                                                 | `baseurl`           |
+|---------------------------------|---------------------------------------------------------|---------------------|
+| GitHub "project" site           | `https://your-lab.github.io/your-lab-website`           | `/your-lab-website` |
+| GitHub "user/organization" site | `https://your-lab.github.io/`                           | `""`                |
+| Custom url/domain               | `https://your-lab.com/`                                 | `""`                |
+| Netlify preview                 | `https://deploy-preview--your-lab-website.netlify.app/` | `""`                |
 
 [[See here | Get Started#set-up-your-url]] for more information.
 
