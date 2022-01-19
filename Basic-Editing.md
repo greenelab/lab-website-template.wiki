@@ -158,7 +158,7 @@ Basically, this is the part of the url that is _after_ the domain but _before_ t
 **This field needs to be set properly for your website to appear and behave correctly.**
 Failing to do so can cause unexpected problems, like non-working links, build errors, and site appearing plain/un-styled.
 
-If you're not sure what to set this, [[see here | Get Started#set-up-your-url]].
+If you're not sure what to set this to, [[see here | Get Started#set-up-your-url]].
 
 **`links`**
 
