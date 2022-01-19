@@ -156,18 +156,9 @@ Defaults to `true`.
 Tells Jekyll what directory, relative to the root, your site is being hosted from.
 Basically, this is the part of the url that is _after_ the domain but _before_ the sub-pages on your site, like `https://some-domain.com/BASEURL/about-page`.
 **This field needs to be set properly for your website to appear and behave correctly.**
-Failing to do so can cause all sorts of problems, like links not working, build errors, and site appearing plain/unstyled.
+Failing to do so can cause unexpected problems, like non-working links, build errors, and site appearing plain/un-styled.
 
-_Examples:_
-
-|                                 | **Url**                                                 | `baseurl`           |
-|---------------------------------|---------------------------------------------------------|---------------------|
-| GitHub "project" site           | `https://your-lab.github.io/your-lab-website`           | `/your-lab-website` |
-| GitHub "user/organization" site | `https://your-lab.github.io/`                           | `""`                |
-| Custom url/domain               | `https://your-lab.com/`                                 | `""`                |
-| Netlify preview                 | `https://deploy-preview--your-lab-website.netlify.app/` | `""`                |
-
-[[See here | Get Started#set-up-your-url]] for more information.
+If you're not sure what to set this, [[see here | Get Started#set-up-your-url]].
 
 **`links`**
 
