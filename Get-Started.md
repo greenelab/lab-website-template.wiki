@@ -21,7 +21,7 @@ There are a few choices you have for where your live site appears.
 | [GitHub "user/organization" site](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites) | Must be `your-lab.github.io` | `https://your-lab.github.io/` | `""` |
 | [Custom domain](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain) | e.g. `your-lab-website` | e.g. `https://your-lab-domain.com/` | `""` |
 
-Where `your-lab` is your GitHub user or org name.
+Where `your-lab` is your GitHub user/organization name.
 Choose which type you like the best, then:
 
 1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) accordingly.
