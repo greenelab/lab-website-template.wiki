@@ -6,46 +6,42 @@ To set up the basics of your site, follow these one-time instructions.
 2. Start your copy of this template in one of two ways:
     1. [Create a new repo from this template under your account](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template) with the <img src="https://user-images.githubusercontent.com/8326331/106949308-c4877180-66fa-11eb-9300-9468cb8a6aaa.png" height="20px" alt="Use this template"/> button (leave `Include all branches` unchecked), if you want a fresh copy of the template and a clean break
     2. [Make a fork of this repo under your account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) with the <img src="https://user-images.githubusercontent.com/8326331/106949309-c4877180-66fa-11eb-86fd-d0a2741e49d0.png" height="20px" alt="Fork"/> button, if you want to more easily [update your template version](#update-the-template) and you're okay with having the [the development of this template](https://github.com/greenelab/lab-website-template/commits/main) in your [commit history](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History)
-3. [Name your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) something like `your-lab-website` to avoid confusion with the template itself
-4. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo to allow automatic citations
-5. [Enable GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) on your repo with the default settings (`main` and `/root`)
-6. [Set up your site's url](#set-up-your-url)
-7. Your site should be live!
+3. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo to allow automatic citations
+4. [Enable GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) on your repo with the default settings (`main` and `/root`)
+5. [Set up your site's url](#set-up-your-url) to **ensure the template can work properly**
+6. Your site should be live!
 
 ## Set up your url
 
 There are a few choices you have for where your live site appears.
-Choose which example url below you like best and follow the given one-time instructions.
 
-**`https://your-lab.github.io/your-lab-website`** (a "GitHub project site")
+| Type of site |  Rename your repo... | Url you get... | Set `baseurl` to... |
+|-|-|-|-|
+| [GitHub "project" site](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)           | e.g. `your-lab-website` | `https://your-lab.github.io/your-lab-website` | `/your-lab-website` |
+| [GitHub "user/organization" site](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites) | Must be `your-lab.github.io` | `https://your-lab.github.io/` | `""` |
+| [Custom domain](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain) | e.g. `your-lab-website` | e.g. `https://your-lab-domain.com/` | `""` |
 
-The simplest option.
-This is what you'll have by default after enabling GitHub Pages (if you didn't configure anything else).
+Where `your-lab` is your GitHub user or org name.
+Choose which type you like the best, then:
 
-1. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] to `/your-lab-website` (where `your-lab-website` is what you named your repo)
-2. [Publish the changes](#edit-your-site).
-
-**`https://your-lab.github.io/`** (a "GitHub user/organization site")
-
-A cleaner url, but you must name your repo specifically.
-
-1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) to `your-lab.github.io` (where `your-lab` is your GitHub user or organization name) [per GitHub requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)
-2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] to `""`
+1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) accordingly.
+   To avoid confusion with the template itself, **please don't leave your repo name as `lab-website-template`**.
+2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] accordingly.
+   **Failing to do this properly can cause unexpected problems.**
 3. [Publish the changes](#edit-your-site).
 
-**`https://your-lab.com/`** (a custom url/domain)
+### Custom domain
 
-The best option, if you can afford it.
+Purchasing a custom domain is highly recommended.
 It looks professional, it's easier to remember, and it's easy and cheap to set up (`.com`s are usually only about $10 per year).
 
-1. Follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
+To setup a custom url, follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
 In summary:
-    1. Purchase a domain name from a reputable service
-    2. Point your domain name provider to GitHub Pages using an `A` record.
-       This is slightly different for each company; they should have their own instructions on how to do it.
-    3. Set the `custom domain` field in the settings of your repo (creates a `CNAME` file)
-2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] to `""`
-3. [Publish the changes](#edit-your-site).
+
+1. Purchase a domain name from a reputable service
+2. Point your domain name provider to GitHub Pages using an `A` record.
+   This is slightly different for each company; they should have their own instructions on how to do it.
+3. Set the `custom domain` field in the settings of your repo (automatically creates a `CNAME` file)
 
 ## Set up previews
 
@@ -54,9 +50,10 @@ To set this up, follow these one-time instructions.
 
 1. [Make a Netlify account](https://app.netlify.com/signup)
 2. [Hook up Netlify to your website repo](https://www.netlify.com/blog/2016/09/29/a-step-by-step-guide-deploying-on-netlify/)
-3. Set the site's `Publish directory` to `_site/`
-4. Set the site's `Build command` to `sed -i 's/baseurl:.*/baseurl: ""/' _config.yaml && jekyll build`
-5. [Set the deploy notifications you want](https://docs.netlify.com/site-deploys/notifications/).
+3. Set Netlify's `Publish directory` to `_site/` (the directory where Jekyll outputs your built site to)
+4. Set Netlify's `Build command` to `sed -i 's/baseurl:.*/baseurl: ""/' _config.yaml && jekyll build`.
+   This will automatically set `baseurl` to `""` before building on Netlify, because Netlify previews are hosted at root.
+5. [Set the Netlify notifications you want](https://docs.netlify.com/site-deploys/notifications/).
   A bunch are enabled by default.
   We recommend deleting them all, then adding just:
     - `GitHub commit status → Deploy Preview succeeded`
@@ -74,14 +71,14 @@ You can use this to [prevent merging/publishing](https://docs.github.com/en/gith
 First, [[find the items you need to edit | Basic Editing]] to make the changes you want.
 Then, choose the workflow that best suits you:
 
-#### On GitHub
+### On GitHub
 
 1. [Edit an item through the GitHub website interface](https://docs.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository)
 2. Choose _"Commit directly to the `main` branch"_ to publish your changes immediately, **OR** choose _"create a new branch and start a pull request"_ to preview your changes before merging and publishing them
 
 This workflow is the easiest and requires no installation, but only allows changing 1 file at a time and usually isn't as nice as working in a good [text editor](https://code.visualstudio.com/) that has syntax highlighting, more advanced controls, etc.
 
-#### On your computer
+### On your computer
 
 1. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 2. Decide how you'll be making changes:
