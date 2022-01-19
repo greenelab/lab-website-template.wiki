@@ -27,7 +27,7 @@ Choose which type you like the best, then:
 1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) accordingly.
    To avoid confusion with the template itself, **please don't leave your repo name as `lab-website-template`**.
 2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] accordingly.
-   **Failing to do this properly can cause unexpected problems.**
+   **Failing to do this properly can cause [[unexpected problems | Basic Editing#config-file]].**
 3. [Publish the changes](#edit-your-site).
 
 ### Custom domain
