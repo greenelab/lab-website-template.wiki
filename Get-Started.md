@@ -98,7 +98,7 @@ This approach requires installing and experience with Git, but is usually easier
 If you've already created your website with the template, and the template has since changed, here's how to update your site to the latest version of the template.
 
 If your repo was [generated](#set-up-your-site) from the template, see [this post](https://stackoverflow.com/questions/56577184/github-pull-changes-from-a-template-repository) about pulling upstream changes from a template repository.
-**Requires manually resolving merge conflicts** (because there is no shared commit history between the two repos).
+**Requires manual merging** (because there is no shared commit history between the two repos).
 
 If your repo was [forked](#set-up-your-site) from the template, see [this article](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) about syncing a fork.
 **Allows automatic merging**, though some items will still need to be resolved manually.
