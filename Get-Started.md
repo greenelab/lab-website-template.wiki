@@ -35,7 +35,7 @@ Choose which type you like the best, then:
 Purchasing a custom domain is highly recommended.
 It looks professional, it's easier to remember, and it's easy and cheap to set up (`.com`s are usually only about $10 per year).
 
-To setup a custom url, follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
+To setup a custom url, (after following the instructions above) follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
 In summary:
 
 1. Purchase a domain name from a reputable service
