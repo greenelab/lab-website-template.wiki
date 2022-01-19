@@ -13,7 +13,7 @@ To set up the basics of your site, follow these one-time instructions.
 
 ## Set up your url
 
-There are a few choices you have for where your live site appears.
+There are a few choices you have for where your live site appears:
 
 | Type of site |  Rename your repo... | Url you get... | Set `baseurl` to... |
 |-|-|-|-|
@@ -21,7 +21,8 @@ There are a few choices you have for where your live site appears.
 | [GitHub "user/organization" site](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites) | Must be `your-lab.github.io` | `https://your-lab.github.io/` | `""` |
 | [Custom domain](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain) | e.g. `your-lab-website` | e.g. `https://your-lab-domain.com/` | `""` |
 
-Where `your-lab` is your GitHub user/organization name.
+...where `your-lab` is your GitHub user/organization name.
+
 Choose which type you like the best, then:
 
 1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) accordingly.
@@ -33,7 +34,7 @@ Choose which type you like the best, then:
 ### Custom domain
 
 Purchasing a custom domain is highly recommended.
-It looks professional, it's easier to remember, and it's easy and cheap to set up (`.com`s are usually only about $10 per year).
+It looks professional, it's easier to remember and type, and it's easy and cheap to set up (`.com`s are usually only about $10 per year).
 
 To setup a custom url, (after following the instructions above) follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
 In summary:
@@ -51,8 +52,7 @@ To set this up, follow these one-time instructions.
 1. [Make a Netlify account](https://app.netlify.com/signup)
 2. [Hook up Netlify to your website repo](https://www.netlify.com/blog/2016/09/29/a-step-by-step-guide-deploying-on-netlify/)
 3. Set Netlify's `Publish directory` to `_site/` (the directory where Jekyll outputs your built site to)
-4. Set Netlify's `Build command` to `sed -i 's/baseurl:.*/baseurl: ""/' _config.yaml && jekyll build`.
-   This will automatically set `baseurl` to `""` before building on Netlify, because Netlify previews are hosted at root.
+4. Set Netlify's `Build command` to `sed -i 's/baseurl:.*/baseurl: ""/' _config.yaml && jekyll build` (to automatically set `baseurl` to `""` before building on Netlify, because Netlify previews are always hosted at root)
 5. [Set the Netlify notifications you want](https://docs.netlify.com/site-deploys/notifications/).
   A bunch are enabled by default.
   We recommend deleting them all, then adding just:
