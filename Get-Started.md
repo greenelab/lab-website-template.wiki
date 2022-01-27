@@ -6,11 +6,12 @@ To set up the basics of your site, follow these one-time instructions.
 2. Start your copy of this template in one of two ways:
     1. [**Generate** a new repo from this template under your account](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template) with the <img src="https://user-images.githubusercontent.com/8326331/106949308-c4877180-66fa-11eb-9300-9468cb8a6aaa.png" height="20px" alt="Use this template"/> button (leave `Include all branches` unchecked), if you want a fresh copy of the template and a clean break
     2. [**Fork** this repo under your account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) with the <img src="https://user-images.githubusercontent.com/8326331/106949309-c4877180-66fa-11eb-86fd-d0a2741e49d0.png" height="20px" alt="Fork"/> button, if you want to more easily [update your template version](#update-the-template) and you're okay with having the [the development of this template](https://github.com/greenelab/lab-website-template/commits/main) in your [commit history](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History)
-3. Make sure ["template repository"](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository) is OFF on your repo (so people don't accidentally use it as a template or confuse it with this template)
-4. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo to allow automatic citations
-5. [Enable GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) on your repo with the default settings (`main` and `/root`)
-6. [Set up your site's url](#set-up-your-url) to **ensure the template can work properly**
-7. Your site should be live!
+3. Name your repo something like `your-lab-website` (to avoid confusion with the template itself)
+4. Make sure ["template repository"](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository) is OFF in your repo settings (so people don't accidentally use it as a template or confuse it with this template)
+5. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo to allow automatic citations
+6. [Enable GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) on your repo with the default settings (`main` and `/root`)
+7. [Set up your site's url](#set-up-your-url) to **ensure the template can work properly**
+8. Your site should be live!
 
 ## Set up your url
 
@@ -27,7 +28,6 @@ There are a few choices you have for where your live site appears:
 Choose which type you like the best, then:
 
 1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) accordingly.
-   To avoid confusion with the template itself, **please don't leave your repo name as `lab-website-template`**.
 2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] accordingly.
    **Failing to do this properly can cause [[unexpected problems | Basic Editing#config-file]].**
 3. [Publish the changes](#edit-your-site).
