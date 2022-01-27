@@ -132,8 +132,6 @@ If your title is longer/wider than "Lab Website Template", make sure to check th
 Appears in the header below your site title, smaller and more subtle.
 This is useful if your lab has a slogan, e.g. "Where data meets biology!", or if you want to list the school/department/etc your lab is a part of, e.g. "at the University of Colorado Anschutz".
 
-Optional.
-
 **`description`**
 
 Default description of pages that will show under search engine results.
