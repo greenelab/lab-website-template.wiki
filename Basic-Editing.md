@@ -95,6 +95,7 @@ _Example:_
 
 # site properties and page defaults
 title: Lab Website Template
+subtitle: A template by the Greene Lab
 description: An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.
 logo: images/logo.svg
 logo-text: false
@@ -125,6 +126,13 @@ Aim for < about 20 characters.
 For example, the [Translational and Integrative Sciences Lab](https://tislab.org/) shortens their name to "TIS Lab", then displays their full name at the top of their home page in bold.
 
 If your title is longer/wider than "Lab Website Template", make sure to check the `@media` lines in [the header styles](https://github.com/greenelab/lab-website-template/blob/main/css/header.scss).
+
+**`subtitle`**
+
+Appears in the header below your site title, smaller and more subtle.
+This is useful if your lab has a slogan, e.g. "Where data meets biology!", or if you want to list the school/department/etc your lab is a part of, e.g. "at the University of Colorado Anschutz".
+
+Optional.
 
 **`description`**
 
