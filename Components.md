@@ -183,7 +183,7 @@ If you put multiple of these components in a row, the image and text sides alter
   include feature.html
   image="images/group-photo.jpg"
   link="team"
-  headline="Meet our team"
+  title="Meet our team"
   text="Our team is made up of people all around the globe, dedicated to transparent and reproducible science."
 %}
 ```
@@ -196,9 +196,9 @@ Url to an image for the feature.
 
 Url to link to when clicking on the image.
 
-**`headline`**
+**`title`**
 
-Heading for the feature.
+"Headline" for the feature.
 A few words work best.
 
 **`text`**
@@ -344,7 +344,8 @@ A multi-size, flexible card with an image, link, text, and tags.
   include card.html
   image="images/space.jpg"
   link="https://nasa.gov/"
-  name="Large Card"
+  title="A Large Card"
+  subtitle="A cool card"
   description="A cool description"
   tooltip="A cool tooltip"
   tags="tag A, tag B, tag C"
@@ -361,9 +362,13 @@ Url to an image for the card.
 
 Url to link to when clicking the image or the title of the card.
 
-**`name`**
+**`title`**
 
-Heading/title for the card.
+Title for the card.
+
+**`subtitle`**
+
+Subtitle for the card.
 
 **`description`**
 
