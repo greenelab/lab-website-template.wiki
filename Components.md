@@ -183,7 +183,7 @@ If you put multiple of these components in a row, the image and text sides alter
   include feature.html
   image="images/group-photo.jpg"
   link="team"
-  title="Meet our team"
+  headline="Meet our team"
   text="Our team is made up of people all around the globe, dedicated to transparent and reproducible science."
 %}
 ```
@@ -196,7 +196,7 @@ Url to an image for the feature.
 
 Url to link to when clicking on the image.
 
-**`title`**
+**`headline`**
 
 Heading for the feature.
 A few words work best.
