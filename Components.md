@@ -318,8 +318,8 @@ This component is probably the most complex one, so here are some more examples:
 {% include list.html data="members" component="portrait" filters="role: programmer, status: alumni" style="small" %}
 ```
 
-Show a list of team members who have `role` equal to `programmer` AND `status` equal to `current`.
-Then show a list of former team members with smaller portraits.
+Shows a list of team members who have `role` equal to `programmer` AND `status` equal to `current`.
+Then shows a list of former team members with smaller portraits.
 
 ```markdown
 {% include list.html data="posts" component="post-excerpt" filters="category: story" %}
@@ -327,13 +327,13 @@ Then show a list of former team members with smaller portraits.
 {% include list.html data="posts" component="post-excerpt" filters="category: " %}
 ```
 
-Show blog posts with the category `story`, then ones with `workshop`, then finally ones with no specified `category` at all (that is, all the rest).
+Shows blog posts with the category `story`, then ones with `workshop`, then finally ones with no specified `category` at all (that is, all the rest).
 
 ```markdown
 {% include list.html data="events" component="card" filters="date: ~2020" %}
 ```
 
-Show a list of events in `/_data/events.yaml` with the [card component](#card), only showing ones whose `date` fields contain "2020", effectively only showing the events from the year 2020.
+Shows a list of events in `/_data/events.yaml` with the [card component](#card), only showing ones whose `date` fields contain "2020", effectively only showing the events from the year 2020.
 
 ## Card
 
