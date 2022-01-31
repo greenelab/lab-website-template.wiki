@@ -552,7 +552,7 @@ A search can happen in a few different ways:
 - **Tags component** - Clicking on a tag in the [tags component](#tags) automatically searches the page for items that contain that tag.
 - **Permalink** - Appending `?search=some search` to the url automatically runs a search on that page (see [`/_layouts/member.html`](https://github.com/greenelab/lab-website-template/blob/main/_layouts/member.html) for a good use case).
 
-To show info about what items are being filtered, e.g. `Showing 12 of 60`, you can put a search info component on a page like `{% include search-info.html %}` (only visible if some items are being filtered or tags are being searched).
+To show info about what items are being filtered, e.g. `Showing 12 of 60`, you can put a search info component on a page like `{% include search-info.html %}` (only visible if something being searched).
 
 #### Search syntax
 
