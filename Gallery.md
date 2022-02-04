@@ -59,3 +59,12 @@ See what it looks like in action!
     Quantitative Marine Ecology Lab
   </a>
 </kbd>
+
+<kbd>
+  <a href="http://www.mmb-bioit.nl/">
+    <img src="https://user-images.githubusercontent.com/8326331/152589801-94f133d1-90a1-4d90-ab51-10ff8bcea5fc.png" height="150px" />
+    <br>
+    MMB-BioIT Lab
+  </a>
+</kbd>
+
