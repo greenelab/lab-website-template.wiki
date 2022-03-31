@@ -1,9 +1,9 @@
-The "main event" of this template is automatic citations.
+The "main event" of this template is citations that are generated automatically for you.
 It makes citing and maintaining large lists of publications easy.
 
 ## Basic Use
 
-The template comes with a basic setup for automatic citations that should meet the needs of most people.
+The template comes with a basic setup for citations that should meet the needs of most people.
 If you just want to get started as quickly as possible, follow these instructions.
 
 1. For each source you want to cite, just provide an id (and some extra details like a thumbnail and tags, if you want) in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml)
