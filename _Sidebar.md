@@ -8,7 +8,7 @@
 
 [📝 Basic Editing](https://github.com/greenelab/lab-website-template/wiki/Basic-Editing)
 
-[🤖 Automatic Citations](https://github.com/greenelab/lab-website-template/wiki/Automatic-Citations)
+[🤖 Citations](https://github.com/greenelab/lab-website-template/wiki/Citations)
 
 [⚙️ Advanced Editing](https://github.com/greenelab/lab-website-template/wiki/Advanced-Editing)
 
