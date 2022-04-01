@@ -38,9 +38,9 @@ _Example:_
 
 **`id`**
 
-Identifier for the source that [Manubot](https://manubot.org/) can understand and cite:
+Identifier for the source that [Manubot can understand and cite](https://github.com/manubot/manubot#cite):
 
-An identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc.), then a `:`, then the id itself.
+An identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc.), then a `:`, then the id itself, e.g. `doi:10.1098/rsif.2017.0387`, `pubmed:29424689`, `pmc:PMC5640425`, `arxiv:1806.05726`, etc.
 
 [See here](https://github.com/manubot/manubot/blob/main/manubot/cite/handlers.py) for a full list of identifier types that Manubot supports.
 
