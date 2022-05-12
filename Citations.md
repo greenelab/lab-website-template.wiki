@@ -1,16 +1,16 @@
 The "main event" of this template is citations that are generated automatically for you.
 It makes citing and maintaining large lists of publications easy.
+You can also fill in your own citation data when you need to.
 
 ## Basic Use
 
 The template comes with a basic setup for citations that should meet the needs of most people.
 If you just want to get started as quickly as possible, follow these instructions.
 
-1. For each source you want to cite, just provide an id (and some extra details like a thumbnail and tags, if you want) in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml)
+1. For each source you want to cite, just provide an id (and some extra details like a thumbnail and tags, if you want) in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml).
 2. [Push the new file to GitHub](Get-Started#edit-your-site).
-   If working from a fork, **[enable GitHub actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on the FORK, BEFORE opening the pull request**, otherwise automatic citations might not work
-3. The template will automatically fill in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and save the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml)
-4. Citation(s) in this file can then be displayed with the [[citation or list component | Components]] anywhere on your site
+3. The template will automatically fill in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and save the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml).
+4. Citation(s) in this file can then be displayed with the [[citation or list component | Components]] anywhere on your site.
 
 #### `sources.yaml`
 
@@ -79,8 +79,8 @@ When doing this, just make sure to format the info in the way that the template 
 See [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml) for reference.
 In particular, authors should be an array/list of full names, and dates should be in the format `"YYYY-MM-DD"`.
 
-\* Very rare and usually due to upstream issues  
-\*\* Maybe the source is too new or doesn't have readily-accessible metadata (e.g. a PDF)
+\* Very rare and usually due to upstream issues out of our control.
+\*\* Maybe the source is too new or doesn't have readily-accessible metadata (e.g. a PDF).
 
 #### `citations.yaml`
 
@@ -97,9 +97,9 @@ If you're familiar with JavaScript, this analogy might help to explain the diffe
 
 To make things easier to explain, here are some definitions:
 
-- **source** - a book, article, web page, film, or any other published item you want to cite
-- **metasource** - a single item that lists multiple sources, like how an author's [ORCID number](https://orcid.org/) can be used to get a list of their published works
-- **citation** - detailed information about a source, like author(s), publisher, publish date, url, issue number, journal, etc.
+- **source** - A book, article, web page, film, or any other published item you want to cite.
+- **metasource** - A single item that lists multiple sources, like how an author's [ORCID number](https://orcid.org/) can be used to get a list of their published works.
+- **citation** - Detailed information about a source, like author(s), publisher, publish date, url, issue number, journal, etc.
 
 #### Pipeline
 
@@ -122,9 +122,9 @@ In more detail, the basic steps of the pipeline are:
    Or you may want to split up your metasources by type, like `orcid-current-members.yaml` and `orcid-alumni.yaml`.
 2. In `_config.yaml`, you specify the names of the input files and which plugins they get passed to.
    By default, the template just reads regular sources as [described in the basic use section above](#basic-use).
-3. The template uses the plugins compile all of your inputs into a master list of sources
-4. The template will automatically fill in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and save the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml)
-5. Citation(s) in this file can then be displayed with the [[citation or list component | Components]] anywhere on your site
+3. The template uses the plugins compile all of your inputs into a master list of sources.
+4. The template will automatically fill in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and save the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml).
+5. Citation(s) in this file can then be displayed with the [[citation or list component | Components]] anywhere on your site.
 
 #### `_config.yaml`
 
