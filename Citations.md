@@ -73,14 +73,14 @@ See the [[link component | Components#link]].
 Any other field you put on a source will be passed through _untouched_ to the output citation.
 Optional.
 
-You may want to do this if Manubot generates some faulty information for a particular source\* and you want to override it, or if Manubot can't generate any citation info for a source\*\* and you need to manually fill it in yourself.
+You may want to do this if Manubot generates some faulty information for a particular source† and you want to override it, or if Manubot can't generate any citation info for a source†† and you need to manually fill it in yourself.
 
 When doing this, just make sure to format the info in the way that the template expects.
 See [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml) for reference.
 In particular, authors should be an array/list of full names, and dates should be in the format `"YYYY-MM-DD"`.
 
-\* Very rare and usually due to upstream issues out of our control.
-\*\* Maybe the source is too new or doesn't have readily-accessible metadata (e.g. a PDF).
+† Very rare and usually due to upstream issues out of our control.  
+†† Maybe the source is too new or doesn't have readily-accessible metadata (e.g. a PDF).
 
 #### `citations.yaml`
 
