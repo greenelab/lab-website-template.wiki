@@ -79,12 +79,12 @@ Normally your site is built automatically on GitHub if you're using [one of the 
 But if you want to preview changes to your site before pushing them to your GitHub repo for all to see, you can follow these steps to build and run the site on your computer.
 Most people wont need or want to do this.
 
-1. [Install Ruby](https://www.ruby-lang.org/en/documentation/installation/) v3+ (on Windows, use the [installer](https://rubyinstaller.org/downloads/) and the recommended version with the Devkit)
-2. [Install Bundler](https://bundler.io/) by running `gem install bundler`
-3. [Install Jekyll](https://jekyllrb.com/) by running `gem install jekyll`
-4. Go to the folder where you cloned your site, e.g. `cd your-lab-website`
-5. Bundle the site by running `bundle`
-6. Start the site by running `bundle exec jekyll serve --open-url --livereload --trace`
+1. [Install Ruby](https://www.ruby-lang.org/en/documentation/installation/) v3+ (on Windows, use the [installer](https://rubyinstaller.org/downloads/) and the recommended version with the Devkit).
+2. [Install Bundler](https://bundler.io/) by running `gem install bundler`.
+3. [Install Jekyll](https://jekyllrb.com/) by running `gem install jekyll`.
+4. Go to the folder where you cloned your site, e.g. `cd your-lab-website`.
+5. Bundle the site by running `bundle`.
+6. Start the site by running `bundle exec jekyll serve --open-url --livereload --trace`.
 
 If you're on Windows and getting errors, [see this thread](https://github.com/oneclick/rubyinstaller2/issues/96).
 
@@ -96,11 +96,11 @@ Normally your citations are built automatically on GitHub if you're using [one o
 But if you want to preview changes to your citations before pushing them to your GitHub repo for all to see, or GitHub is having problems generating the citations, you can follow these steps to run the automatic citation process on your computer.
 Most people wont need or want to do this.
 
-1. [Install Python](https://www.python.org/downloads/)
-2. [Install Manubot](https://github.com/manubot/manubot#installation)
-3. Go to the folder where you cloned your site, e.g. `cd your-lab-website`
-4. Add or change the desired papers in `/_data/sources.yaml`
-5. Generate citations by running `/auto-cite/python auto-cite.py`
+1. [Install Python](https://www.python.org/downloads/).
+2. [Install Manubot](https://github.com/manubot/manubot#installation).
+3. Go to the folder where you cloned your site, e.g. `cd your-lab-website`.
+4. Add or change the desired sources/papers in `/_data/sources.yaml`.
+5. Generate citations by running `python /auto-cite/auto-cite.py`.
 
 Citations should be automatically generated and output to `/_data/citations.yaml`.
 
@@ -137,8 +137,8 @@ prefer this:
 Files and folders used internally by Jekyll or other tools in the setup.
 You probably won't ever need to edit these.
 
-- `404.md` - A fallback page for when a user goes to a page that doesn't exist on your site
-- `.gitignore` - Files to not be tracked/included in your site's repo
+- `404.md` - A fallback page for when a user goes to a page that doesn't exist on your site.
+- `.gitignore` - Files to not be tracked/included in your site's repo.
 - `/_site` - The "compiled" output of the entire Jekyll site.
   Changes to it will get overwritten every time the site is rebuilt.
   This folder is the actual content that GitHub Pages publishes as your live site.
