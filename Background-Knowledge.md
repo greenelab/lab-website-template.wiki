@@ -3,7 +3,7 @@ Here are some very basic explanations of terminology and technologies used in th
 If all of these things look unfamiliar, this template might not be for you.
 However, the template tries to make things as simple as possible, and if you're willing to learn, you should still be able to use it.
 
-- A **repository** (or _repo_ for short) is a place to store code and other content for a project
+- A **repository** (or _repo_ for short) is a place to store code and other content for a project.
 - **[Git](https://try.github.io/)** is a way of tracking and making changes to code and other content in repos using a [command line](https://en.wikipedia.org/wiki/Command-line_interface).
 - **[GitHub](https://github.com/)** is an online place to store, view, track, share, and collaborate on code and other content in repos.
   You can make simple changes to your code on the GitHub website itself, but for other changes you'll need to use [Git](https://git-scm.com/).
