@@ -12,8 +12,9 @@ To set up the basics of your site, follow these one-time instructions:
 6. [Enable GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) on your repo with the default settings (`main` and `/root`).
 7. [Set up your site's url](#set-up-your-url) to **ensure the template can work properly**.
 8. Your site should be live!
-9. [Edit your site](#edit-your-site) by making changes **from a branch** or directly to `main`.
-   Unfortunately, making changes **from a fork** of your website repo is **[not supported](https://github.com/greenelab/lab-website-template/issues/110)**.
+
+Then you can [edit your site](#edit-your-site) by making changes **from a branch** or directly to `main`.
+Unfortunately, making changes **from a fork** of your website repo is **[not supported](https://github.com/greenelab/lab-website-template/issues/110)**.
 
 ## Edit your site
 
