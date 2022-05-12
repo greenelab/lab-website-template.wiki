@@ -74,12 +74,14 @@ Then, choose the workflow that best suits you:
 
 ### On GitHub
 
+This workflow is the easiest and requires no installation, but only allows changing 1 file at a time and usually isn't as nice as working in a good [text editor](https://code.visualstudio.com/) that has syntax highlighting, more advanced controls, etc.
+
 1. [Edit an item through the GitHub website interface](https://docs.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository)
 2. Choose _"Commit directly to the `main` branch"_ to publish your changes immediately, **OR** choose _"create a new branch and start a pull request"_ to preview your changes before merging and publishing them
 
-This workflow is the easiest and requires no installation, but only allows changing 1 file at a time and usually isn't as nice as working in a good [text editor](https://code.visualstudio.com/) that has syntax highlighting, more advanced controls, etc.
-
 ### On your computer
+
+This approach requires installing and experience with Git, but is usually easier for larger edits.
 
 1. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 2. Decide how you'll be making changes:
@@ -91,8 +93,6 @@ This workflow is the easiest and requires no installation, but only allows chang
 5. Edit the cloned site on your computer with your favorite [text editor](https://code.visualstudio.com/)
 6. [Commit and push the changes with Git](https://docs.github.com/en/github/managing-files-in-a-repository/managing-files-using-the-command-line)
 7. If working from a branch or fork, [make a pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) to your main website repo, preview the changes, and merge when ready to publish
-
-This approach requires installing and experience with Git, but is usually easier for larger edits.
 
 ## Update the template
 
