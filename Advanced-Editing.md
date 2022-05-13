@@ -98,9 +98,10 @@ Most people wont need or want to do this.
 
 1. [Install Python](https://www.python.org/downloads/).
 2. [Install Manubot](https://github.com/manubot/manubot#installation).
-3. Go to the folder where you cloned your site, e.g. `cd your-lab-website`.
-4. Add or change the desired sources/papers in `/_data/sources.yaml`.
-5. Generate citations by running `python /auto-cite/auto-cite.py`.
+3. [Install PyYAML](https://pypi.org/project/PyYAML/).
+4. Go to the folder where you cloned your site, e.g. `cd your-lab-website`.
+5. Add or change the desired sources/papers in `/_data/sources.yaml`.
+6. Generate citations by running `python /auto-cite/auto-cite.py`.
 
 Citations should be automatically generated and output to `/_data/citations.yaml`.
 
