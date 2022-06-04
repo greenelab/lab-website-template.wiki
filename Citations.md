@@ -7,7 +7,7 @@ You can also fill in your own citation data when you need to.
 The template comes with a basic setup for citations that should meet the needs of most people.
 If you just want to get started as quickly as possible, follow these instructions.
 
-1. For each source you want to cite, just provide [an id](https://github.com/manubot/manubot#cite) in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml).
+1. For each source you want to cite, just provide [an id](#sourcesyaml) in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml).
     1. If you want, you can also provide extra details like a thumbnail image and tags.
     2. If you need to, you can also manually input any citation details -- like author, publisher, date, etc. -- which will override the ones generated automatically.
 2. [Push the new file to GitHub](Get-Started#edit-your-site).
