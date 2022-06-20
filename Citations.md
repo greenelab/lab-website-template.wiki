@@ -54,8 +54,6 @@ _Example with manually overridden citation details:_
   publisher: Corrected Publisher Name
 ```
 
-_
-
 **`id`**
 
 Identifier for the source that [Manubot can understand and cite](https://github.com/manubot/manubot#cite).
