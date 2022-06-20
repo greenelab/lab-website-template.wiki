@@ -16,12 +16,23 @@ If you just want to get started as quickly as possible, follow these instruction
 
 #### `sources.yaml`
 
-_Example:_
+_Example with just `id`, the only required field:_
 
 ```yaml
 # a source
 - id: doi:10.12345
-  image: https://image-database.com/some-image
+  # author/date/publisher/etc filled in automatically by Manubot
+
+# another source
+...
+```
+
+_Example with manually added extra details:_
+
+```yaml
+# a source
+- id: arxiv:1806.05726
+  image: https://image-database.com/some-image.jpg
   tags:
     - biology
     - big data
@@ -33,14 +44,22 @@ _Example:_
     - type: website
       text: My Personal Website
       link: http://some-website.com/
-
-# another source
-...
 ```
+
+_Example with manually overridden citation details:_
+
+```yaml
+# a source
+- id: pmc:PMC5640425
+  publisher: Corrected Publisher Name
+```
+
+_
 
 **`id`**
 
-Identifier for the source that [Manubot can understand and cite](https://github.com/manubot/manubot#cite):
+Identifier for the source that [Manubot can understand and cite](https://github.com/manubot/manubot#cite).
+Required.
 
 An identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc.), then a `:`, then the id itself, e.g. `doi:10.1098/rsif.2017.0387`, `pubmed:29424689`, `pmc:PMC5640425`, `arxiv:1806.05726`, etc.
 
