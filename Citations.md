@@ -16,7 +16,7 @@ If you just want to get started as quickly as possible, follow these instruction
 
 #### `sources.yaml`
 
-_Example with just `id`, the only required field:_
+_Bare-bones example with just `id`:_
 
 ```yaml
 # a source
@@ -27,11 +27,12 @@ _Example with just `id`, the only required field:_
 ...
 ```
 
-_Example with manually added extra details:_
+_Example of manually adding extra details (optional):_
 
 ```yaml
 # a source
 - id: arxiv:1806.05726
+  # extra details
   image: https://image-database.com/some-image.jpg
   tags:
     - biology
@@ -46,7 +47,7 @@ _Example with manually added extra details:_
       link: http://some-website.com/
 ```
 
-_Example with manually overridden citation details:_
+_Example of overriding citation details:_
 
 ```yaml
 # a source
