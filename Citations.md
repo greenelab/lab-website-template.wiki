@@ -16,7 +16,7 @@ If you just want to get started as quickly as possible, follow these instruction
 
 #### `sources.yaml`
 
-_Bare-bones example with just `id`:_
+_Basic example with just `id`:_
 
 ```yaml
 # a source
