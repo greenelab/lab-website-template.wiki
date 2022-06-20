@@ -51,7 +51,7 @@ _Example with manually overridden citation details:_
 ```yaml
 # a source
 - id: pmc:PMC5640425
-  publisher: Corrected Publisher Name
+  publisher: Manually Corrected Publisher Name
 ```
 
 **`id`**
