@@ -292,8 +292,8 @@ If your list has `date` fields, it is also sorted from newest to oldest, and gro
 
 The component to show for each item in the list, such as a [card](#card), [portrait](#portrait), etc.
 
-Whichever component you use will expect each item in the list to have fields that match the component's parameters (except for the `style` parameter, see below).
-For example, the [card component](#card) will look for `image`, `name`, `tags`, etc. on the item.
+The fields in your list data should match what the chosen component takes as parameters (except for the `style` parameter, see below).
+For example, the [card component](#card) will look for `image`, `name`, `tags`, etc. on each item in the list.
 
 **`filters`**
 
