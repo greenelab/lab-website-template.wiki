@@ -399,7 +399,7 @@ Defaults to a larger card.
 ## Citation
 
 A citation for a particular source, with publication title, authors, publisher, date, thumbnail, tags, and extra links.
-See [[Automatic Citations | Automatic Citations]].
+See [[Citations | Citations]].
 
 ```markdown
 {%
@@ -418,7 +418,7 @@ The component finds this id in `/_data/citations.yaml` and automatically display
 
 The style variation of the citation.
 
-Set to `rich` to include [[thumbnail, tags, and extra links | Automatic Citations]].
+Set to `rich` to include [[thumbnail, tags, and extra links | Citations]].
 
 Defaults to a plain card with publication title, authors, publisher, and date.
 
