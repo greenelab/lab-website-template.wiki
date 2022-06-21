@@ -529,7 +529,7 @@ Left/right column content.
 ## Post Excerpt
 
 Excerpt and some metadata from a [[blog post | Basic Editing#blog-posts]].
-You probably won't need to use this component standalone, but rather with the [list component](#list) to list groups of members in your organization.
+You probably won't need to use this component standalone, but rather with the [list component](#list) to list several posts as a group.
 If you want to show a single post excerpt on a particular page, use the following example:
 
 ```markdown
