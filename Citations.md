@@ -194,8 +194,10 @@ Then, on another page, you display all ORCID citations from a specific team memb
 #### Cache
 
 If you have [hundreds of sources](https://greenelab.com/research/), generating the citations for all of them can take a while.
-To save time, when going through the list of source, the template skips ones that are already in [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml) (that have the same `id` field).
-To clear this "cache", simply delete the output file.
-Or if you want to re-generate the citation for a particular source, find its entry in `citations.yaml` and delete it.
+To save time, when going through the list of source, the template skips† ones that are already in [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml) (that have the same `_cache` field).
 
-**Note:** Even if a source is skipped, any field you manually put in the input will still be copied over.
+To clear this "cache", simply delete the output file and it will be generated from scratch the next time the citation process runs.
+Or, if you want to re-generate the citation for a particular source, find its entry in `citations.yaml` and delete it.
+
+† Note that only the Manubot part of the process is skipped, because it is the part that takes significant time.
+The pass-through of extra/overridden properties will still occur regardless.
