@@ -100,7 +100,7 @@ Most people wont need or want to do this.
 2. Go to the folder where you cloned your site, e.g. `cd your-lab-website`.
 3. Install needed Python packages by running `python -m pip install --upgrade --requirement ./auto-cite/requirements.txt`.
 4. Add or change the desired sources/papers in `/_data/sources.yaml`.
-5. Generate citations by running `python /auto-cite/auto-cite.py`.
+5. Generate citations by running `python ./auto-cite/auto-cite.py`.
 
 Citations should be automatically generated and output to `/_data/citations.yaml`.
 
