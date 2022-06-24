@@ -386,7 +386,9 @@ See the [tags component](#tags).
 
 **`repo`**
 
-GitHub repo to automatically fetch additional tags (aka "topics") from.
+GitHub repository to automatically fetch additional tags from.
+
+See the [tags component](#tags).
 
 **`style`**
 
@@ -444,11 +446,12 @@ Can be a comma-separated string or an array.
 
 **`repo`**
 
-GitHub repo to automatically fetch additional tags (aka "topics") from.
+GitHub repository to automatically fetch additional ["tags"](https://github.com/topics) from.
+Provide only the user/organization-name and repo-name, e.g. `greenelab/deep-review`.
 
 **`link`**
 
-What page to go to when clicking on a tag.
+What page of your site to go to when clicking on a tag.
 The template will go to this page and [search](#search) for items that have that tag.
 
 Defaults to the current page (i.e. the page that the component is on).
