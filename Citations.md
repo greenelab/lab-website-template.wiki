@@ -88,6 +88,8 @@ Do this if you want to manually provide all of the citation details for a source
 Url to a [[striking image | Tips]] for the source.
 [Highly recommended](https://github.com/manubot/catalog#thumbnail-guidelines).
 
+See the [[citation component | Components#citation]].
+
 **`tags`**
 
 List of tags for the source.
