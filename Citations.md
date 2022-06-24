@@ -1,15 +1,20 @@
-The "main event" of this template is citations that are generated automatically for you.
-It makes citing and maintaining large lists of publications easy.
+The template makes citing and maintaining large lists of publications easy.
 You can also fill in your own citation data when you need to.
+
+## Manubot
+
+Citations in this template are made possible by **Manubot**, a suite of tools that (among many other things) lets you automatically generate a citation with full details from just a short identifier for a publication.
+
+<img src="https://raw.githubusercontent.com/manubot/resources/main/brand/logo-192x192.png" height="100px" />
+
+https://manubot.org/
 
 ## Basic Use
 
 The template comes with a basic setup for citations that should meet the needs of most people.
 If you just want to get started as quickly as possible, follow these instructions.
 
-1. For each source you want to cite, just provide [an id](#sourcesyaml) in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml).
-    1. If you want, you can also provide extra details like a thumbnail image and tags.
-    2. If you need to, you can also manually input any citation details -- like author, publisher, date, etc. -- which will override the ones generated automatically.
+1. For each source you want to cite, just provide [an id](#sourcesyaml) in [`/_data/sources.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/sources.yaml), and some other details if you want (see below).
 2. [Push the new file to GitHub](Get-Started#edit-your-site).
 3. The template will automatically fill in the authors, publisher, date, etc. (using [Manubot](https://manubot.org/)), and save the details to [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml).
 4. Citation(s) in this file can then be displayed with the [[citation or list component | Components]] anywhere on your site.
@@ -27,13 +32,13 @@ _Basic example with just `id`:_
 ...
 ```
 
-_Example of manually adding extra details (optional):_
+_Example of providing extra details:_
 
 ```yaml
 # a source
 - id: arxiv:1806.05726
-  # extra details
-  image: https://image-database.com/some-image.jpg
+  # extra details that template can display nicely (can't be filled in by Manubot)
+  image: https://publisher.com/striking-image-for-your-paper.jpg
   tags:
     - biology
     - big data
@@ -47,7 +52,7 @@ _Example of manually adding extra details (optional):_
       link: http://some-website.com/
 ```
 
-_Example of overriding citation details:_
+_Example of overriding certain Manubot citation details:_
 
 ```yaml
 # a source
@@ -55,43 +60,53 @@ _Example of overriding citation details:_
   publisher: Manually Corrected Publisher Name
 ```
 
+_Example of ignoring Manubot and providing everything manually:_
+
+```yaml
+# a source (no id field provided)
+- title: Some Publication Title
+  authors:
+    - Steve McQueen
+  date: 2021-01-01
+  publisher: bioRxiv
+  link: biorxiv.org/1234
+```
+
 **`id`**
 
 Identifier for the source that [Manubot can understand and cite](https://github.com/manubot/manubot#cite).
-Required.
 
 An identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc.), then a `:`, then the id itself, e.g. `doi:10.1098/rsif.2017.0387`, `pubmed:29424689`, `pmc:PMC5640425`, `arxiv:1806.05726`, etc.
 
 [See here](https://github.com/manubot/manubot/blob/main/manubot/cite/handlers.py) for a full list of identifier types that Manubot supports.
 
+If you omit this field or leave it blank, the template will skip running Manubot on it.
+Do this if you want to manually provide all of the citation details for a source yourself (see the "pass through" feature below).
+
 **`image`**
 
 Url to a [[striking image | Tips]] for the source.
-Optional, but [highly recommended](https://github.com/manubot/catalog#thumbnail-guidelines).
+[Highly recommended](https://github.com/manubot/catalog#thumbnail-guidelines).
 
 **`tags`**
 
 List of tags for the source.
-Optional.
 
 See the [[tags component | Components#tags]].
 
 **`repo`**
 
-GitHub repo for the source to automatically fetch additional tags (aka "topics") from.
-Optional.
+GitHub repository to automatically fetch additional tags (aka "[topics](https://github.com/topics)") from.
 
 **`extra-links`**
 
 List of supplementary links for the source, aside from the one Manubot generates for the citation.
-Optional.
 
 See the [[link component | Components#link]].
 
 **`date` / `authors` / `publisher` / other**
 
-Any other field you put on a source will be passed through _untouched_ to the output citation.
-Optional.
+Any other field you put on a source will always be passed through _untouched_ to the output citation.
 
 You may want to do this if Manubot generates some faulty information for a particular source† and you want to override it, or if Manubot can't generate any citation info for a source†† and you need to manually fill it in yourself.
 
