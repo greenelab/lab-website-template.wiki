@@ -96,8 +96,9 @@ See the [[tags component | Components#tags]].
 
 **`repo`**
 
-GitHub repository to automatically fetch additional tags (aka "[topics](https://github.com/topics)") from.
-Just the user/org and repo-name, e.g. `greenelab/deep-review`.
+GitHub repository to automatically fetch additional tags from.
+
+See the [[tags component | Components#tags]].
 
 **`extra-links`**
 
