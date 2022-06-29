@@ -400,29 +400,24 @@ Defaults to a larger card.
 
 ## Citation
 
-A citation for a particular source, with publication title, authors, publisher, date, thumbnail, tags, and extra links.
+A citation for a particular source, with regular citation details and extra "rich" details.
+You probably won't need to use this component standalone, but rather with the [list component](#list) to list data from your `citations.yaml` file.
 See [[Citations | Citations]].
 
 ```markdown
 {%
   include citation.html
-  id="doi:10.7554/eLife.32822"
   style="rich"
 %}
 ```
-
-**`id`**
-
-Identifier for the source you want to cite.
-The component finds this id in `/_data/citations.yaml` and automatically displays the rest.
 
 **`style`**
 
 The style variation of the citation.
 
-Set to `rich` to include [[thumbnail, tags, and extra links | Citations]].
+Defaults to a plain card with just the [[citation details | Citations#citation-details]] for the source.
 
-Defaults to a plain card with publication title, authors, publisher, and date.
+Set to `rich` to also show [[rich details | Citations#rich-details]].
 
 ## Tags
 
