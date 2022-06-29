@@ -300,9 +300,13 @@ For example, the [card component](#card) will look for `image`, `name`, `tags`, 
 Allows you to split your list into groups by any field, only displaying a "sub-list".
 This is useful for splitting or sorting your list by certain traits, like displaying your students before your programmers.
 
+In the format `field: value, field: value, field: value`.
+Values can be strings (with white space), numbers, or true/false.
+
 Comma-separate filters to use multiple.
-Leave a value blank to select all items that don't have that field specified.
 Prefix a value with a `~` to look for partial matches instead of exact/full matches.
+Leave a value blank to select all items that don't have that field specified.
+Put just `~` for a value to select all items that _do_ have that field specified.
 
 **`style`**
 
