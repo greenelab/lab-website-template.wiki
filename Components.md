@@ -297,7 +297,7 @@ For example, the [card component](#card) will look for `image`, `name`, `tags`, 
 
 **`filters`**
 
-Allows you to split your list into groups by any field, only displaying a "sub-list".
+Allows you to split your list into groups by **any arbitrary field**, only displaying a "sub-list".
 This is useful for splitting or sorting your list by certain traits, like displaying your students before your programmers.
 
 In the format `field: value, field: value, field: value`.
@@ -406,14 +406,26 @@ Defaults to a larger card.
 
 A citation for a particular source, with regular citation details and extra "rich" details.
 You probably won't need to use this component standalone, but rather with the [list component](#list) to list data from your `citations.yaml` file.
-See [[Citations | Citations]].
 
 ```markdown
 {%
   include citation.html
+  lookup="doi:10.1016/j.csbj.2020.05.017"
   style="rich"
 %}
 ```
+
+**`...parameters...`**
+
+This component takes a handful of citation and rich details that are explained fully on the [[citation page | Citations#sourcesyaml]].
+
+**`lookup`**
+
+_Only needed when you are using this component standalone to selectively display a single citation._
+
+If the citation you want to display is already part of your [[citations | Citations]] workflow, you can have this component pull all the details directly from there, rather than manually re-writing all of the parameters (title, authors, publisher, etc).
+
+Provide the id (exact match) or the title (partial match) of the citation that you want to lookup from `citations.yaml`.
 
 **`style`**
 
