@@ -86,7 +86,7 @@ Do this if you want to manually provide all of the citation details for a source
 
 ### Citation details
 
-These details should ideally be generated automatically by Manubot, but you can still provide some of them to manually correct Manubot's work, or provide all of them when bypassing Manubot all-together (see above).
+These details should ideally be generated automatically by Manubot, but you can still provide some of them to manually override Manubot's details, or provide all of them when bypassing Manubot all-together (see above).
 
 **`title`**
 
@@ -140,7 +140,7 @@ See the [[link component | Components#link]].
 ### Other details
 
 Any other fields you put in `sources.yaml` will always be passed through, _untouched_, to the output in `citations.yaml`.
-This is why providing a citation detail yourself will override the one returned from Manubot.
+The overriding explained above is just a result of this simple behavior, it is not handled as a special case.
 
 Of course, if you attach a custom field, it won't be visible on your site unless it is a field that's supported by the component you are using to display the citation.
 
