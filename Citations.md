@@ -27,9 +27,6 @@ _Basic example with just `id`:_
 # a source
 - id: doi:10.12345
   # author/date/publisher/etc filled in automatically by Manubot
-
-# another source
-...
 ```
 
 _Example of providing "rich" details:_
