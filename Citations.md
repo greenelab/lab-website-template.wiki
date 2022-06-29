@@ -82,11 +82,11 @@ Put an identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `a
 [See here](https://github.com/manubot/manubot/blob/main/manubot/cite/handlers.py) for a full list of identifier types that Manubot supports.
 
 _If you omit this field or leave it blank, the template will skip running Manubot on it._
-Do this if you want to manually provide all of the citation details for a source yourself (see below).
+Do this if you want to manually provide all of the [citation details](#citation-details) for a source yourself.
 
 ### Citation details
 
-These details should ideally be generated automatically by Manubot, but you can still provide some of them to manually override Manubot's details, or provide all of them when bypassing Manubot all-together (see above).
+These details should ideally be generated automatically by Manubot, but you can still provide some of them to manually override Manubot's details, or provide all of them when [bypassing Manubot all-together](#for-manubot).
 
 **`title`**
 
@@ -140,7 +140,7 @@ See the [[link component | Components#link]].
 ### Other details
 
 Any other fields you put in `sources.yaml` will always be passed through, _untouched_, to the output in `citations.yaml`.
-The overriding explained above is just a result of this simple behavior, it is not handled as a special case.
+The [ability to override citation details](#citation-details) is just a result of this simple behavior; it is not handled as a special case.
 
 Of course, if you attach a custom field, it won't be visible on your site unless it is a field that's supported by the component you are using to display the citation.
 
