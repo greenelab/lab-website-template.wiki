@@ -32,12 +32,12 @@ _Basic example with just `id`:_
 ...
 ```
 
-_Example of providing extra details:_
+_Example of providing "rich" details:_
 
 ```yaml
 # a source
 - id: arxiv:1806.05726
-  # extra details that template can display nicely (can't be filled in by Manubot)
+  # extra "rich" details that template can display nicely (can't be filled in by Manubot)
   image: https://publisher.com/striking-image-for-your-paper.jpg
   tags:
     - biology
@@ -52,7 +52,7 @@ _Example of providing extra details:_
       link: http://some-website.com/
 ```
 
-_Example of overriding certain Manubot citation details:_
+_Example of overriding a Manubot citation detail:_
 
 ```yaml
 # a source
@@ -67,32 +67,63 @@ _Example of ignoring Manubot and providing everything manually:_
 - title: Some Publication Title
   authors:
     - Steve McQueen
-  date: 2021-01-01
   publisher: bioRxiv
+  date: 2021-01-01
   link: biorxiv.org/1234
 ```
+
+#### For Manubot
 
 **`id`**
 
 Identifier for the source that [Manubot can understand and cite](https://github.com/manubot/manubot#cite).
 
-An identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc.), then a `:`, then the id itself, e.g. `doi:10.1098/rsif.2017.0387`, `pubmed:29424689`, `pmc:PMC5640425`, `arxiv:1806.05726`, etc.
+Put an identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `arxiv`, etc.), then a `:`, then the id itself, e.g. `doi:10.1098/rsif.2017.0387`, `pubmed:29424689`, `pmc:PMC5640425`, `arxiv:1806.05726`, etc.
 
 [See here](https://github.com/manubot/manubot/blob/main/manubot/cite/handlers.py) for a full list of identifier types that Manubot supports.
 
-If you omit this field or leave it blank, the template will skip running Manubot on it.
-Do this if you want to manually provide all of the citation details for a source yourself (see the "pass through" feature below).
+_If you omit this field or leave it blank, the template will skip running Manubot on it._
+Do this if you want to manually provide all of the citation details for a source yourself (see below).
+
+#### Citation details
+
+These details should ideally be generated automatically by Manubot, but you can still provide some or all of them to manually correct Manubot or ignore Manubot all together.
+
+**`title`**
+
+Title of the source.
+
+**`authors`**
+
+Array/list of in-order author full names.
+
+**`publisher`**
+
+Publisher of the source.
+
+**`date`**
+
+Publication date (or any notable date) for the source, in the format `YYYY-MM-DD`.
+
+**`link`**
+
+Main link for the source. 
+The [[citation component | Components#citation]] uses this link when clicking on the title or thumbnail image.
+
+#### "Rich" details
+
+Extra "rich" details that template can display nicely with the [[citation component | Components#citation]].
+These are things that couldn't be generated automatically by Manubot because they require human discretion.
 
 **`image`**
 
 Url to a [[striking image | Tips]] for the source.
 [Highly recommended](https://github.com/manubot/catalog#thumbnail-guidelines).
-
-See the [[citation component | Components#citation]].
+Shows up as a square thumbnail next to the citation details.
 
 **`tags`**
 
-List of tags for the source.
+List of tags to show underneath the citation details.
 
 See the [[tags component | Components#tags]].
 
@@ -104,22 +135,9 @@ See the [[tags component | Components#tags]].
 
 **`extra-links`**
 
-List of supplementary links for the source, aside from the one Manubot generates for the citation.
+List of supplementary links to show underneath the citation details.
 
 See the [[link component | Components#link]].
-
-**`date` / `authors` / `publisher` / other**
-
-Any other field you put on a source will always be passed through _untouched_ to the output citation.
-
-You may want to do this if Manubot generates some faulty information for a particular source† and you want to override it, or if Manubot can't generate any citation info for a source†† and you need to manually fill it in yourself.
-
-When doing this, just make sure to format the info in the way that the template expects.
-See [`/_data/citations.yaml`](https://github.com/greenelab/lab-website-template/blob/main/_data/citations.yaml) for reference.
-In particular, authors should be an array/list of full names, and dates should be in the format `"YYYY-MM-DD"`.
-
-† Very rare and usually due to upstream issues out of our control.  
-†† Maybe the source is too new or doesn't have readily-accessible metadata (e.g. a PDF).
 
 ### `citations.yaml`
 
