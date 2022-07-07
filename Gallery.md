@@ -68,3 +68,12 @@ See what it looks like in action!
   </a>
 </kbd>
 
+<kbd>
+  <a href="https://weiserevanslab.org/">
+    <img src="https://user-images.githubusercontent.com/8326331/177845885-ecf984df-c925-42b3-a184-c3ac63b6fd15.png" height="150px" />
+    <br>
+    Weiser-Evans Laboratory
+  </a>
+</kbd>
+
+
