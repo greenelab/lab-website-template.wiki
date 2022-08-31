@@ -226,8 +226,8 @@ _Example:_
 An [ORCID number](https://orcid.org/) for an author.
 The plugin fetches all known sources associated with the author in the ORCID database.
 
-Sometimes an ORCID number for an author will return source IDs that Manubot does not know how to cite, e.g. `eid:2-s2.0-85041428367`.
-In this case, the template logs an error message, but does **NOT** exit with an error code.
+Sometimes an ORCID number for an author will return source IDs that Manubot does not know how to cite, e.g. `eid:123345`.
+In this case, the template will log an error message, but will **NOT** exit with an error code.
 
 **`page` or any other field**
 
