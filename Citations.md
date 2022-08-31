@@ -84,6 +84,8 @@ Put an identifier type (like `doi`, `url`, `isbn`,  `pmc`, `pmcid`, `pubmed`, `a
 _If you omit this field or leave it blank, the template will skip running Manubot on it._
 Do this if you want to manually provide all of the [citation details](#citation-details) for a source yourself.
 
+If Manubot is unable to generate a citation for this ID, the template will log an error message and will exit with an error code.
+
 ### Citation details
 
 These details should ideally be generated automatically by Manubot, but you can still provide some of them to manually override Manubot's details, or provide all of them when [bypassing Manubot all-together](#for-manubot).
@@ -223,6 +225,9 @@ _Example:_
 
 An [ORCID number](https://orcid.org/) for an author.
 The plugin fetches all known sources associated with the author in the ORCID database.
+
+Sometimes an ORCID number for an author will return source IDs that Manubot does not know how to cite, e.g. `eid:2-s2.0-85041428367`.
+In this case, the template logs an error message, but does **NOT** exit with an error code.
 
 **`page` or any other field**
 
