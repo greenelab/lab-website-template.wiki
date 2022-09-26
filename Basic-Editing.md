@@ -76,7 +76,7 @@ Overrides the site-wide default in the [config file](#config-file).
 
 **`header-dark` / `footer-dark`**
 
-Whether to make the header/footer solid background color dark or light.
+Whether to make the header/footer solid overlay color dark or light.
 Defaults to `true`.
 
 Overrides the site-wide default in the [config file](#config-file).
@@ -154,7 +154,7 @@ Can be set to `none` to display a solid color.
 
 **`header-dark` / `footer-dark`**
 
-Whether to make the default header/footer solid background color for pages dark or light.
+Whether to make the default header/footer solid overlay color for pages dark or light.
 Defaults to `true`.
 
 **`baseurl`**
