@@ -149,7 +149,7 @@ Several of the [[Components | Components]] use these icons.
 
 #### Front matter
 
-Markdown files can also have a section at the top called the "[front matter](https://assemble.io/docs/YAML-front-matter.html)" to hold metadata about the page in YAML format.
+Markdown files can also have a section at the top called the "[front matter](https://assemble.io/docs/YAML-front-matter.html)" to hold metadata about the page in YAML format. In the case of this template, this is how you can pass special per-page details to the template to display in various ways, as you will see in later pages of this documentation.
 
 ```markdown
 ---
