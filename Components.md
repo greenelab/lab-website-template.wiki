@@ -117,7 +117,7 @@ Url to an image for the figure.
 **`caption`**
 
 Caption for the figure.
-Can contain Markdown.
+Can contain arbitrary content like Markdown or other components using Liquid's .
 
 **`link`**
 
@@ -204,7 +204,7 @@ A few words work best.
 **`text`**
 
 Text to show below the heading.
-Can contain Markdown.
+Using [Liquid's `capture` function](https://shopify.github.io/liquid/tags/variable/#capture), you can also give it markdown, other components, or any other arbitrary content.
 
 ## Link
 
