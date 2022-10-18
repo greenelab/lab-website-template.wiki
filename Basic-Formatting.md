@@ -149,7 +149,7 @@ Several of the [[Components | Components]] use these icons.
 
 #### Front matter
 
-Markdown files can also have a section at the top called the "[front matter](https://assemble.io/docs/YAML-front-matter.html)" to hold metadata about the page in YAML format. In the case of this template, this is how you can pass special per-page details to the template to display in various ways, as you will see in later pages of this documentation.
+Markdown files can also have a section at the top called the "[front matter](https://assemble.io/docs/YAML-front-matter.html)" to hold metadata about the page in YAML format.
 
 ```markdown
 ---
@@ -158,4 +158,15 @@ description: A nice description of the page
 ---
 
 Regular markdown
+```
+
+This is how you can pass special per-page details to the template to display in various ways, as you will see in later pages of this documentation.
+
+**Important note**: Jekyll, the tool that this template is built upon, will not process any files that do not have a front matter. If you have a `.md` file without a front matter, it will not be converted to an `.html` file and thus [[will not end up on your site | Background-Knowledge]]. If you really don't need any page metadata, you can just put an empty front matter like this:
+
+```markdown
+---
+---
+
+Markdown content
 ```
