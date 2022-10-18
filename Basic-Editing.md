@@ -23,6 +23,8 @@ Likewise, the `index.md` file in the root of the template is the landing/home pa
 The pages built into this template – `/blog`, `/contact`, etc – are just a side effect of this behavior.
 You can delete/change/add them at will to change what pages are on your site.
 
+Note that **[[having a front matter is required | Basic Formatting#front-matter]]** for your page to show up on your site.
+
 _Example:_
 
 ```markdown
