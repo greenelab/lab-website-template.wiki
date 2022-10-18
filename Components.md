@@ -34,6 +34,8 @@ Unless noted otherwise, all parameters are optional and have graceful fallbacks 
 
 ## Section
 
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#section)**
+
 Each page's main content can be split up into sections.
 The sections span the entire width of the page, and have alternating white and light-gray backgrounds by default.
 
@@ -42,7 +44,6 @@ Use this component to create a section break (i.e. end the previous section and 
 Empty sections are automatically removed, so if you want to style the first section on a page, just put this component before any other content.
 
 ```markdown
-
 Previous section of content
 
 {%
@@ -78,6 +79,8 @@ Defaults to `false`.
 
 ## Banner
 
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#banner)**
+
 A basic, full-width image.
 If used in combination with a `full` [section component](#section), it spans the entire width of the page.
 
@@ -97,6 +100,8 @@ For images that contain or require important text content, use a figure componen
 Url to an image for the banner.
 
 ## Figure
+
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#figure)**
 
 An image, a caption, and a link.
 
@@ -133,6 +138,8 @@ If neither are specified, defaults to the image's natural dimensions.
 If both are specified, `width` takes priority to preserve the aspect ratio of the original image.
 
 ## Gallery
+
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#gallery)**
 
 A gallery of image tiles, with links and tooltips.
 
@@ -174,6 +181,8 @@ Defaults to keeping the image tiles at their natural aspect ratio.
 
 ## Feature
 
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#feature)**
+
 An image, a heading, some text, and a link.
 Useful for your home page, where you want to highlight key points about your lab.
 If you put multiple of these components in a row, the image and text sides alternate.
@@ -207,6 +216,8 @@ Text to show below the heading.
 Using [Liquid's `capture` function](https://shopify.github.io/liquid/tags/variable/#capture), you can also give it markdown, other components, or any other arbitrary content.
 
 ## Link
+
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#link)**
 
 A link with icon and/or text.
 
@@ -267,6 +278,8 @@ Set to `button` to make the link look like a button (rounded rectangle with a so
 Defaults to a plain style.
 
 ## List
+
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#list)**
 
 A generic and flexible way to automatically list large sets of items.
 Takes any list, filters it, and displays each item with as a component of your choice.
@@ -341,6 +354,8 @@ Shows a list of events in `/_data/events.yaml` with the [card component](#card),
 
 ## Card
 
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#card)**
+
 A multi-size, flexible card with an image, link, text, and tags.
 
 ```markdown
@@ -404,6 +419,8 @@ Defaults to a larger card.
 
 ## Citation
 
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#citation)**
+
 A citation for a particular source, with regular citation details and extra "rich" details.
 You probably won't need to use this component standalone, but rather with the [list component](#list) to list data from your `citations.yaml` file.
 
@@ -437,6 +454,8 @@ Set to `rich` to also show [[rich details | Citations#rich-details]].
 
 ## Tags
 
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#tags)**
+
 A list of clickable tags.
 
 This component is used in other components such as the [card](#card) and [citation](#citation) components, and in other places in the template.
@@ -469,6 +488,8 @@ Defaults to the current page (i.e. the page that the component is on).
 
 ## Portrait
 
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#portrait)**
+
 A portrait for a [[team member | Basic Editing#team-members]], with image, link, name, and role.
 You probably won't need to use this component standalone, but rather with the [list component](#list) to list groups of members in your organization.
 If you want to show a single team member on a particular page, use the following example:
@@ -485,6 +506,8 @@ If you want to show a single team member on a particular page, use the following
 Filename of the team member page (without `.md` extenion).
 
 ## Role
+
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#role)**
 
 A team member role, with icon, text, and description.
 You probably wont need to use this component directly, as it's already included in the portrait component and on the member pages.
@@ -519,6 +542,8 @@ Defaults to `false`.
 
 ## Two Col
 
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#two-col)**
+
 A generic two-column layout (that collapses into a single column when the screen is smaller).
 A good use of this is to put two [figure components](#figure) side by side.
 
@@ -542,6 +567,8 @@ Left/right column content.
 
 ## Post Excerpt
 
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#post-excerpt)**
+
 Excerpt and some metadata from a [[blog post | Basic Editing#blog-posts]].
 You probably won't need to use this component standalone, but rather with the [list component](#list) to list several posts as a group.
 If you want to show a single post excerpt on a particular page, use the following example:
@@ -559,6 +586,8 @@ Filename of the blog post (without `YYYY-MM-DD` date prefix or `.md` extension).
 
 ## Search
 
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#search)**
+
 The template can automatically, instantaneously hide/filter [certain components](https://github.com/greenelab/lab-website-template/blob/main/js/search.js) on the page based on a search query.
 A search can happen in a few different ways:
 
@@ -571,11 +600,13 @@ To show info about what items are being filtered, e.g. `Showing 12 of 60`, you c
 #### Search syntax
 
 You can search for terms, phrases, and tags, like `term1 term2 "full phrase 1" "full phrase 2" "tag: some tag" "tag: another tag"`.
-Items that contain **all of the terms**, **at least one of the phrases**, and **at least one of the tags**  will be considered a match.
+Items that contain **all of the terms**, **at least one of the phrases**, and **at least one of the tags** will be considered a match.
 Search words will be highlighted in the results (if they're longer than 2 characters).
 Searching is case insensitive.
 
 ## Site Search
+
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#site-search)**
 
 The regular search box component explained above only searches the current page.
 This site search component searches your _whole site_, using Google.
@@ -590,6 +621,8 @@ Note that currently, this is a just a simple search box that _links to_ a Google
 In the future it may be extended to allow instantaneous searching right on the page, i.e. without having to navigate away to Google to see results.
 
 ## Embeds
+
+**[👁️ PREVIEW](https://lab-website-template.netlify.app/testbed#embeds)**
 
 Most social media sites have some sort of way to embed content posted there into other websites.
 [Here is Twitter's](https://publish.twitter.com/) for embedding timelines and the like.
