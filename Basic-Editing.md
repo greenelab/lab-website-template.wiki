@@ -162,12 +162,7 @@ Defaults to `true`.
 
 **`baseurl`**
 
-Tells Jekyll what directory, relative to the root, your site is being hosted from.
-Basically, this is the part of the url that is _after_ the domain but _before_ the sub-pages on your site, like `https://some-domain.com/BASEURL/about-page`.
-**This field needs to be set properly for your website to appear and behave correctly.**
-Failing to do so can cause unexpected problems, like non-working links, build errors, and site appearing plain/un-styled.
-
-If you're not sure what to set this to, [[see here | Get Started#set-up-your-url]].
+[[See here | Get Started#set-up-your-url]].
 
 **`links`**
 
