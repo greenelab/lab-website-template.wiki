@@ -95,7 +95,7 @@ To set this up, follow these one-time instructions:
     - `GitHub pull request comment → Deploy Preview succeeded`
     - `GitHub pull request comment → Deploy Preview failed`  
 
-Now, when you open or update a pull request on GitHub, Netlify will post a comment on it with a specific, temporary link that shows the site with the new changes (i.e. how your live site will look after the pull request is merged).
+Now, when you open or update a pull request on GitHub, Netlify will post a comment on it with a temporary link specific to that pull request that shows the site with the new changes (i.e. how your live site will look after the pull request is merged).
 
 It will also put a [check](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/about-required-status-checks)/[status](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-status-checks) on the pull request that shows a big red warning if the changes cause the site to fail to compile for some reason.
 You can use this to [prevent merging/publishing](https://docs.github.com/en/github/administering-a-repository/managing-a-branch-protection-rule) when the changes fail.
