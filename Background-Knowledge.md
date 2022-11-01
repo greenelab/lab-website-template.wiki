@@ -1,6 +1,6 @@
 Here are some very basic explanations of terminology and technologies used in this template to help you interpret the rest of the documentation.
 
-**If all of these things look unfamiliar, this template might not be for you.*
+**If all of these things look unfamiliar, this template might not be for you.**
 However, the template tries to make things as simple as possible, and if you're willing to learn, you should still be able to use it.
 
 - A **repository** (or _repo_ for short) is a place to store code and other content for a project.
