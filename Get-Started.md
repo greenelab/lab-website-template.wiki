@@ -13,7 +13,6 @@ To set up the basics of your site, follow these one-time instructions:
 7. [Set up your site's url](#set-up-your-url) (**to ensure the template can work properly, ⚠️ NOT OPTIONAL**).
 8. [Set up previews](#set-up-previews) (if you want to be able to preview changes before publishing them).
 9. Your site should be live!
-10. [Edit your site](#edit-your-site) to make changes.
 
 ## Edit your site
 
