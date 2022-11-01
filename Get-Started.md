@@ -5,16 +5,15 @@ To set up the basics of your site, follow these one-time instructions:
 1. [Make a GitHub account](https://github.com/join).
 2. Start your copy of this template in one of two ways:
     1. [**Generate** a new repo from this template under your account](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template) with the <img src="https://user-images.githubusercontent.com/8326331/106949308-c4877180-66fa-11eb-9300-9468cb8a6aaa.png" height="20px" alt="Use this template"/> button (leave `Include all branches` unchecked), if you want a fresh copy of the template and a clean break.
-    2. [**Fork** this repo under your account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) with the <img src="https://user-images.githubusercontent.com/8326331/106949309-c4877180-66fa-11eb-86fd-d0a2741e49d0.png" height="20px" alt="Fork"/> button, if you want to more easily [update your template version](#update-the-template) and you're okay with having the [the development of this template](https://github.com/greenelab/lab-website-template/commits/main) in your [commit history](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History).
+    2. [**Fork** this repo under your account](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo) with the <img src="https://user-images.githubusercontent.com/8326331/106949309-c4877180-66fa-11eb-86fd-d0a2741e49d0.png" height="20px" alt="Fork"/> button, if you want to more easily [update your template version](#update-the-template) and you're okay with having the [the development of this template](https://github.com/greenelab/lab-website-template/commits/main) in your repo's commit and actions history.
 3. Name your repo something like `your-lab-website` (to avoid confusion with the template itself).
 4. Make sure ["template repository"](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository) is OFF in your repo settings (so people don't accidentally use it as a template or confuse it with Lab Website Template itself).
-5. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo to allow automatic citations.
-6. [Enable GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) on your repo with the default settings (`main` and `/root`).
-7. [Set up your site's url](#set-up-your-url) to **ensure the template can work properly**.
-8. Your site should be live!
-
-Then you can [edit your site](#edit-your-site) by making changes **from a branch** or directly to `main`.
-Unfortunately, making changes **from a fork** of your website repo is **[not supported](https://github.com/greenelab/lab-website-template/issues/110)**.
+5. [Enable GitHub Actions](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/disabling-or-limiting-github-actions-for-a-repository) on your repo (to allow automatic citations).
+6. [Enable GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) on your repo with the default settings (to start hosting your site).
+7. [Set up your site's url](#set-up-your-url) (**to ensure the template can work properly, ⚠️ NOT OPTIONAL**).
+8. [Set up previews](#set-up-previews) (if you want to be able to preview changes before publishing them).
+9. Your site should be live!
+10. [Edit your site](#edit-your-site) to make changes.
 
 ## Edit your site
 
@@ -36,7 +35,7 @@ This approach requires installing and experience with Git, but is usually easier
 2. Decide how you'll be making changes:
     1. Make changes directly to the `main` branch of your website repo (_publishes changes immediately_).
     2. Make changes to another branch (e.g. `add-sarah-bio`) of your website repo (_allows previewing changes before publishing_).
-    3. ~Make changes to a fork of your website repo (_allows previewing changes before publishing_).~ Unfortunately, this method is **[not supported](https://github.com/greenelab/lab-website-template/issues/110)**.
+    3. ~Make changes to a fork of your website repo (_allows previewing changes before publishing_).~ Unfortunately, ⚠️ **making changes from a fork is [not supported](https://github.com/greenelab/lab-website-template/issues/110)**, due to GitHub security limitations.
 3. [Clone](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository) the repo to your computer.
 4. Edit the cloned site on your computer with your favorite [text editor](https://code.visualstudio.com/).
 5. [Commit and push the changes with Git](https://docs.github.com/en/github/managing-files-in-a-repository/managing-files-using-the-command-line).
@@ -44,21 +43,26 @@ This approach requires installing and experience with Git, but is usually easier
 
 ## Set up your url
 
+⚠️ **This is not optional, even if you don't want a custom url.
+It is required for your website to appear and behave correctly.
+Failing to do this can cause unexpected problems, like [non-working links, build errors, and site appearing plain/un-styled](https://github.com/greenelab/lab-website-template/issues?q=is%3Aissue+baseurl).**
+
+### Choices
+
 There are a few choices you have for where your live site appears:
 
 | Type of site |  Rename your repo... | Url you get... | Set `baseurl` to... |
 |-|-|-|-|
-| [GitHub "project" site](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)           | e.g. `your-lab-website` | `https://your-lab.github.io/your-lab-website` | `/your-lab-website` |
-| [GitHub "user/organization" site](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites) | Must be `your-lab.github.io` | `https://your-lab.github.io/` | `""` |
+| [GitHub "project site"](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)           | e.g. `your-lab-website` | `https://your-lab.github.io/your-lab-website` | `/your-lab-website` |
+| [GitHub "user/organization site"](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites) | Must be `your-lab.github.io` | `https://your-lab.github.io/` | `""` |
 | [Custom domain](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain) | e.g. `your-lab-website` | e.g. `https://your-custom-domain.com/` | `""` |
 
-...where `your-lab` is your GitHub user/organization name.
+(where `your-lab` is your GitHub user/organization name)
 
-Choose which type you like the best, then:
+Choose which option you like the best, then:
 
 1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) accordingly.
 2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] accordingly.
-   **Failing to do this properly can cause [[unexpected problems | Basic Editing#config-file]].**
 3. [Publish the changes](#edit-your-site).
 
 ### Custom domain
@@ -66,7 +70,7 @@ Choose which type you like the best, then:
 Purchasing a custom domain is highly recommended.
 It looks professional, it's easier to remember and type, and it's easy and cheap to set up (`.com`s are usually only about $10 per year).
 
-To setup a custom url, (after following the instructions above) follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
+To setup a custom domain, follow the instructions above accordingly, then follow the [instructions here](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain).
 In summary:
 
 1. Purchase a domain name from a reputable service.
@@ -81,7 +85,7 @@ To set this up, follow these one-time instructions:
 
 1. [Make a Netlify account](https://app.netlify.com/signup).
 2. [Hook up Netlify to your website repo](https://www.netlify.com/blog/2016/09/29/a-step-by-step-guide-deploying-on-netlify/).
-3. Set Netlify's `Publish directory` to `_site/` (the directory where Jekyll outputs your built site to).
+3. Set Netlify's `Publish directory` to `_site/` (the directory where your built site outputs to).
 4. Set Netlify's `Build command` to `sed -i 's/baseurl:.*/baseurl: ""/' _config.yaml && jekyll build` (to automatically set `baseurl` to `""` before building on Netlify, because Netlify previews are always hosted at root).
 5. [Set the Netlify notifications you want](https://docs.netlify.com/site-deploys/notifications/).
   A bunch are enabled by default.
