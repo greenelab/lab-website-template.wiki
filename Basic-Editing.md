@@ -12,16 +12,17 @@ The tasks/files you'll most commonly be doing/using.
 
 ## Pages
 
+The pages that come with this template – `/blog`, `/contact`, etc – can be deleted/changed/added at your discretion.
+
 To create a new page on your site, simply create a new folder, create a file in it named `index.md`, and fill it with content.
 The folder name is what will appear in the url, and `index.md` will be the main page for that folder.
 For example, to create a page at `yoursite.com/awards`, create a folder named `awards`.
 
-"Index" is a naming convention for referring to the "main" page of a particular folder.
-Navigating to `yoursite.com/awards` would actually take you to `yoursite.com/awards/index.html` (generated from `/awards/index.md`).
-Likewise, the `index.md` file in the root of the template is the landing/home page for your site.
+To delete a page, simply delete its folder and/or `index.md`.
 
-The pages built into this template – `/blog`, `/contact`, etc – are just a side effect of this behavior.
-You can delete/change/add them at will to change what pages are on your site.
+FYI: "Index" is a naming convention for referring to the "main" page of a particular folder.
+Navigating to `yoursite.com/awards` would actually take you to `yoursite.com/awards/index.html` (generated from `/awards/index.md`).
+Likewise, the `index.md` file in the top-most/root folder of the template is the home page for your entire site.
 
 Note that **[[having a front matter is required | Basic Formatting#front-matter]]** for your page to show up on your site.
 
