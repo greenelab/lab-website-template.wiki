@@ -54,8 +54,8 @@ There are a few choices you have for where your live site appears:
 | Type of site |  Rename your repo... | Url you get... | Set `baseurl` to... |
 |-|-|-|-|
 | [GitHub "project site"](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites)           | e.g. `your-lab-website` | `https://your-lab.github.io/your-lab-website` | `/your-lab-website` |
-| [GitHub "user/organization site"](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites) | Must be `your-lab.github.io` | `https://your-lab.github.io/` | `""` |
-| [Custom domain](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain) | e.g. `your-lab-website` | e.g. `https://your-custom-domain.com/` | `""` |
+| [GitHub "user/organization site"](https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#types-of-github-pages-sites) | Must be `your-lab.github.io` | `https://your-lab.github.io/` | `""` (empty string) |
+| [Custom domain](https://docs.github.com/en/github/working-with-github-pages/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain) | e.g. `your-lab-website` | e.g. `https://your-custom-domain.com/` | `""` (empty string) |
 
 (where `your-lab` is your GitHub user/organization name)
 
@@ -64,6 +64,9 @@ Choose which option you like the best, then:
 1. [Rename your repo](https://docs.github.com/en/github/administering-a-repository/renaming-a-repository) accordingly.
 2. Set the `baseurl` field in [[your site configuration | Basic Editing#config-file]] accordingly.
 3. [Publish the changes](#edit-your-site).
+
+`baseurl` tells the template what directory, relative to the root, your site is being hosted from.
+Basically, this is the part of the url that is _after_ the domain but _before_ the sub-pages on your site, like `https://some-domain.com/BASEURL/about-page`.
 
 ### Custom domain
 
