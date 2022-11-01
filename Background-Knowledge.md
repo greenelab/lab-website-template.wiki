@@ -43,4 +43,4 @@ And here are some nice-to-know things:
 - **[Ruby](https://www.ruby-lang.org/en/)** is a general-purpose programming language.
   You don't need to know Ruby to use this template, but you'll encounter a few [Ruby-related files](https://www.rubyguides.com/2018/09/ruby-gems-gemfiles-bundler/) in the template, because Jekyll is written in Ruby.
 
-**Note**: A website ultimately consists of only three things: HTML, CSS, and JavaScript (and any resource files like images/videos/etc). These are the only things a browser can understand and execute, and that is what gets uploaded to publish your site. Any other item listed above is only an intermediate step to get to a final, "compiled" website consisting of just these things.
+⭐ **REMEMBER**: A website ultimately consists of only three things: HTML, CSS, and JavaScript (and any resource files like images/videos/etc). These are the only things a browser can understand and execute, and that is what gets uploaded to publish your site. Any other item listed above is only an intermediate step to get to a final, "compiled" website consisting of just these things.
