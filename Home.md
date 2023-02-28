@@ -1,1 +1,3 @@
-**THESE DOCS HAVE MOVED TO https://greene-lab.gitbook.io/lab-website-template-docs/introduction/overview**
+## These docs are legacy docs for the pre-release version of the template
+
+## The docs for `v1.0.0` and above are now at https://greene-lab.gitbook.io/lab-website-template-docs/introduction/overview
