@@ -9,4 +9,3 @@
 ✨ The documentation for <code>v1.0.0</code> and above are now at <a href="https://greene-lab.gitbook.io/lab-website-template-docs">greene-lab.gitbook.io/lab-website-template-docs</a>.
 </b>
 </p>
-
