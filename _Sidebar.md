@@ -1,3 +1,6 @@
+**⚠️ This wiki is legacy documentation for the pre-release version(s) of the template, and will eventually go away!**  
+✨ The documentation for `v1.0.0` and above are now at https://greene-lab.gitbook.io/lab-website-template-docs.
+
 [🏠 Docs Home](https://github.com/greenelab/lab-website-template/wiki/Home)
 
 [🖼️ Gallery](https://github.com/greenelab/lab-website-template/wiki/Gallery)
