@@ -91,7 +91,7 @@ To set this up, follow these one-time instructions:
 4. Set Netlify's `Build command` to `sed -i 's/baseurl:.*/baseurl: ""/' _config.yaml && jekyll build` (to automatically set `baseurl` to `""` before building on Netlify, because Netlify previews are always hosted at root).
 5. [Set the Netlify notifications you want](https://docs.netlify.com/site-deploys/notifications/).
   A bunch are enabled by default.
-  We recommend deleting them all, then adding just:
+  We recommend [deleting them all](https://gist.github.com/vincerubinetti/1c9a97cccce165a8ff246a98aedce0ba), then adding just:
     - `GitHub commit status → Deploy Preview succeeded`
     - `GitHub commit status → Deploy Preview failed`
     - `GitHub pull request comment → Deploy Preview succeeded`
